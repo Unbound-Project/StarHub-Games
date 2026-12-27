@@ -18,6 +18,9 @@ import repo
 import writing
 
 
+REGIONS = {'USA': 'USA', 'EUR': 'EUR', 'Europe': 'EUR', 'JPN': 'JPN', 'Japan': 'JPN'}
+
+
 def untiled565(data, size, transparent):
     image = Image.new('RGBA', (size, size))
     pixels, across = image.load(), size // 8
@@ -67,15 +70,18 @@ def other_releases(root, main):
             continue
         with open(path, encoding='utf-8') as file:
             text = file.read()
-        if not re.search(r'^game %s\s*$' % main, text, re.M):
+        if not re.search(r'^game\s+%s\s*$' % main, text, re.M):
             continue
         release = {'titleId': title}
-        named = re.search(r'\(([A-Z]{3})(?:, (CTR-\S+?))?\)', text)
+        named = re.search(r'\((%s)(?:, (CTR-\S+?))?\)' % '|'.join(REGIONS), text)
         if named:
-            release['region'] = named[1]
+            release['region'] = REGIONS[named[1]]
             if named[2]:
                 release['productCode'] = named[2]
-        shifts = re.findall(r'^shift (.+?)\s*$', text, re.M)
+        edition = re.match(r'# .*?(\w+ Edition) \(', text)
+        if edition:
+            release['notes'] = edition[1]
+        shifts = [' '.join(s.split()) for s in re.findall(r'^shift ([^#\n]+)', text, re.M)]
         if shifts:
             release['shifts'] = shifts
         yield release

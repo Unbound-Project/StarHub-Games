@@ -13,8 +13,10 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
+sys.path.insert(1, os.path.join(ROOT, 'tools', 'import'))
 import build
 import check
+import from_3ds
 import make_3ds_images
 import repo
 
@@ -74,8 +76,14 @@ class Checking(WithGame):
         self.assertIn('icon_wiiu.png is 64x64, not 128x128', self.mistakes())
 
     def test_long_id(self):
+        self.edit('achievements.jsonc', '"id": "MYGAME_TOUCH_PRO"', '"id": "%s"' % ('A' * 64))
+        self.assertIn('1-63', self.mistakes())
+
+    def test_longer_ids_only_on_wii_u(self):
         self.edit('achievements.jsonc', '"id": "MYGAME_TOUCH_PRO"', '"id": "%s"' % ('A' * 32))
-        self.assertIn('1-31', self.mistakes())
+        self.assertNotIn('up to 31', self.mistakes())
+        self.edit('achievements.jsonc', '"id": "MYGAME_STREETPASS"', '"id": "%s"' % ('B' * 32))
+        self.assertIn('B' * 32 + ': an ID earned on 3DS can have up to 31', self.mistakes())
 
     def test_repeated_id(self):
         self.edit('achievements.jsonc', '"id": "MYGAME_TOUCH_PRO"', '"id": "mygame_first_win"')
@@ -115,6 +123,23 @@ class Checking(WithGame):
         errors = check.check_together([repo.Game(self.path), repo.Game(other)])
         self.assertTrue(any('MYGAME_FIRST_WIN' in e for e in errors))
         self.assertTrue(any('0005000010000000' in e for e in errors))
+
+
+class Importing(unittest.TestCase):
+    def test_other_regions_and_editions(self):
+        root = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, root)
+        for title, text in (('01', '# Game (Japan, CTR-P-AAAJ): notes.\ngame  00\n'),
+                            ('02', '# Game Gold Edition (USA, CTR-P-BBBE): notes.\ngame 00\n'
+                                   'shift 0x00000001 0x00000002 +0x10     # why\n'),
+                            ('03', '# Another game\ngame 99\n')):
+            os.mkdir(os.path.join(root, title))
+            with open(os.path.join(root, title, 'version.txt'), 'w', encoding='utf-8') as file:
+                file.write(text)
+        self.assertEqual(list(from_3ds.other_releases(root, '00')), [
+            {'titleId': '01', 'region': 'JPN', 'productCode': 'CTR-P-AAAJ'},
+            {'titleId': '02', 'region': 'USA', 'productCode': 'CTR-P-BBBE', 'notes': 'Gold Edition',
+             'shifts': ['0x00000001 0x00000002 +0x10']}])
 
 
 class Shrinking(WithGame):
@@ -199,6 +224,19 @@ class Building(WithGame):
         data = json.loads(self.read('wiiu', 'games', 'MyGame', 'achievements.jsonc'))
         self.assertEqual([a['image'] for a in data['achievements']],
                          ['images/MYGAME_FIRST_WIN.png', 'images/MYGAME_TOUCH_PRO.png', 'images/MYGAME_FIRST_WIN.png'])
+
+    def test_id_too_long_for_the_3ds_pictures(self):
+        next(a for a in self.game.achievements if a['id'] == 'MYGAME_TOUCH_PRO').update(
+            id='A' * 32, picture='MYGAME_TOUCH_PRO')
+        build.build([self.game], self.out)
+        data = self.read('3ds', 'achievements', 'games', '0004000000000000', 'icons.bin')
+        self.assertEqual(struct.unpack_from('<4sHH', data), (b'A3IC', 1, 2))
+
+    def test_starpad_options(self):
+        self.game.list['iconFromGame'] = 'content/a.arc|timg/b.bflim'
+        build.build([self.game], self.out)
+        data = json.loads(self.read('wiiu', 'games', 'MyGame', 'achievements.jsonc'))
+        self.assertEqual(data['iconFromGame'], 'content/a.arc|timg/b.bflim')
 
     def test_tiers(self):
         self.assertEqual(json.loads(self.read('starhub', 'tiers.json')), {

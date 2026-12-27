@@ -1,0 +1,60 @@
+// Skylanders Giants achievements.
+//
+// The game's scripts award achievements by setting the "Game Achievement" property to a number, which nothing
+// reads on Wii U; the plugin catches the setter. "id" is SKG_<n> and "gameIndex" n, n being that number, taken
+// to be the PlayStation trophy's (1-45; 0, the platinum, is left out).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1683-skylanders-giants),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "SKG_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Rumbletown Ranger"}, "description": {"en": "Finish Chapter 3."}},
+        {"id": "SKG_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Skystones Superstar"}, "description": {"en": "Finish Chapter 4."}},
+        {"id": "SKG_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Glacier Great"}, "description": {"en": "Finish Chapter 5."}},
+        {"id": "SKG_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Vault Victor"}, "description": {"en": "Finish Chapter 6."}},
+        {"id": "SKG_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Wilikin Winner"}, "description": {"en": "Finish Chapter 7."}},
+        {"id": "SKG_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Security Breacher"}, "description": {"en": "Finish Chapter 8."}},
+        {"id": "SKG_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "King of the Castle"}, "description": {"en": "Finish Chapter 9."}},
+        {"id": "SKG_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Sky Survivor"}, "description": {"en": "Finish Chapter 10."}},
+        {"id": "SKG_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Drill-X Defeator"}, "description": {"en": "Finish Chapter 11."}},
+        {"id": "SKG_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Molekin Liberator"}, "description": {"en": "Finish Chapter 12."}},
+        {"id": "SKG_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Trial Taker"}, "description": {"en": "Finish Chapter 13."}},
+        {"id": "SKG_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Copter Captain"}, "description": {"en": "Finish Chapter 14."}},
+        {"id": "SKG_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Arkus Adventurer"}, "description": {"en": "Finish Chapter 15."}},
+        {"id": "SKG_14", "gameIndex": 14, "tier": "gold", "name": {"en": "Savior of Skylands!"}, "description": {"en": "Finish Story Mode on any difficulty: recover the Iron Fist of Arkus and beat Kaos."}},
+        {"id": "SKG_15", "gameIndex": 15, "tier": "gold", "name": {"en": "Nightmare Avenger"}, "description": {"en": "Finish Story Mode on Nightmare."}},
+        {"id": "SKG_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Completionist"}, "description": {"en": "Earn all 3 stars on any adventure level."}},
+        {"id": "SKG_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Elemental Explorer"}, "description": {"en": "Open your first Elemental area."}},
+        {"id": "SKG_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "A New Hero"}, "description": {"en": "Finish a Heroic Challenge."}},
+        {"id": "SKG_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "1 and 0"}, "description": {"en": "Finish your first Arena challenge."}},
+        {"id": "SKG_20", "gameIndex": 20, "tier": "gold", "name": {"en": "Great Gladiator!"}, "description": {"en": "Finish all 21 Arena challenges."}},
+        {"id": "SKG_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Elemental Enthusiast"}, "description": {"en": "Open every Elemental area in Chapter 1."}},
+        {"id": "SKG_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Chain Champ"}, "description": {"en": "Complete the Chain Pull Feat of Strength in Chapter 2."}},
+        {"id": "SKG_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Log Lifter"}, "description": {"en": "Complete the Log Lift Feat of Strength in Chapter 3."}},
+        {"id": "SKG_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Skystone Sampler"}, "description": {"en": "Collect every Skystone in Chapter 4."}},
+        {"id": "SKG_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Snowman Slammer"}, "description": {"en": "Smash 7 snowmen in Chapter 5."}},
+        {"id": "SKG_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Autogyro Pyrotechnician"}, "description": {"en": "Destroy every Arkeyan Autogyro in Chapter 6."}},
+        {"id": "SKG_27", "gameIndex": 27, "tier": "silver", "name": {"en": "Talker in a Strange Land"}, "description": {"en": "Talk to every Wilikin in Chapter 7."}},
+        {"id": "SKG_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Cannon Confounder"}, "description": {"en": "Get through Chapter 8 without a direct cannon hit."}},
+        {"id": "SKG_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Kaos Buster"}, "description": {"en": "Smash 10 Kaos bust statues in Chapter 9."}},
+        {"id": "SKG_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Mine Menace"}, "description": {"en": "Shoot down 10 mines in Chapter 10."}},
+        {"id": "SKG_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Pipe Petard"}, "description": {"en": "Hurt Drill-X by throwing a pipe at him in Chapter 11."}},
+        {"id": "SKG_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Hut Wrecker"}, "description": {"en": "Destroy 3 enemy huts with boulders lifted by a Giant in Chapter 12."}},
+        {"id": "SKG_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Column Crusher"}, "description": {"en": "Destroy every column in the second trial of Chapter 13."}},
+        {"id": "SKG_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Pedal to the Metal"}, "description": {"en": "Collect all 16 speed boosts in The Long Haul in Chapter 14."}},
+        {"id": "SKG_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Freebot Isn't Free"}, "description": {"en": "Beat Freebot at Skystones in Chapter 15."}},
+        {"id": "SKG_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Keepin' Cool"}, "description": {"en": "Get through Chapter 16 without being hurt by a fire trap."}},
+        {"id": "SKG_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Skystones Strategist"}, "description": {"en": "Capture 2 Skystones with a single stone."}},
+        {"id": "SKG_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Clean Jersey"}, "description": {"en": "Avoid all of Kaos' rockets in the Dread-Yacht mini-game."}},
+        {"id": "SKG_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Soul Surfer"}, "description": {"en": "Collect the soul gems for Tree Rex and Jet-Vac."}},
+        {"id": "SKG_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Seeker Adept"}, "description": {"en": "Collect 10 Legendary Ship Parts."}},
+        {"id": "SKG_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Hint Scholar"}, "description": {"en": "Collect 10 Story Scrolls."}},
+        {"id": "SKG_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Fashionista"}, "description": {"en": "Collect 10 hats."}},
+        {"id": "SKG_43", "gameIndex": 43, "tier": "silver", "name": {"en": "To the Max"}, "description": {"en": "Raise any Skylander to level 15."}},
+        {"id": "SKG_44", "gameIndex": 44, "tier": "silver", "name": {"en": "Upgrade Uniter"}, "description": {"en": "Buy every upgrade for one Skylander."}},
+        {"id": "SKG_45", "gameIndex": 45, "tier": "silver", "name": {"en": "Spend That Loot!"}, "description": {"en": "Gather 65,000 treasure with one Skylander."}}
+    ]
+}

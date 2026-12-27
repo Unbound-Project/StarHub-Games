@@ -1,0 +1,10 @@
+{
+    "name": "Monster Hunter 3 Ultimate",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010118300", "region": "USA", "productCode": "WUP-P-AHDE"},
+            {"titleId": "0005000010117200", "region": "EUR", "productCode": "WUP-P-AHDP"},
+            {"titleId": "0005000010104D00", "region": "JPN", "productCode": "WUP-P-AHDJ"}
+        ]
+    }
+}

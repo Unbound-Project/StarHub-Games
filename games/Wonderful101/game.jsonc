@@ -1,0 +1,10 @@
+{
+    "name": "The Wonderful 101",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001012DC00", "region": "USA", "productCode": "WUP-P-ACME"},
+            {"titleId": "0005000010135300", "region": "EUR", "productCode": "WUP-P-ACMP"},
+            {"titleId": "0005000010116300", "region": "JPN", "productCode": "WUP-P-ACMJ"}
+        ]
+    }
+}

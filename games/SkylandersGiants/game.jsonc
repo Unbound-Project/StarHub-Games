@@ -1,0 +1,9 @@
+{
+    "name": "Skylanders Giants",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010D700", "region": "USA", "productCode": "WUP-P-ASLE"},
+            {"titleId": "0005000010116000", "region": "EUR", "productCode": "WUP-P-ASLP"}
+        ]
+    }
+}

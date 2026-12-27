@@ -1,0 +1,9 @@
+{
+    "name": "Just Dance Kids 2014",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010145200", "region": "USA", "productCode": "WUP-P-AJKE"},
+            {"titleId": "0005000010145B00", "region": "EUR", "productCode": "WUP-P-AJKP"}
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Captain Toad: Treasure Tracker",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010180600", "region": "USA", "productCode": "WUP-P-AKBE"},
+            {"titleId": "0005000010180700", "region": "EUR", "productCode": "WUP-P-AKBP"},
+            {"titleId": "0005000010180500", "region": "JPN", "productCode": "WUP-P-AKBJ"}
+        ]
+    }
+}

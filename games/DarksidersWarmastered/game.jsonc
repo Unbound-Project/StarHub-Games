@@ -1,0 +1,9 @@
+{
+    "name": "Darksiders Warmastered Edition",
+    "wiiu": {
+        "releases": [
+            {"titleId": "00050000101FA600", "region": "USA", "productCode": "WUP-P-BEDE"},
+            {"titleId": "00050000101F9700", "region": "EUR", "productCode": "WUP-P-BEDP"}
+        ]
+    }
+}

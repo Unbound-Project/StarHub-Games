@@ -1,0 +1,9 @@
+{
+    "name": "Deus Ex: Human Revolution - Director's Cut",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001012BA00", "region": "USA", "productCode": "WUP-P-ADXE"},
+            {"titleId": "000500001012B200", "region": "EUR", "productCode": "WUP-P-ADXP"}
+        ]
+    }
+}

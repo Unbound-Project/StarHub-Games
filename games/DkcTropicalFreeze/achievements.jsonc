@@ -1,0 +1,73 @@
+// Donkey Kong Country: Tropical Freeze achievements: the game's own cut
+// achievements (it still tracks them; only posting them to Miiverse was taken out). From the game itself
+// (EUR, 0005000010138300, update v17):
+//   id         DKCTF_<n>: n = gameIndex
+//   gameIndex  the game's achievement type + 1: CAchievementState counters[type] > 0 means earned (see the
+//              plugin's DkcTropicalFreezeAchievements); 55, Every island revealed, is ours: 49-53 all earned
+//   name, description  MiscData.pak's Miiverse string table, in the game's order
+//   image      the game's own UI textures (UIPak.pak), one file per texture
+// Left out: the ones the game has no achievement type for (All secret paths, Show posts, Made a post, and the
+// per-level Miiverse posts). Tiers aren't in the game: they're ours, spread like a PlayStation
+// trophy list (4 gold, 12 silver).
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "DKCTF_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Defeated Pompy"}, "description": {"en": "You defeated Pompy! You served that showy sea lion a slice of humble pie!"}},
+        {"id": "DKCTF_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Defeated Ba-Boom"}, "description": {"en": "You defeated Ba-Boom! Numbers? Ha, nothing a Kong can't beat!"}},
+        {"id": "DKCTF_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Defeated Skowl"}, "description": {"en": "You defeated Skowl! It takes more than that to spook a Kong!"}},
+        {"id": "DKCTF_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Defeated Fugu"}, "description": {"en": "You defeated Fugu! Little fishy ain't so scary now!"}},
+        {"id": "DKCTF_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Defeated Bashmaster"}, "description": {"en": "You defeated Bashmaster! Guess he wasn't so unbreakable!"}},
+        {"id": "DKCTF_36", "gameIndex": 36, "tier": "gold", "name": {"en": "Defeated Lord Fredrik"}, "description": {"en": "You defeated Lord Fredrik! Booted that frosty fool off your island!"}},
+        {"id": "DKCTF_09", "gameIndex": 9, "tier": "silver", "name": {"en": "Max hits: Bosses"}, "description": {"en": "You hit every boss to the max! Flying fists of fury!"}},
+        {"id": "DKCTF_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Max hits: Barrels"}, "description": {"en": "You hit every Slot Machine Barrel to the max! Racking up the numbers!"}},
+        {"id": "DKCTF_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "First secret path"}, "description": {"en": "You opened a secret path! Keep your eyes open!"}},
+        {"id": "DKCTF_01", "gameIndex": 1, "tier": "silver", "name": {"en": "All bonus stages"}, "description": {"en": "You beat all the bonus stage types! This Kong's got skills!"}},
+        {"id": "DKCTF_50", "gameIndex": 50, "tier": "bronze", "name": {"en": "Bright Savannah revealed"}, "description": {"en": "You can now explore Bright Savannah! Take plenty of sunscreen!"}},
+        {"id": "DKCTF_51", "gameIndex": 51, "tier": "bronze", "name": {"en": "Autumn Heights revealed"}, "description": {"en": "You can now explore Autumn Heights! Watch your step!"}},
+        {"id": "DKCTF_52", "gameIndex": 52, "tier": "bronze", "name": {"en": "Sea Breeze Cove revealed"}, "description": {"en": "You can now explore Sea Breeze Cove! Go for a swim!"}},
+        {"id": "DKCTF_53", "gameIndex": 53, "tier": "bronze", "name": {"en": "Juicy Jungle revealed"}, "description": {"en": "You can now explore Juicy Jungle! Ahh, refreshing!"}},
+        {"id": "DKCTF_54", "gameIndex": 54, "tier": "bronze", "name": {"en": "Donkey Kong Island revealed"}, "description": {"en": "You can now explore Donkey Kong Island! Home again!"}},
+        {"id": "DKCTF_55", "gameIndex": 55, "tier": "silver", "name": {"en": "Every island revealed"}, "description": {"en": "You've revealed every island! Explore that secret in the sky!"}},
+        {"id": "DKCTF_27", "gameIndex": 27, "tier": "silver", "name": {"en": "Every level complete"}, "description": {"en": "You've completed every level in the game! Long traveled, but so worth it!"}},
+        {"id": "DKCTF_28", "gameIndex": 28, "tier": "silver", "name": {"en": "All KONG letters collected"}, "description": {"en": "You've found all the KONG letters in the game! Skill jumps are no match for a well-timed Kong!"}},
+        {"id": "DKCTF_29", "gameIndex": 29, "tier": "silver", "name": {"en": "All Puzzle Pieces collected"}, "description": {"en": "You've found all the Puzzle Pieces in the game! Nothing's too hidden for a Kong!"}},
+        {"id": "DKCTF_37", "gameIndex": 37, "tier": "gold", "name": {"en": "200% achieved"}, "description": {"en": "You've achieved 200%! Hard mode? That wasn't so hard!"}},
+        {"id": "DKCTF_38", "gameIndex": 38, "tier": "gold", "name": {"en": "Obtained everything"}, "description": {"en": "WOW! You have done it all! You are the ultimate Kong!"}},
+        {"id": "DKCTF_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Music gallery filled"}, "description": {"en": "You've filled the music gallery! Music to your ears!"}},
+        {"id": "DKCTF_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Image gallery filled"}, "description": {"en": "You've filled the image gallery! Pretty!"}},
+        {"id": "DKCTF_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Diorama gallery filled"}, "description": {"en": "You've filled the diorama gallery! You could stare at it for days!"}},
+        {"id": "DKCTF_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Figurine gallery filled"}, "description": {"en": "You've filled the figurine gallery! Awesome collection!"}},
+        {"id": "DKCTF_40", "gameIndex": 40, "tier": "silver", "name": {"en": "All galleries filled"}, "description": {"en": "You've filled all the Extras galleries! Master of Extras!"}},
+        {"id": "DKCTF_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "First Bronze Medal"}, "description": {"en": "You got a Bronze Medal! Dipping your toe in the water!"}},
+        {"id": "DKCTF_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "First Silver Medal"}, "description": {"en": "You got a Silver Medal! Getting there!"}},
+        {"id": "DKCTF_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "First Gold Medal"}, "description": {"en": "You got a Gold Medal! Whoa there, speedy!"}},
+        {"id": "DKCTF_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "First Shiny Gold Medal"}, "description": {"en": "You got a Shiny Gold Medal! It's so shiny!!"}},
+        {"id": "DKCTF_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "All Bronze Medals"}, "description": {"en": "You got at least a Bronze Medal in each level! Well on your way!"}, "picture": "DKCTF_11"},
+        {"id": "DKCTF_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "All Silver Medals"}, "description": {"en": "You got at least a Silver Medal in each level! No small feat!"}, "picture": "DKCTF_12"},
+        {"id": "DKCTF_17", "gameIndex": 17, "tier": "silver", "name": {"en": "All Gold Medals"}, "description": {"en": "You got at least a Gold Medal in every level! Kongs love gold!"}, "picture": "DKCTF_13"},
+        {"id": "DKCTF_18", "gameIndex": 18, "tier": "gold", "name": {"en": "All Shiny Gold Medals"}, "description": {"en": "You've got a SHINY Gold Medal in every level! Gah! Too bright!!"}, "picture": "DKCTF_14"},
+        {"id": "DKCTF_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "100 coins spent"}, "description": {"en": "You've spent 100 coins! Big spender here!"}},
+        {"id": "DKCTF_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "1,000 coins spent"}, "description": {"en": "You've spent 1,000 coins! Where do you find them all?!"}},
+        {"id": "DKCTF_47", "gameIndex": 47, "tier": "silver", "name": {"en": "Purchased every item"}, "description": {"en": "You've purchased every item! You never know when you'll need 'em!"}},
+        {"id": "DKCTF_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Used every item"}, "description": {"en": "You've used one of every item! Kong of all trades!"}},
+        {"id": "DKCTF_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Visited every shop"}, "description": {"en": "You've visited Funky on every island! Funky's happy to see ya!"}},
+        {"id": "DKCTF_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Autopost"}, "description": {"en": "You turned on autoposting! Share your successes with the world!"}},
+        {"id": "DKCTF_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Ultimate Kong POW"}, "description": {"en": "You defeated 7 enemies with a single Kong POW! Go teamwork!"}},
+        {"id": "DKCTF_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "3 consecutive bops"}, "description": {"en": "You bopped 3 creatures in a row! Look, Ma, no ground!"}},
+        {"id": "DKCTF_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "6 consecutive bops"}, "description": {"en": "You bopped 6 creatures in a row! Who needs to touch the ground?!"}},
+        {"id": "DKCTF_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "9 consecutive bops"}, "description": {"en": "You bopped 9 creatures in a row! The floor is lava!"}},
+        {"id": "DKCTF_06", "gameIndex": 6, "tier": "silver", "name": {"en": "12 consecutive bops"}, "description": {"en": "You bopped 12 creatures in a row! Whoa! Breakthrough bopping bravery!"}},
+        {"id": "DKCTF_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "5,000 bananas collected"}, "description": {"en": "You've collected 5,000 bananas! Can never have too many bananas!"}},
+        {"id": "DKCTF_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "1,000 coins collected"}, "description": {"en": "You've collected 1,000 coins! Funky will be happy to take these off your hands!"}},
+        {"id": "DKCTF_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "500 balloons collected"}, "description": {"en": "You've collected 500 balloons! Where do you keep all these?!"}},
+        {"id": "DKCTF_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "500 bops"}, "description": {"en": "You've bopped creatures 500 times! Bop all those things!"}},
+        {"id": "DKCTF_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "50 triple-bop combos"}, "description": {"en": "You've done 50 triple-bop combos! Ya! Woohoo!! Yahoo!!!"}},
+        {"id": "DKCTF_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "100 Kong POWs"}, "description": {"en": "You've performed a Kong POW 100 times! Teaming up to take on anyone!"}},
+        {"id": "DKCTF_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Threw 100 creatures"}, "description": {"en": "You've thrown 100 creatures! Putting those big arms to use!"}},
+        {"id": "DKCTF_22", "gameIndex": 22, "tier": "silver", "name": {"en": "10,000 Cane Jumps"}, "description": {"en": "Whoa! You've used Cranky's Cane Jump 10,000 times! Hop to it, gramps!"}},
+        {"id": "DKCTF_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "500 Rambi blocks destroyed"}, "description": {"en": "You have destroyed 500 Rambi blocks! Rhinos are stronger than stone!"}},
+        {"id": "DKCTF_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "100 Slot Machine Barrel hits"}, "description": {"en": "You've hit Slot Machine Barrels 100 times! Those barrels never knew what hit 'em!"}, "picture": "DKCTF_10"}
+    ]
+}

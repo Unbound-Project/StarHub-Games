@@ -1,0 +1,57 @@
+// 007 Legends achievements.
+//
+// The Wii U build (Bond2012CAF.rpx, EUR v0) keeps Eurocom's award manager: wherever a trophy is earned the game calls
+// MWGameAwardManager::Award(award, player), but the Wii U manager's "awards enabled" check always says no, so nothing
+// is kept. The plugin catches those calls. "id" is B007_<n> and "gameIndex" the low byte of the game's award ID
+// (0x72000000 + gameIndex), n being the PlayStation 3 trophy number (1-37; 0, the platinum, is left out).
+//
+// Happy Snapper (12), Scream if you want to go faster (13) and One small step for a man (28) are awarded by the
+// level scripts; their award IDs are inferred from the order of the others, not seen in code. Trophies 38-50 need
+// online public matches and are left out.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1670-007-legends), scaled to
+// 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "B007_01", "gameIndex": 164, "tier": "silver", "name": {"en": "Secret Agent"}, "description": {"en": "Finish every mission on Agent difficulty or harder."}},
+        {"id": "B007_02", "gameIndex": 165, "tier": "gold", "name": {"en": "007"}, "description": {"en": "Finish every mission on a Classic difficulty."}},
+        {"id": "B007_03", "gameIndex": 159, "tier": "bronze", "name": {"en": "Goldfinger"}, "description": {"en": "Finish the Goldfinger mission."}},
+        {"id": "B007_04", "gameIndex": 160, "tier": "bronze", "name": {"en": "O.H.M.S.S."}, "description": {"en": "Finish the On Her Majesty's Secret Service mission."}},
+        {"id": "B007_05", "gameIndex": 161, "tier": "bronze", "name": {"en": "Licence To Kill"}, "description": {"en": "Finish the Licence To Kill mission."}},
+        {"id": "B007_06", "gameIndex": 162, "tier": "bronze", "name": {"en": "Die Another Day"}, "description": {"en": "Finish the Die Another Day mission."}},
+        {"id": "B007_07", "gameIndex": 163, "tier": "bronze", "name": {"en": "Moonraker"}, "description": {"en": "Finish the Moonraker mission."}},
+        {"id": "B007_08", "gameIndex": 172, "tier": "bronze", "name": {"en": "People Power"}, "description": {"en": "Collect 30% of the character bio intel in the campaign."}},
+        {"id": "B007_09", "gameIndex": 182, "tier": "silver", "name": {"en": "Making it Personal"}, "description": {"en": "Collect every piece of character bio intel in the campaign."}},
+        {"id": "B007_10", "gameIndex": 173, "tier": "bronze", "name": {"en": "Web of Intrigue"}, "description": {"en": "Collect 30% of the organisation intel in the campaign."}},
+        {"id": "B007_11", "gameIndex": 174, "tier": "silver", "name": {"en": "Clandestine"}, "description": {"en": "Collect every piece of organisation intel in the campaign."}},
+        {"id": "B007_12", "gameIndex": 175, "tier": "bronze", "name": {"en": "Happy Snapper"}, "description": {"en": "Photograph the crocodile in the campaign."}},
+        {"id": "B007_13", "gameIndex": 176, "tier": "bronze", "name": {"en": "Scream if you want to go faster"}, "description": {"en": "Overload the gyroscopic training machine at the Space Port."}},
+        {"id": "B007_14", "gameIndex": 168, "tier": "bronze", "name": {"en": "Vodka martini, plenty of ice..."}, "description": {"en": "Reach a 100% collection rating in Die Another Day."}},
+        {"id": "B007_15", "gameIndex": 169, "tier": "bronze", "name": {"en": "I expect you to die"}, "description": {"en": "Reach a 100% collection rating in Goldfinger."}},
+        {"id": "B007_16", "gameIndex": 170, "tier": "bronze", "name": {"en": "Never happened to the other guy"}, "description": {"en": "Reach a 100% collection rating in On Her Majesty's Secret Service."}},
+        {"id": "B007_17", "gameIndex": 171, "tier": "bronze", "name": {"en": "You prepare for the unexpected"}, "description": {"en": "Reach a 100% collection rating in Licence To Kill."}},
+        {"id": "B007_18", "gameIndex": 181, "tier": "bronze", "name": {"en": "Around the world one more time"}, "description": {"en": "Reach a 100% collection rating in Moonraker."}},
+        {"id": "B007_19", "gameIndex": 183, "tier": "bronze", "name": {"en": "Boys with Toys"}, "description": {"en": "Buy every attachment for one weapon class in the campaign."}},
+        {"id": "B007_20", "gameIndex": 184, "tier": "bronze", "name": {"en": "Very novel Q"}, "description": {"en": "Upgrade a gadget to its top level in the campaign."}},
+        {"id": "B007_21", "gameIndex": 185, "tier": "bronze", "name": {"en": "Standards of Physical Perfection"}, "description": {"en": "Get all of the MI6 training modules in the campaign."}},
+        {"id": "B007_22", "gameIndex": 130, "tier": "silver", "name": {"en": "Everything or Nothing"}, "description": {"en": "Complete every trial of one mission."}},
+        {"id": "B007_23", "gameIndex": 131, "tier": "bronze", "name": {"en": "Extended Operative"}, "description": {"en": "Complete eight Operative trials."}},
+        {"id": "B007_24", "gameIndex": 132, "tier": "silver", "name": {"en": "More Than an Agent"}, "description": {"en": "Complete six Agent trials."}},
+        {"id": "B007_25", "gameIndex": 133, "tier": "silver", "name": {"en": "Above and Beyond a 00"}, "description": {"en": "Complete three 007 trials."}},
+        {"id": "B007_26", "gameIndex": 166, "tier": "bronze", "name": {"en": "Signature"}, "description": {"en": "Raise your P99 weapon proficiency to level three in the campaign."}},
+        {"id": "B007_27", "gameIndex": 135, "tier": "bronze", "name": {"en": "With or Without Q"}, "description": {"en": "Reach Graves' plane without using any of the car's gadgets."}},
+        {"id": "B007_28", "gameIndex": 136, "tier": "bronze", "name": {"en": "One small step for a man"}, "description": {"en": "Float in zero gravity."}},
+        {"id": "B007_29", "gameIndex": 177, "tier": "silver", "name": {"en": "Spend the money quickly Mr. Bond"}, "description": {"en": "Earn 10,000 XP in total in the campaign."}},
+        {"id": "B007_30", "gameIndex": 156, "tier": "bronze", "name": {"en": "Distracting"}, "description": {"en": "Distract an enemy."}},
+        {"id": "B007_31", "gameIndex": 167, "tier": "bronze", "name": {"en": "Positively shocking!"}, "description": {"en": "Take down two enemies with a single shock dart."}},
+        {"id": "B007_32", "gameIndex": 158, "tier": "bronze", "name": {"en": "Master at Arms"}, "description": {"en": "Get a kill with every class of weapon."}},
+        {"id": "B007_33", "gameIndex": 137, "tier": "bronze", "name": {"en": "Challenger"}, "description": {"en": "Earn at least one star in every Challenges mission."}},
+        {"id": "B007_34", "gameIndex": 138, "tier": "silver", "name": {"en": "All That Glitters"}, "description": {"en": "Earn three stars in any Challenges mission."}},
+        {"id": "B007_35", "gameIndex": 139, "tier": "bronze", "name": {"en": "Shooting Star"}, "description": {"en": "Earn 30% of all the stars in Challenges."}},
+        {"id": "B007_36", "gameIndex": 140, "tier": "bronze", "name": {"en": "Star Struck"}, "description": {"en": "Earn 60% of all the stars in Challenges."}},
+        {"id": "B007_37", "gameIndex": 141, "tier": "gold", "name": {"en": "Fascination with all things gold"}, "description": {"en": "Earn every star in Challenges."}}
+    ]
+}

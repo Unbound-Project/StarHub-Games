@@ -1,0 +1,12 @@
+{
+    "name": "Call of Duty: Black Ops II",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010CF00", "region": "USA", "productCode": "WUP-P-AECE"},
+            {"titleId": "0005000010113400", "region": "EUR", "productCode": "WUP-P-AECP", "languages": "English, French"},
+            {"titleId": "0005000010113500", "region": "EUR", "productCode": "WUP-P-AECI", "languages": "Spanish, Italian"},
+            {"titleId": "0005000010113700", "region": "EUR", "productCode": "WUP-P-AECD", "languages": "German"},
+            {"titleId": "000500001011B400", "region": "JPN", "productCode": "WUP-P-AECJ"}
+        ]
+    }
+}

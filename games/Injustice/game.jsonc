@@ -1,0 +1,10 @@
+{
+    "name": "Injustice: Gods Among Us",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010111700", "region": "USA", "productCode": "WUP-P-AJSE"},
+            {"titleId": "0005000010111A00", "region": "EUR", "productCode": "WUP-P-AJSP"},
+            {"titleId": "0005000010140700", "region": "JPN", "productCode": "WUP-P-AJSJ"}
+        ]
+    }
+}

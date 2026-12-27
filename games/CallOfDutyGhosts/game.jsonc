@@ -1,0 +1,11 @@
+{
+    "name": "Call of Duty: Ghosts",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010146800", "region": "USA", "productCode": "WUP-P-ACPE"},
+            {"titleId": "0005000010156100", "region": "EUR", "productCode": "WUP-P-ACPP", "languages": "English, French, German"},
+            {"titleId": "0005000010157600", "region": "EUR", "productCode": "WUP-P-ACPI", "languages": "Spanish, Italian"},
+            {"titleId": "0005000010157900", "region": "JPN", "productCode": "WUP-P-ACPJ"}
+        ]
+    }
+}

@@ -23,10 +23,14 @@ jobs:
       - run: python tools/check.py
       - run: python -m unittest discover -s tests
       - run: python tools/build.py
+      # Only what the next job needs, for a day: everything built is over 100 MB, and storage is limited.
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
         with:
-          name: built-files
-          path: out
+          name: 3ds-games
+          path: out/3ds/achievements
+          if-no-files-found: error
+          retention-days: 1
 
   # Only this job can write to the repository, and it runs none of the tools.
   publish-3ds:
@@ -41,18 +45,18 @@ jobs:
           path: repository
       - uses: actions/download-artifact@v4
         with:
-          name: built-files
-          path: built
+          name: 3ds-games
+          path: achievements
       - name: Update the 3ds branch
         working-directory: repository
         run: |
-          if ! ls ../built/3ds/achievements/games/*/definitions.txt > /dev/null; then
+          if ! ls ../achievements/games/*/definitions.txt > /dev/null; then
             echo "No 3DS games were built, so the branch is left as it is."
             exit 1
           fi
           # The branch is always one commit, so old pictures don't pile up in the repository.
           git switch -q --orphan built-3ds
-          cp -R ../built/3ds/achievements .
+          cp -R ../achievements .
           echo "Made by GitHub from the main branch, for the 3DS app to download. Don't edit it: change main instead." > README.md
           git add -A
           if git fetch -q --depth=1 origin refs/heads/3ds &&

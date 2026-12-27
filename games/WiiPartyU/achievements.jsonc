@@ -1,0 +1,48 @@
+// Wii Party U achievements: the game's own 30 Amazing Feats (Records >
+// Your Amazing Feats), in the game's order. From the game itself (EUR, 0005000010137E00, v1):
+//   id         WPU_<n>: n = gameIndex
+//   gameIndex  the feat's number, 1-30: earned when the game's flag n + 17 is on (see the plugin's
+//              WiiPartyUFeats)
+//   name, description  common/mess/EU_English/record.msbt, rec_miracle_title_* / rec_miracle_detail_*
+//   image      the feat's game as the Records screen shows it (record/ranking_lc.arc), one file shared by
+//              a game's feats
+// Tiers aren't in the game: they're ours, spread like a PlayStation trophy list: gold for the three
+// exact-distance ties, silver for the other all-4-players ties and the hardest skill feats, bronze for the rest.
+// Most feats need 4 players.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "WPU_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Dice Control"}, "description": {"en": "Roll the same number (any number but 0) 10 times in a row in GamePad Island."}},
+        {"id": "WPU_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Fashion Foes"}, "description": {"en": "4 players with the same costume appear onstage in consecutive order in Mii Fashion Plaza."}},
+        {"id": "WPU_03", "gameIndex": 3, "tier": "silver", "name": {"en": "Extreme Teams"}, "description": {"en": "All 4 players build the same team (Matching Team or higher) in the same round in Teammate Madness."}},
+        {"id": "WPU_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Balldozer Rush"}, "description": {"en": "Drop 20 balls in one round in The Balldozer."}},
+        {"id": "WPU_05", "gameIndex": 5, "tier": "silver", "name": {"en": "Crowd Control"}, "description": {"en": "All 4 players end up occupying the same space in Highway Rollers."}},
+        {"id": "WPU_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Amazing Roll!"}, "description": {"en": "Roll the same number on all of your dice (either 7 or 10 dice total) in Highway Rollers."}, "picture": "WPU_05"},
+        {"id": "WPU_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Fantastic Flipper"}, "description": {"en": "Pick the same token 6 times in a row in Mii-in-a-Row."}},
+        {"id": "WPU_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Fancy Fielding"}, "description": {"en": "All balls hit during a single game of Tabletop Baseball are caught by fielders."}},
+        {"id": "WPU_09", "gameIndex": 9, "tier": "silver", "name": {"en": "The Grandest Slam"}, "description": {"en": "Hit a home run with 3 bases occupied and 2 outs in the last inning to win the game in Tabletop Baseball."}, "picture": "WPU_08"},
+        {"id": "WPU_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Sudden Striker"}, "description": {"en": "Score a goal within 3 seconds of kick-off in Tabletop Football."}},
+        {"id": "WPU_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Snappy Scratcher"}, "description": {"en": "Find 3 Mii characters in your first turn in Scratch 'n' Find to win the game."}},
+        {"id": "WPU_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Dead Heat"}, "description": {"en": "Both cars cross the finish line at the same time within 10 seconds of starting in Slot Car Circuit."}},
+        {"id": "WPU_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Triple Catch"}, "description": {"en": "Catch 3 goldfish at once in Fishing Buddies."}},
+        {"id": "WPU_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Smashtastic!"}, "description": {"en": "Press the correct buttons 1,000 times with 4 players in Button Battle."}},
+        {"id": "WPU_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Demolition Derby"}, "description": {"en": "Demolish ten or more rows at once in Demolition Row."}},
+        {"id": "WPU_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Balance Busters"}, "description": {"en": "All 4 players reach the end goal in Cliff Riders."}},
+        {"id": "WPU_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Perfect Timing"}, "description": {"en": "All 4 players land with the same number of seconds remaining in Safe Landings."}},
+        {"id": "WPU_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Dart Domination"}, "description": {"en": "All 4 players score 100 or more points without missing the target in Jumping Target."}},
+        {"id": "WPU_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Rulers of the Rink"}, "description": {"en": "All 4 players earn the same score (20 points or more) in Ice Spinners."}},
+        {"id": "WPU_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Fleet Footed"}, "description": {"en": "All 4 players perform each jump perfectly to complete the game in Water Walkers."}},
+        {"id": "WPU_21", "gameIndex": 21, "tier": "silver", "name": {"en": "Safari Stand-off"}, "description": {"en": "All 4 players finish at the same time in Safari Hustle."}},
+        {"id": "WPU_22", "gameIndex": 22, "tier": "gold", "name": {"en": "Going the Distance"}, "description": {"en": "All 4 players slide the exact same distance (more than zero metres) in Super Snow Sliders."}},
+        {"id": "WPU_23", "gameIndex": 23, "tier": "silver", "name": {"en": "Drop of Destiny"}, "description": {"en": "All 4 players earn the same score (more than 0 points) after dropping 3 tokens in Token Drop."}},
+        {"id": "WPU_24", "gameIndex": 24, "tier": "gold", "name": {"en": "Sky's the Limit"}, "description": {"en": "All 4 players fly the exact same distance (more than zero metres) in Twisted Flight."}},
+        {"id": "WPU_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Survival of the Fittest"}, "description": {"en": "All 4 players manage to remain on the pool table until the very end in Pool Party."}},
+        {"id": "WPU_26", "gameIndex": 26, "tier": "silver", "name": {"en": "On a Roll"}, "description": {"en": "All 4 players finish the race at the exact same time in River Rollin'."}},
+        {"id": "WPU_27", "gameIndex": 27, "tier": "gold", "name": {"en": "Virtuoso Vaulters"}, "description": {"en": "All 4 players vault themselves the exact same distance (more than zero metres) in Mii Vaulters."}},
+        {"id": "WPU_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Saddle Masters"}, "description": {"en": "All 4 players manage to stay on their horses to the very end without making any mistakes in Balance Broncos."}},
+        {"id": "WPU_29", "gameIndex": 29, "tier": "silver", "name": {"en": "Consistent Distance"}, "description": {"en": "All 4 players were the exact same distance from the target in Freeze!"}},
+        {"id": "WPU_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Ramblin' Scramblers"}, "description": {"en": "All 4 players earn the exact same score (more than zero points) in Apple Scramble."}}
+    ]
+}

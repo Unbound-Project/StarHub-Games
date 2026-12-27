@@ -1,0 +1,10 @@
+{
+    "name": "Wii Party U",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010137D00", "region": "USA", "productCode": "WUP-P-ANXE"},
+            {"titleId": "0005000010137E00", "region": "EUR", "productCode": "WUP-P-ANXP"},
+            {"titleId": "000500001011A800", "region": "JPN", "productCode": "WUP-P-ANXJ"}
+        ]
+    }
+}

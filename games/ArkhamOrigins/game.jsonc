@@ -1,0 +1,10 @@
+{
+    "name": "Batman: Arkham Origins",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010137C00", "region": "USA", "productCode": "WUP-P-AZEE"},
+            {"titleId": "0005000010136C00", "region": "EUR", "productCode": "WUP-P-AZEP"},
+            {"titleId": "0005000010154600", "region": "JPN", "productCode": "WUP-P-AZEJ"}
+        ]
+    }
+}

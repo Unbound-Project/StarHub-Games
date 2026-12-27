@@ -1,0 +1,9 @@
+{
+    "name": "The Amazing Spider-Man",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001011C300", "region": "USA", "productCode": "WUP-P-AMZE"},
+            {"titleId": "0005000010128300", "region": "EUR", "productCode": "WUP-P-AMZP"}
+        ]
+    }
+}

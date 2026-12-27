@@ -1,0 +1,60 @@
+// Just Dance 2017 achievements.
+//
+// The Wii U game (wiiu_ua_engine_f.rpx, EUR update v32) keeps UbiArt's reward system: JD_RewardManager loads
+// enginedata/gameconfig/rewardlist.isg.ckd (REWARD_1 to REWARD_62 with their conditions) and checks them as you play.
+// Wii U never creates the platform adapter that would turn a met reward into a console achievement, but the manager
+// still calls its "reward met" function, which the plugin catches. "id" is JD17_<n> and "gameIndex" n, n being both
+// the game's REWARD_<n> and the PlayStation 4 trophy number (the lists match name for name; REWARD_41-62 are
+// Uplay-only and the platinum is left out).
+//
+// Left out: 31 and 32 (beat a Boss and enter a Tournament in World Dance Floor: online matchmaking). Friends' Dancer
+// Cards and the challenger trophies (16-20) need Ubisoft's online service but aren't matchmaking.
+//
+// Names, tiers and images: PSNProfiles' PS4 trophies (https://psnprofiles.com/trophies/5486-just-dance-2017; the PS3
+// list, 5446, follows Just Dance 2015's and doesn't match this game), scaled to 128x128; descriptions are the
+// trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "JD17_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Welcome to Just Dance® 2017!"}, "description": {"en": "Finish your first song."}},
+        {"id": "JD17_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Finding your feet"}, "description": {"en": "Get 3 stars on a song."}},
+        {"id": "JD17_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Just Dance Warm-up"}, "description": {"en": "Get 3 stars on 5 different songs."}},
+        {"id": "JD17_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "NAILED it!"}, "description": {"en": "Get 5 stars on a song."}},
+        {"id": "JD17_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Born to Perform"}, "description": {"en": "Get 5 stars on 5 different songs."}},
+        {"id": "JD17_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Solid Gold Performance"}, "description": {"en": "Hit every Gold Move in a song."}},
+        {"id": "JD17_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "You're GOLD, Gold!"}, "description": {"en": "Hit every Gold Move in 5 songs."}},
+        {"id": "JD17_08", "gameIndex": 8, "tier": "silver", "name": {"en": "It's all Good!"}, "description": {"en": "Finish a song scoring only Good moves or better."}},
+        {"id": "JD17_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "You've got a friend in me..."}, "description": {"en": "Finish 5 songs with 2 or more players dancing."}},
+        {"id": "JD17_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Perfect Finish!"}, "description": {"en": "Score a Perfect on a song's last move (Mash-Ups excluded)."}},
+        {"id": "JD17_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "The perfect combo"}, "description": {"en": "Score 10 Perfect moves in a row in any song."}},
+        {"id": "JD17_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Dance Crew"}, "description": {"en": "Earn 4 Jewels on a song in Collaborative mode."}},
+        {"id": "JD17_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Funky Four!"}, "description": {"en": "Earn 10 Jewels on a song in Collaborative mode."}},
+        {"id": "JD17_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Out of this world!"}, "description": {"en": "Get 3 stars on every song (no Alternates or Mash-Ups)."}},
+        {"id": "JD17_15", "gameIndex": 15, "tier": "silver", "name": {"en": "The ULTIMATE Just Dance fan"}, "description": {"en": "Get 5 stars on every song (no Alternates or Mash-Ups)."}},
+        {"id": "JD17_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Low Profiling"}, "description": {"en": "Look at a friend's Dancer Card (needs Ubisoft's online service)."}},
+        {"id": "JD17_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Come at me!"}, "description": {"en": "Beat a challenger's score (needs Ubisoft's online service)."}},
+        {"id": "JD17_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Bring it on!"}, "description": {"en": "Beat 10 challengers' scores (needs Ubisoft's online service)."}},
+        {"id": "JD17_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Competitive Spirit"}, "description": {"en": "Beat 50 challengers' scores (needs Ubisoft's online service)."}},
+        {"id": "JD17_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Take all comers"}, "description": {"en": "Beat 100 challengers' scores (needs Ubisoft's online service)."}},
+        {"id": "JD17_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Variety Act"}, "description": {"en": "Dance a solo, a duet, a trio and a 4-dancer song."}},
+        {"id": "JD17_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "First purchase!"}, "description": {"en": "Spend 500 Mojo."}},
+        {"id": "JD17_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Loaded!"}, "description": {"en": "Spend 2,000 Mojo."}},
+        {"id": "JD17_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Make it RAIN!"}, "description": {"en": "Spend 5,000 Mojo."}},
+        {"id": "JD17_25", "gameIndex": 25, "tier": "silver", "name": {"en": "I Want It ALL!"}, "description": {"en": "Unlock everything you can buy with Mojo (DLC not needed)."}},
+        {"id": "JD17_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Gonna make you Sweat!"}, "description": {"en": "Dance a Sweat playlist to the end."}},
+        {"id": "JD17_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "I got the power!"}, "description": {"en": "Create a playlist of your own."}},
+        {"id": "JD17_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "First quest"}, "description": {"en": "Finish first on a Dance Quest (any difficulty)."}},
+        {"id": "JD17_29", "gameIndex": 29, "tier": "silver", "name": {"en": "Gold Rush"}, "description": {"en": "Finish first on every Dance Quest (any difficulty)."}},
+        {"id": "JD17_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Complete your journey"}, "description": {"en": "Finish first on every Dance Quest on Hard."}},
+        {"id": "JD17_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "A long road ahead"}, "description": {"en": "Reach level 5."}},
+        {"id": "JD17_34", "gameIndex": 34, "tier": "gold", "name": {"en": "What? Already???"}, "description": {"en": "Reach the highest level."}},
+        {"id": "JD17_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Like a rollercoaster!"}, "description": {"en": "Dance a Just Dance Machine experiment."}},
+        {"id": "JD17_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Need more energy!"}, "description": {"en": "Fill the Just Dance Machine ship battery to 50%."}},
+        {"id": "JD17_37", "gameIndex": 37, "tier": "gold", "name": {"en": "To infinite and beyond!"}, "description": {"en": "Fill the Just Dance Machine ship battery to 100%."}},
+        {"id": "JD17_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "That's a start!"}, "description": {"en": "Reach the Superstar rank on a song."}},
+        {"id": "JD17_39", "gameIndex": 39, "tier": "gold", "name": {"en": "Dance Master"}, "description": {"en": "Reach the Superstar rank on every song."}},
+        {"id": "JD17_40", "gameIndex": 40, "tier": "gold", "name": {"en": "Dance Quest Master!!!"}, "description": {"en": "Finish first on every Dance Quest on Superstar difficulty."}}
+    ]
+}

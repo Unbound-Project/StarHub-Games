@@ -1,0 +1,63 @@
+// The Amazing Spider-Man achievements.
+//
+// The game keeps its AchievementManager, emptied on Wii U but still called: AwardAchievement(n) for trophy n+1
+// (the numbering checked against the Steam stats the same code reports), Check functions with running counts
+// (combo, Signature Moves, Web-Rush chain...), whose thresholds are the trophies', and mission data's actions.
+// The plugin catches all three. "id" is ASM_<n> and "gameIndex" n, n being the PlayStation trophy number
+// (1-46; 0, the platinum, is left out).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1505-the-amazing-spider-man),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "ASM_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Peter Parker"}, "description": {"en": "Finish the game on Human difficulty."}},
+        {"id": "ASM_02", "gameIndex": 2, "tier": "silver", "name": {"en": "Vigilante"}, "description": {"en": "Finish the game on Hero difficulty."}},
+        {"id": "ASM_03", "gameIndex": 3, "tier": "gold", "name": {"en": "Spider-Man"}, "description": {"en": "Finish the game on Super Hero difficulty."}},
+        {"id": "ASM_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "On the Fly"}, "description": {"en": "Collect all 700 Spider-Man Comic Pages."}},
+        {"id": "ASM_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Librarian"}, "description": {"en": "Collect every magazine."}},
+        {"id": "ASM_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Tech Savvy"}, "description": {"en": "Collect every hidden Tech Piece."}},
+        {"id": "ASM_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Corporate"}, "description": {"en": "Collect every Oscorp Manual."}},
+        {"id": "ASM_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Journalist"}, "description": {"en": "Collect all the audio evidence."}},
+        {"id": "ASM_09", "gameIndex": 9, "tier": "silver", "name": {"en": "I'm on a Roll!"}, "description": {"en": "Reach a 42-hit combo."}},
+        {"id": "ASM_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "FYI I'm Spider-Man"}, "description": {"en": "Perform 25 Signature Moves."}},
+        {"id": "ASM_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Haymaker"}, "description": {"en": "Land a Web-Rush punch."}},
+        {"id": "ASM_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Keep It Together"}, "description": {"en": "Hold 6 enemies in webs at the same time."}},
+        {"id": "ASM_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Stick to the Plan"}, "description": {"en": "Defeat 50 enemies with Stealth Takedowns."}},
+        {"id": "ASM_14", "gameIndex": 14, "tier": "silver", "name": {"en": "All Tied Up"}, "description": {"en": "Defeat 100 enemies with Stealth Takedowns."}},
+        {"id": "ASM_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Who's the Prey?"}, "description": {"en": "Win the first fight against the Hunter robots."}},
+        {"id": "ASM_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Beating the Odds"}, "description": {"en": "Win the second fight against the Hunter robots."}},
+        {"id": "ASM_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Siege Averted"}, "description": {"en": "Defeat the S-01."}},
+        {"id": "ASM_18", "gameIndex": 18, "tier": "silver", "name": {"en": "Big Apple, Big Worm"}, "description": {"en": "Defeat the S-02."}},
+        {"id": "ASM_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Tomorrow Is Saved"}, "description": {"en": "Defeat the S-03."}},
+        {"id": "ASM_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Clean Victory"}, "description": {"en": "Defeat a Hunter without using your Web-Shooters."}},
+        {"id": "ASM_21", "gameIndex": 21, "tier": "silver", "name": {"en": "The Sky Is the Limit"}, "description": {"en": "Defeat the S-01 without touching the ground."}},
+        {"id": "ASM_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Apparent Defeat"}, "description": {"en": "Defeat Iguana."}},
+        {"id": "ASM_23", "gameIndex": 23, "tier": "silver", "name": {"en": "Switched Off"}, "description": {"en": "Rescue Alistaire Smythe."}},
+        {"id": "ASM_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Down for the Count"}, "description": {"en": "Defeat Rhino in the sewers."}},
+        {"id": "ASM_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Tail? You Lose"}, "description": {"en": "Defeat Scorpion in quarantine."}},
+        {"id": "ASM_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Jinxed"}, "description": {"en": "Defeat Felicia."}},
+        {"id": "ASM_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Smell You Later"}, "description": {"en": "Defeat Vermin."}},
+        {"id": "ASM_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Deeply Sorry"}, "description": {"en": "Defeat Nattie."}},
+        {"id": "ASM_29", "gameIndex": 29, "tier": "silver", "name": {"en": "Welcome Back, Friend"}, "description": {"en": "Defeat Lizard."}},
+        {"id": "ASM_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Lightweight Champion"}, "description": {"en": "Defeat 100 enemies."}},
+        {"id": "ASM_31", "gameIndex": 31, "tier": "silver", "name": {"en": "Middleweight Champion"}, "description": {"en": "Defeat 500 enemies."}},
+        {"id": "ASM_32", "gameIndex": 32, "tier": "gold", "name": {"en": "Heavyweight Champion"}, "description": {"en": "Defeat 1000 enemies."}},
+        {"id": "ASM_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Ultimate Spider-Man"}, "description": {"en": "Buy every upgrade."}},
+        {"id": "ASM_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Amazing Spider-Man"}, "description": {"en": "Unlock all the concept art."}},
+        {"id": "ASM_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Sky Captain"}, "description": {"en": "Chain 10 Web-Rushes in the city."}},
+        {"id": "ASM_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Sanitized"}, "description": {"en": "Rescue every infected civilian."}},
+        {"id": "ASM_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Peace of Mind"}, "description": {"en": "Return every escapee to the police."}},
+        {"id": "ASM_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Car Hopper"}, "description": {"en": "Clear every car chase."}},
+        {"id": "ASM_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Negotiator"}, "description": {"en": "Resolve every police deadlock."}},
+        {"id": "ASM_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Call Interrupted"}, "description": {"en": "Destroy a Seeker before it can call a Hunter."}},
+        {"id": "ASM_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Friendly Neighbor"}, "description": {"en": "Save a hostage caught in a petty crime."}},
+        {"id": "ASM_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "The Camera Loves You"}, "description": {"en": "Complete every XTreme Video challenge."}},
+        {"id": "ASM_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "A Dash of Spider"}, "description": {"en": "Complete every XTreme Race challenge."}},
+        {"id": "ASM_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Gladiator"}, "description": {"en": "Complete every Oscorp Secret Research Lab."}},
+        {"id": "ASM_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Speed Bump Ahead"}, "description": {"en": "Defeat Rhino in the city."}},
+        {"id": "ASM_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Pest Control"}, "description": {"en": "Defeat Scorpion in the city."}}
+    ]
+}

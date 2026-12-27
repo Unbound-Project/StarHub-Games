@@ -1,0 +1,10 @@
+{
+    "name": "Nintendo Land",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010102000", "region": "USA", "productCode": "WUP-P-ALCE"},
+            {"titleId": "0005000010102100", "region": "EUR", "productCode": "WUP-P-ALCP"},
+            {"titleId": "0005000010101F00", "region": "JPN", "productCode": "WUP-P-ALCJ"}
+        ]
+    }
+}

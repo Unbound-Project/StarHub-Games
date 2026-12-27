@@ -1,0 +1,10 @@
+{
+    "name": "Wii Sports Club",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010144D00", "region": "USA", "productCode": "WUP-P-AWSE"},
+            {"titleId": "0005000010144E00", "region": "EUR", "productCode": "WUP-P-AWSP"},
+            {"titleId": "000500001012F100", "region": "JPN", "productCode": "WUP-P-AWSJ"}
+        ]
+    }
+}

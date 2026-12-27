@@ -1,0 +1,9 @@
+{
+    "name": "Skylanders Trap Team",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001017C600", "region": "USA", "productCode": "WUP-P-BK7E"},
+            {"titleId": "0005000010181F00", "region": "EUR", "productCode": "WUP-P-BK7P"}
+        ]
+    }
+}

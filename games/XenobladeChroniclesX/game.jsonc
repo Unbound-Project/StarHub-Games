@@ -1,0 +1,10 @@
+{
+    "name": "Xenoblade Chronicles X",
+    "wiiu": {
+        "releases": [
+            {"titleId": "00050000101C4D00", "region": "USA", "productCode": "WUP-P-AX5E"},
+            {"titleId": "00050000101C4C00", "region": "EUR", "productCode": "WUP-P-AX5D"},
+            {"titleId": "0005000010116100", "region": "JPN", "productCode": "WUP-P-AX5J"}
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Bayonetta 2",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010172600", "region": "USA", "productCode": "WUP-P-AQUE"},
+            {"titleId": "0005000010172700", "region": "EUR", "productCode": "WUP-P-AQUP"},
+            {"titleId": "000500001011B900", "region": "JPN", "productCode": "WUP-P-AQUJ"}
+        ]
+    }
+}

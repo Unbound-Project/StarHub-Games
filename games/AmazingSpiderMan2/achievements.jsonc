@@ -1,0 +1,63 @@
+// The Amazing Spider-Man 2 achievements.
+//
+// The game keeps its AchievementManager, emptied on Wii U but still called: AwardAchievement(n) for trophy n
+// (difficulty trophies 1-3 come from the script's AwardDifficultyAchievement), and the count checks
+// (CheckAchievementCompletion(count, n), signature moves, enemies defeated), whose thresholds are the
+// trophies'. The plugin catches them. "id" is ASM2_<n> and "gameIndex" n, n being the PlayStation trophy
+// number (1-46; 0, the platinum, is left out).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/2586-the-amazing-spider-man-2),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "ASM2_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Human"}, "description": {"en": "Finish the game on Human difficulty."}},
+        {"id": "ASM2_02", "gameIndex": 2, "tier": "silver", "name": {"en": "Hero"}, "description": {"en": "Finish the game on Hero difficulty."}},
+        {"id": "ASM2_03", "gameIndex": 3, "tier": "gold", "name": {"en": "Super Hero"}, "description": {"en": "Finish the game on Super Hero difficulty."}},
+        {"id": "ASM2_04", "gameIndex": 4, "tier": "silver", "name": {"en": "Bookworm"}, "description": {"en": "Collect every Spider-Man comic book."}},
+        {"id": "ASM2_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Lover"}, "description": {"en": "Find every part of Black Cat's journal."}},
+        {"id": "ASM2_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Special Agent"}, "description": {"en": "Find every part of Menken's journal."}},
+        {"id": "ASM2_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Investigator"}, "description": {"en": "Find every part of the Detective's journal."}},
+        {"id": "ASM2_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "I'm on a Roll!"}, "description": {"en": "Reach a 42-hit combo."}},
+        {"id": "ASM2_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Stay Down!"}, "description": {"en": "Perform 15 Signature Moves."}},
+        {"id": "ASM2_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Breaker"}, "description": {"en": "Destroy 20 pieces of body armor."}},
+        {"id": "ASM2_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Know Your Enemies"}, "description": {"en": "Unlock every character bio."}},
+        {"id": "ASM2_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Reporter"}, "description": {"en": "Complete every photo challenge."}},
+        {"id": "ASM2_13", "gameIndex": 13, "tier": "silver", "name": {"en": "All Tied Up"}, "description": {"en": "Defeat 50 enemies with Stealth Takedowns."}},
+        {"id": "ASM2_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Hunter of Killers"}, "description": {"en": "Photograph every Cletus Kasady symbol."}},
+        {"id": "ASM2_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Drop It!"}, "description": {"en": "Disarm 50 enemies."}},
+        {"id": "ASM2_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Shocking!"}, "description": {"en": "Defeat Shocker."}},
+        {"id": "ASM2_17", "gameIndex": 17, "tier": "silver", "name": {"en": "The Hunter, Hunted"}, "description": {"en": "Defeat Kraven."}},
+        {"id": "ASM2_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Lovers' Quarrel"}, "description": {"en": "Defeat Black Cat."}},
+        {"id": "ASM2_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Is It Over?"}, "description": {"en": "Defeat Cletus Kasady."}},
+        {"id": "ASM2_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "You Are Under Arrest"}, "description": {"en": "Defeat Kingpin."}},
+        {"id": "ASM2_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "The Green Goblin"}, "description": {"en": "Defeat the Green Goblin."}},
+        {"id": "ASM2_22", "gameIndex": 22, "tier": "silver", "name": {"en": "Switch Off"}, "description": {"en": "Defeat Electro."}},
+        {"id": "ASM2_23", "gameIndex": 23, "tier": "gold", "name": {"en": "Now It Is Over"}, "description": {"en": "Defeat Carnage."}},
+        {"id": "ASM2_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Fashionista"}, "description": {"en": "Unlock every suit."}},
+        {"id": "ASM2_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Infiltration"}, "description": {"en": "Complete every hideout."}},
+        {"id": "ASM2_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Luchador!"}, "description": {"en": "Complete every combat challenge."}},
+        {"id": "ASM2_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Can't Hit Me"}, "description": {"en": "Pull off 30 multi-dodges."}},
+        {"id": "ASM2_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Timing Is Everything"}, "description": {"en": "Land 100 critical hits."}},
+        {"id": "ASM2_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Lightweight Champion"}, "description": {"en": "Defeat 100 enemies."}},
+        {"id": "ASM2_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Middleweight Champion"}, "description": {"en": "Defeat 300 enemies."}},
+        {"id": "ASM2_31", "gameIndex": 31, "tier": "silver", "name": {"en": "Heavyweight Champion"}, "description": {"en": "Defeat 500 enemies."}},
+        {"id": "ASM2_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Hero of the People"}, "description": {"en": "Save 50 civilians."}},
+        {"id": "ASM2_33", "gameIndex": 33, "tier": "gold", "name": {"en": "Ultimate Spider-Man"}, "description": {"en": "Bring every suit to its maximum level."}},
+        {"id": "ASM2_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "State of the Art"}, "description": {"en": "Unlock all the concept art."}},
+        {"id": "ASM2_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "True Hero"}, "description": {"en": "Raise your Heroism to the maximum."}},
+        {"id": "ASM2_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Enforcer"}, "description": {"en": "Resolve 10 police deadlocks."}},
+        {"id": "ASM2_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Fireman"}, "description": {"en": "Deal with 10 buildings on fire."}},
+        {"id": "ASM2_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Guardian Angel"}, "description": {"en": "Complete 10 rescues."}},
+        {"id": "ASM2_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Vigilante"}, "description": {"en": "Stop 10 petty crimes."}},
+        {"id": "ASM2_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Fast-Tracker"}, "description": {"en": "Complete 5 races."}},
+        {"id": "ASM2_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Master of the Web"}, "description": {"en": "Perform 50 Signature Moves."}},
+        {"id": "ASM2_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Friendly Fire"}, "description": {"en": "Hurt Carnage with fire at least 3 times before defeating him."}},
+        {"id": "ASM2_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Shotgun"}, "description": {"en": "Get the Seismic Blast ability."}},
+        {"id": "ASM2_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Disintegrator"}, "description": {"en": "Get the Ionic Web ability."}},
+        {"id": "ASM2_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Aerial Break"}, "description": {"en": "Destroy an armored enemy with a Web-Strike."}},
+        {"id": "ASM2_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Sneaky"}, "description": {"en": "Complete a hideout without being spotted."}}
+    ]
+}

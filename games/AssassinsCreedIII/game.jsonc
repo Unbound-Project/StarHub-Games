@@ -1,0 +1,10 @@
+{
+    "name": "Assassin's Creed III",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010106B00", "region": "USA", "productCode": "WUP-P-ASSE"},
+            {"titleId": "000500001010F600", "region": "EUR", "productCode": "WUP-P-ASSP"},
+            {"titleId": "0005000010112400", "region": "JPN", "productCode": "WUP-P-ASSJ"}
+        ]
+    }
+}

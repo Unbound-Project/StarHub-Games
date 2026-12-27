@@ -1,0 +1,10 @@
+{
+    "name": "Batman: Arkham City Armoured Edition",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010AB00", "region": "USA", "productCode": "WUP-P-ABTE"},
+            {"titleId": "0005000010111300", "region": "EUR", "productCode": "WUP-P-ABTP"},
+            {"titleId": "0005000010112900", "region": "JPN", "productCode": "WUP-P-ABTJ"}
+        ]
+    }
+}

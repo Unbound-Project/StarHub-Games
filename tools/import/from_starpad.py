@@ -1,6 +1,8 @@
 """Moves one of StarPad's games here: its list, title IDs, icon and pictures. Only needed until all have moved.
 
-    python tools/import/from_starpad.py <StarPad's folder> <game folder name> [--banner bootTvTex.tga]
+    python tools/import/from_starpad.py <StarPad's folder> <game folder name> [--meta <the game's meta folder>]
+
+The banner comes from the meta folder, and so does the icon if StarPad has none.
 """
 import argparse
 import os
@@ -19,7 +21,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('starpad')
     parser.add_argument('folder')
-    parser.add_argument('--banner')
+    parser.add_argument('--meta')
     args = parser.parse_args()
     source = os.path.join(args.starpad, 'games', args.folder)
     target = os.path.join(repo.GAMES, args.folder)
@@ -33,7 +35,7 @@ def main():
         for line in file:
             if not line.startswith('//'):
                 break
-            comments.append(line[2:].strip('\n').removeprefix(' '))
+            comments.append(line[2:].strip('\n').removeprefix(' ').replace(', built into the Achievement Centre', ''))
 
     os.makedirs(os.path.join(target, 'achievements'))
     owners, achievements = {}, []
@@ -52,12 +54,15 @@ def main():
                     make_3ds_images.shrink(image, repo.PICTURE['wiiu']).save(path, optimize=True)
         achievements.append(new)
     writing.write_game(target, title['name'], {'wiiu': title['releases']})
-    writing.write_achievements(target, comments, achievements, old.get('engrave'))
+    writing.write_achievements(target, comments, achievements, {k: old[k] for k in repo.STARPAD_ONLY if k in old})
+    meta = {f.lower(): os.path.join(args.meta, f) for f in os.listdir(args.meta)} if args.meta else {}
     icon = os.path.join(source, 'icon.tga')
-    if os.path.exists(icon):
+    if not os.path.exists(icon):
+        icon = meta.get('icontex.tga')
+    if icon:
         Image.open(icon).save(os.path.join(target, 'icon_wiiu.png'), optimize=True)
-    if args.banner:
-        Image.open(args.banner).convert('RGB').save(os.path.join(target, 'banner_wiiu.png'), optimize=True)
+    if 'boottvtex.tga' in meta:
+        Image.open(meta['boottvtex.tga']).convert('RGB').save(os.path.join(target, 'banner_wiiu.png'), optimize=True)
     made = make_3ds_images.make(repo.Game(target))
     print('%s: %d achievements, %d pictures, %d made for 3DS' % (args.folder, len(achievements), len(owners), len(made)))
 

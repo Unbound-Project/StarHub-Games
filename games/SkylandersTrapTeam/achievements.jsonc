@@ -1,0 +1,61 @@
+// Skylanders Trap Team achievements.
+//
+// The game's scripts award achievements by setting the "Game Achievement" property to a number, which nothing
+// reads on Wii U; the plugin catches the setter. "id" is STT_<n> and "gameIndex" n, n being that number, taken
+// to be the PlayStation trophy's (1-46; 0, the platinum, is left out).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/2964-skylanders-trap-team),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "STT_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Soda Saver"}, "description": {"en": "Complete Chapter 1."}},
+        {"id": "STT_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Now YOU Know It All"}, "description": {"en": "Complete Chapter 2."}},
+        {"id": "STT_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Chompy Champ"}, "description": {"en": "Complete Chapter 3."}},
+        {"id": "STT_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Bird Buddy"}, "description": {"en": "Complete Chapter 4."}},
+        {"id": "STT_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Master of Chefs"}, "description": {"en": "Complete Chapter 5."}},
+        {"id": "STT_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Squid Seeker"}, "description": {"en": "Complete Chapter 6."}},
+        {"id": "STT_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Swamp Survivor"}, "description": {"en": "Complete Chapter 7."}},
+        {"id": "STT_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Dreamcatcher Catcher"}, "description": {"en": "Complete Chapter 8."}},
+        {"id": "STT_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Lumber Liberator"}, "description": {"en": "Complete Chapter 9."}},
+        {"id": "STT_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Aroma Avenger"}, "description": {"en": "Complete Chapter 10."}},
+        {"id": "STT_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Krankcase Kapturer"}, "description": {"en": "Complete Chapter 11."}},
+        {"id": "STT_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Clock Crusader"}, "description": {"en": "Complete Chapter 12."}},
+        {"id": "STT_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Back From the Future"}, "description": {"en": "Complete Chapter 13."}},
+        {"id": "STT_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Rocket Recoverer"}, "description": {"en": "Complete Chapter 14."}},
+        {"id": "STT_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Squadron Star"}, "description": {"en": "Complete Chapter 15."}},
+        {"id": "STT_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Desert Dominator"}, "description": {"en": "Complete Chapter 16."}},
+        {"id": "STT_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Royal Flusher"}, "description": {"en": "Complete Chapter 17."}},
+        {"id": "STT_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Kaos Komeuppance"}, "description": {"en": "Complete Chapter 18."}},
+        {"id": "STT_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Statue Smasher"}, "description": {"en": "In Chapter 3, destroy 4 stone Chompy heads."}},
+        {"id": "STT_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Preemptive Power"}, "description": {"en": "In Chapter 4, destroy a Dropship."}},
+        {"id": "STT_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Cannon Completest"}, "description": {"en": "In Chapter 5, destroy 8 Troll Transports in the flying section."}},
+        {"id": "STT_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Pipe Down"}, "description": {"en": "In Chapter 6, use the crane on Dredger's Yacht to destroy 4 stacks of pipes."}},
+        {"id": "STT_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "No Coins Left Behind"}, "description": {"en": "In Chapter 7, collect 20 coins while following Marsha through the mist."}},
+        {"id": "STT_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Ball Sprawler"}, "description": {"en": "In Chapter 8, knock 12 Golden Balls off the waterfall in the Meditative Pool area."}},
+        {"id": "STT_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Evilikin Eliminator"}, "description": {"en": "In Chapter 9, shoot 20 Evilikin Runners in the flying section."}},
+        {"id": "STT_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "No Goo For You!"}, "description": {"en": "In Chapter 10, reach Splash Station without taking damage from goo."}},
+        {"id": "STT_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Ride the Rails"}, "description": {"en": "In Chapter 11, ride the train to the end of the line."}},
+        {"id": "STT_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Da Pinchy Defacer"}, "description": {"en": "In Chapter 12, destroy 5 Da Pinchy statues."}},
+        {"id": "STT_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Just to be Safe"}, "description": {"en": "In Chapter 13, take down every shield unit in the flying section."}},
+        {"id": "STT_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Exhaust All Possibilities"}, "description": {"en": "In Chapter 14, finish the arena battle without being hit by rocket exhaust."}},
+        {"id": "STT_31", "gameIndex": 31, "tier": "silver", "name": {"en": "Look Ma, No Rockets!"}, "description": {"en": "In Chapter 15, shoot down 30 Air Pirates without using rockets."}},
+        {"id": "STT_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Garden Gladiator"}, "description": {"en": "In Chapter 16, destroy 10 cacti."}},
+        {"id": "STT_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Highwire Act"}, "description": {"en": "In Chapter 17, finish all the tile floor puzzles without falling."}},
+        {"id": "STT_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Do a Barrel Roll"}, "description": {"en": "In Chapter 18, collect 9 coins while falling down the Machine Heart."}},
+        {"id": "STT_35", "gameIndex": 35, "tier": "gold", "name": {"en": "Savior of Skylands IV"}, "description": {"en": "Complete Story Mode on any difficulty."}},
+        {"id": "STT_36", "gameIndex": 36, "tier": "gold", "name": {"en": "Dream a Little Nightmare"}, "description": {"en": "Complete Story Mode on Nightmare."}},
+        {"id": "STT_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Kaos Mode Master"}, "description": {"en": "Defeat 100 enemies in Kaos Mode."}},
+        {"id": "STT_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Star Star"}, "description": {"en": "Earn 50 stars in Kaos Mode."}},
+        {"id": "STT_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Arena Mogul"}, "description": {"en": "Unlock Brock's special arena."}},
+        {"id": "STT_40", "gameIndex": 40, "tier": "gold", "name": {"en": "Chairman of the Rumble Club"}, "description": {"en": "Complete every Arena level."}},
+        {"id": "STT_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Not Out of Your Element"}, "description": {"en": "Unlock an Elemental area."}},
+        {"id": "STT_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Hero Hunter"}, "description": {"en": "Capture 10 villains."}},
+        {"id": "STT_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Skystones Scavenger"}, "description": {"en": "Collect 20 Skystones."}},
+        {"id": "STT_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "All the Way Up!"}, "description": {"en": "Level a Skylander up to level 20."}},
+        {"id": "STT_45", "gameIndex": 45, "tier": "silver", "name": {"en": "Wow, That's Tough!"}, "description": {"en": "Reach Portal Master Rank 5."}},
+        {"id": "STT_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Road to Redemption"}, "description": {"en": "Complete a captured villain's quest."}}
+    ]
+}

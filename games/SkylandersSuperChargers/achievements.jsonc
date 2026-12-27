@@ -1,0 +1,56 @@
+// Skylanders SuperChargers achievements.
+//
+// The game keeps its own Accolades, and each accolade's data still names its PlayStation trophy (_trophyId),
+// though the Wii U build never reads it. The plugin reports the trophy of each accolade the console's
+// primary user completes. "id" is SSC_<n> and "gameIndex" n, n being that trophy number (1-40; 0, the
+// platinum, is left out), taken to be the PlayStation list's order.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/3892-skylanders-superchargers),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "SSC_01", "gameIndex": 1, "tier": "gold", "name": {"en": "Eon's Elite"}, "description": {"en": "Complete Story Mode on Nightmare."}},
+        {"id": "SSC_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Jail Break"}, "description": {"en": "Beat The Rift to Skylands on any difficulty."}},
+        {"id": "SSC_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Sock Sniffer"}, "description": {"en": "Beat The Cloudbreather's Crag on any difficulty."}},
+        {"id": "SSC_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Cloud Kingdom Clearer"}, "description": {"en": "Beat The Cloud Kingdom on any difficulty."}},
+        {"id": "SSC_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Back Where You Belong"}, "description": {"en": "Beat Land of the Undead on any difficulty."}},
+        {"id": "SSC_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Brawl to the Wall"}, "description": {"en": "Beat Battlebrawl Island on any difficulty."}},
+        {"id": "SSC_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Knowledge Is Power"}, "description": {"en": "Beat The Spell Punk Library on any difficulty."}},
+        {"id": "SSC_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Yard Work"}, "description": {"en": "Beat Gadfly Glades on any difficulty."}},
+        {"id": "SSC_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Chicken Bites"}, "description": {"en": "Beat Cap'n Cluck's Chicken HQ on any difficulty."}},
+        {"id": "SSC_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Vacation Getaway"}, "description": {"en": "Beat Monstrous Isles on any difficulty."}},
+        {"id": "SSC_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Demolition Derby"}, "description": {"en": "Beat Ridepocalypse Demo Derby on any difficulty."}},
+        {"id": "SSC_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Power of Attraction"}, "description": {"en": "Beat Vault of the Ancients on any difficulty."}},
+        {"id": "SSC_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Raiding the Raiders"}, "description": {"en": "Beat The Bandit Train on any difficulty."}},
+        {"id": "SSC_14", "gameIndex": 14, "tier": "gold", "name": {"en": "Best Driver in Skylands"}, "description": {"en": "Earn every Land vehicle star."}},
+        {"id": "SSC_15", "gameIndex": 15, "tier": "gold", "name": {"en": "Light Giver"}, "description": {"en": "Defeat The Darkness on any difficulty."}},
+        {"id": "SSC_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Dime"}, "description": {"en": "Reach Portal Master Rank 10."}},
+        {"id": "SSC_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Quarter"}, "description": {"en": "Reach Portal Master Rank 25."}},
+        {"id": "SSC_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Quarter, Nickel, Dime"}, "description": {"en": "Reach Portal Master Rank 40."}},
+        {"id": "SSC_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Pair of Quarters and a Nickel"}, "description": {"en": "Reach Portal Master Rank 55."}},
+        {"id": "SSC_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Pair of Quarters, Pair of Dimes"}, "description": {"en": "Reach Portal Master Rank 70."}},
+        {"id": "SSC_21", "gameIndex": 21, "tier": "silver", "name": {"en": "Perfect Pair"}, "description": {"en": "Defeat an enemy while SuperCharged."}},
+        {"id": "SSC_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Ready to Roll"}, "description": {"en": "Equip a vehicle Mod."}},
+        {"id": "SSC_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Check Out My Ride"}, "description": {"en": "Equip 3 different Mods on one vehicle."}},
+        {"id": "SSC_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Mod Master"}, "description": {"en": "Collect 4 vehicle Mods."}},
+        {"id": "SSC_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Grease Monkey"}, "description": {"en": "Fully upgrade a vehicle."}},
+        {"id": "SSC_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Horn Honker"}, "description": {"en": "Honk a vehicle's horn."}},
+        {"id": "SSC_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Wanna Race?"}, "description": {"en": "Complete a Race level."}},
+        {"id": "SSC_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Catch Me If You Can"}, "description": {"en": "Finish 1st in a Race level on any difficulty."}},
+        {"id": "SSC_29", "gameIndex": 29, "tier": "silver", "name": {"en": "Pole Position"}, "description": {"en": "Finish 1st in a Race level on every difficulty."}},
+        {"id": "SSC_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Road Trip"}, "description": {"en": "Get into a vehicle in co-op."}},
+        {"id": "SSC_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "The Real Collector"}, "description": {"en": "Collect 43 Skystones."}},
+        {"id": "SSC_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Skystones Savant"}, "description": {"en": "Win 15 games of Skystones: Overdrive."}},
+        {"id": "SSC_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Feng Shui"}, "description": {"en": "Have 5 or more Legendary Treasures active in the Academy at once."}},
+        {"id": "SSC_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Archaeologist"}, "description": {"en": "Collect 10 Legendary Treasures."}},
+        {"id": "SSC_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Live Wire Locksmith"}, "description": {"en": "Solve 15 Live Wire Lock puzzles."}},
+        {"id": "SSC_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Gold Standard"}, "description": {"en": "Earn 6 gold Emblems."}},
+        {"id": "SSC_37", "gameIndex": 37, "tier": "gold", "name": {"en": "Ooh, Shiny"}, "description": {"en": "Earn 12 gold Emblems."}},
+        {"id": "SSC_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Hugo's Hero"}, "description": {"en": "Complete 10 of Hugo's quests."}},
+        {"id": "SSC_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Tessa's Traveler"}, "description": {"en": "Complete 10 of Tessa's quests."}},
+        {"id": "SSC_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Driver's Ed"}, "description": {"en": "Fully complete one of Buzz's Driver quests."}}
+    ]
+}

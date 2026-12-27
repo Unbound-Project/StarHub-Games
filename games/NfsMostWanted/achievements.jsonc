@@ -1,0 +1,37 @@
+// Need for Speed Most Wanted U achievements.
+//
+// The Wii U game has no trophies, but it still gives its own Speed Points awards, and a few of them are the
+// PlayStation trophies under another name (Monster Smash = every billboard, New Jack City = every jack spot,
+// Most Wanted Shutdown = each Most Wanted car...). The plugin catches the game's GrantAward call. Only these
+// 17 trophies have an award: the rest of the base list (heat levels, every car driven, races won in every
+// car...) and the online multiplayer and Autolog ones are left out, as are the three DLC packs the Wii U
+// never had (it has the Ultimate Speed Pack).
+//
+// "id" is NFSMW_<n> and "gameIndex" n, n being the trophy's number in the PlayStation 3 list (PSNProfiles,
+// 1 = the platinum). Names, tiers and images: PSNProfiles' trophies
+// (https://psnprofiles.com/trophies/1702-need-for-speed-most-wanted), scaled to 128x128; descriptions are
+// the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "NFSMW_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Got to Smash Them All"}, "description": {"en": "Smash every billboard."}},
+        {"id": "NFSMW_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "The Gatecrasher"}, "description": {"en": "Break through every security gate."}},
+        {"id": "NFSMW_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Networking"}, "description": {"en": "Find every jack spot."}},
+        {"id": "NFSMW_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Cameraman"}, "description": {"en": "Trigger every speed camera."}},
+        {"id": "NFSMW_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Moving On Up"}, "description": {"en": "Shut down your first Most Wanted car to move up the Most Wanted list."}},
+        {"id": "NFSMW_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Alpha Dog"}, "description": {"en": "Shut down Most Wanted car number 10, the Alfa Romeo 4C Concept."}},
+        {"id": "NFSMW_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Charming"}, "description": {"en": "Shut down Most Wanted car number 9, the Shelby COBRA 427."}},
+        {"id": "NFSMW_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Blackout"}, "description": {"en": "Shut down Most Wanted car number 8, the Mercedes-Benz SL 65 AMG."}},
+        {"id": "NFSMW_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Lexus Ranger"}, "description": {"en": "Shut down Most Wanted car number 7, the Lexus LFA."}},
+        {"id": "NFSMW_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Track Weapon"}, "description": {"en": "Shut down Most Wanted car number 6, the McLaren MP4-12C."}},
+        {"id": "NFSMW_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Arachnophobic"}, "description": {"en": "Shut down Most Wanted car number 5, the Porsche 918 Spyder Concept."}},
+        {"id": "NFSMW_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Main Avent"}, "description": {"en": "Shut down Most Wanted car number 4, the Lamborghini Aventador."}},
+        {"id": "NFSMW_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "White Gold"}, "description": {"en": "Shut down Most Wanted car number 3, the Bugatti Veyron Super Sport."}},
+        {"id": "NFSMW_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Mighty Wind"}, "description": {"en": "Shut down Most Wanted car number 2, the Pagani Huayra."}},
+        {"id": "NFSMW_35", "gameIndex": 35, "tier": "silver", "name": {"en": "Don't Blink"}, "description": {"en": "Shut down Most Wanted car number 1, the Koenigsegg Agera R."}},
+        {"id": "NFSMW_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "First Strike"}, "description": {"en": "Take down a cop."}},
+        {"id": "NFSMW_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Snake Bite"}, "description": {"en": "Shut down the Hennessey Venom GT Spyder from the Ultimate Speed Pack."}}
+    ]
+}

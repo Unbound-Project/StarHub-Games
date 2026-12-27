@@ -1,0 +1,9 @@
+{
+    "name": "007 Legends",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010E600", "region": "USA", "productCode": "WUP-P-ASVE"},
+            {"titleId": "0005000010110700", "region": "EUR", "productCode": "WUP-P-ASVP"}
+        ]
+    }
+}

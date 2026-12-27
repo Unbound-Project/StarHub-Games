@@ -1,0 +1,46 @@
+// Bayonetta 2 (Wii U) achievements: the game's 30 in-game
+// "Bewitchments". Everything comes from the game itself (EUR, 0005000010172700):
+//   id         BAYO2_<flag>: the plugin reads the flag of that number
+//   gameIndex  the flag number: bit 0x80000000 >> n of the Bewitchment flags (PRJ_010.rpx's
+//              Bewitchment list, 0x0311F5F8, reads them at the save data + 432)
+//   name, description  Mm/mmACV000_us.dat (COM_ACHIEVE_NN) and Mm/mmSUB040_us.dat (SUB_ACHIEVE_INFO_NN)
+//   image      the game's own icon (ui/ui_core.dat > core.wtp, region achieve_NN in core.uvd)
+// Tiers aren't in the game (a Wii U exclusive, no trophies): they follow Bayonetta 1's PS3 grades for
+// the same kinds of task. Messages 30-32 exist in the files but aren't in the game's list.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "BAYO2_00", "gameIndex": 0, "tier": "bronze", "name": {"en": "After the End Comes..."}, "description": {"en": "Complete the Records of Time on any difficulty."}},
+        {"id": "BAYO2_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Prologue Complete"}, "description": {"en": "Complete the Prologue on any difficulty."}},
+        {"id": "BAYO2_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Chapters I-IV Complete"}, "description": {"en": "Complete Chapters I through IV on any difficulty."}},
+        {"id": "BAYO2_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Chapters V-VI Complete"}, "description": {"en": "Complete Chapters V and VI on any difficulty."}},
+        {"id": "BAYO2_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Chapter VII Complete"}, "description": {"en": "Complete Chapter VII on any difficulty."}},
+        {"id": "BAYO2_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Chapters VIII-IX Complete"}, "description": {"en": "Complete Chapters VIII and IX on any difficulty."}},
+        {"id": "BAYO2_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Chapters X-XII Complete"}, "description": {"en": "Complete Chapters X through XII on any difficulty."}},
+        {"id": "BAYO2_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Chapters XIII-XV Complete"}, "description": {"en": "Complete Chapters XIII through XV on any difficulty."}},
+        {"id": "BAYO2_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Chapter XVI Complete"}, "description": {"en": "Complete Chapter XVI on any difficulty."}},
+        {"id": "BAYO2_09", "gameIndex": 9, "tier": "gold", "name": {"en": "True Witch"}, "description": {"en": "Playing ∞ Climax mode, complete every chapter."}},
+        {"id": "BAYO2_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Apprentice of Secret Arts"}, "description": {"en": "Create your first Concoction."}},
+        {"id": "BAYO2_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Prepared for Anything"}, "description": {"en": "Make your first purchase at the Gates of Hell."}},
+        {"id": "BAYO2_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "War on All Planes"}, "description": {"en": "Complete a Muspelheim challenge."}},
+        {"id": "BAYO2_13", "gameIndex": 13, "tier": "silver", "name": {"en": "Master of Secret Arts"}, "description": {"en": "Concoct every possible item at least once."}},
+        {"id": "BAYO2_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Discography"}, "description": {"en": "Collect all Angelic Hymns Gold LPs."}},
+        {"id": "BAYO2_15", "gameIndex": 15, "tier": "silver", "name": {"en": "Scrapbook Complete"}, "description": {"en": "Collect all of the Journal's Echoes."}},
+        {"id": "BAYO2_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Liberator of Time"}, "description": {"en": "Open all of the Umbra Witches' final resting places."}},
+        {"id": "BAYO2_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Card Collector"}, "description": {"en": "Collect every Verse Card."}},
+        {"id": "BAYO2_18", "gameIndex": 18, "tier": "silver", "name": {"en": "Umbran Successor"}, "description": {"en": "Acquire all skills."}},
+        {"id": "BAYO2_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Cruel Witchcraft"}, "description": {"en": "Defeat 20 Angels with Torture Attacks."}},
+        {"id": "BAYO2_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Relentless Witchcraft"}, "description": {"en": "Defeat 20 Demons with Torture Attacks."}},
+        {"id": "BAYO2_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Destroyer of the Light"}, "description": {"en": "Defeat 30 Angels with Umbran Climaxes."}},
+        {"id": "BAYO2_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Survivor of Darkness"}, "description": {"en": "Defeat 30 Demons with Umbran Climaxes."}},
+        {"id": "BAYO2_23", "gameIndex": 23, "tier": "gold", "name": {"en": "End Ruler"}, "description": {"en": "Complete all of Muspelheim."}},
+        {"id": "BAYO2_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Retribution of Thorns"}, "description": {"en": "In Story Mode, tie up and slam down enemies 50 times with Alruna."}},
+        {"id": "BAYO2_25", "gameIndex": 25, "tier": "silver", "name": {"en": "Darkness Envelops Light"}, "description": {"en": "Defeat Balder in Chapter XII without taking damage."}},
+        {"id": "BAYO2_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Ice Queen"}, "description": {"en": "In Story Mode, freeze over 40 non-ice elemental enemy types with Undine."}},
+        {"id": "BAYO2_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Ace Pilot"}, "description": {"en": "Defeat all enemies in Jetfighter Assault."}},
+        {"id": "BAYO2_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Bad Boy!"}, "description": {"en": "Touch Bayonetta once during 10 different cutscenes."}},
+        {"id": "BAYO2_29", "gameIndex": 29, "tier": "gold", "name": {"en": "Beautiful!"}, "description": {"en": "Defeat Rodin."}}
+    ]
+}

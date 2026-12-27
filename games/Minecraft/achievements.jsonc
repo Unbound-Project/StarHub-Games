@@ -1,0 +1,101 @@
+// Minecraft: Wii U Edition achievements.
+//
+// Everything comes from the game itself (update v688, 0005000E-101D7500):
+//   id         the achievement's own name in the game (Achievements::staticCtor, e.g. openInventory)
+//   gameIndex  its award ID (eAward): UIScene_AchievementsMenu::GetInfo(gameIndex) is its menu record,
+//              and the plugin reads its unlocked bit by this number
+//   name, description  the game's English text (Common/Media/MediaWiiU.arc > languages.loc, by the
+//              record's name and description hashes)
+// The images and tiers are the PS3 edition's trophy art and grades
+// (https://psnprofiles.com/trophies/2340-minecraft), which shares the list.
+// Achievements with the same art share one image (The End? and The End., The Beginning? and
+// The Beginning.).
+// Award IDs 20, 21, 25 and 28 don't exist on Wii U. Left out: the 13 that need the online mini
+// games (Battle 60-65, Snowball Tumble 78-83, and 77), which can't be played any more.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "openInventory", "gameIndex": 0, "tier": "bronze", "name": {"en": "Taking Inventory"}, "description": {"en": "Open your inventory."}},
+        {"id": "mineWood", "gameIndex": 1, "tier": "bronze", "name": {"en": "Getting Wood"}, "description": {"en": "Punch a tree until a block of Wood pops out."}},
+        {"id": "buildWorkBench", "gameIndex": 2, "tier": "bronze", "name": {"en": "Benchmarking"}, "description": {"en": "Craft a workbench with four blocks of Wooden Planks."}},
+        {"id": "buildPickaxe", "gameIndex": 3, "tier": "bronze", "name": {"en": "Time to Mine!"}, "description": {"en": "Use Planks and Sticks to make a Pickaxe."}},
+        {"id": "buildFurnace", "gameIndex": 4, "tier": "bronze", "name": {"en": "Hot Topic"}, "description": {"en": "Construct a Furnace out of eight Cobblestone blocks."}},
+        {"id": "acquireIron", "gameIndex": 5, "tier": "silver", "name": {"en": "Acquire Hardware"}, "description": {"en": "Smelt an Iron Ingot."}},
+        {"id": "buildHoe", "gameIndex": 6, "tier": "bronze", "name": {"en": "Time to Farm!"}, "description": {"en": "Make a Hoe."}},
+        {"id": "makeBread", "gameIndex": 7, "tier": "silver", "name": {"en": "Bake Bread"}, "description": {"en": "Turn Wheat into Bread."}},
+        {"id": "bakeCake", "gameIndex": 8, "tier": "silver", "name": {"en": "The Lie"}, "description": {"en": "Bake a Cake using: Wheat, Sugar, Milk and Eggs."}},
+        {"id": "buildBetterPickaxe", "gameIndex": 9, "tier": "bronze", "name": {"en": "Getting an Upgrade"}, "description": {"en": "Construct a better Pickaxe."}},
+        {"id": "cookFish", "gameIndex": 10, "tier": "silver", "name": {"en": "Delicious Fish"}, "description": {"en": "Catch and cook Fish!"}},
+        {"id": "onARail", "gameIndex": 11, "tier": "gold", "name": {"en": "On A Rail"}, "description": {"en": "Travel by Minecart to a point at least 500m in a single direction from where you started."}},
+        {"id": "buildSword", "gameIndex": 12, "tier": "bronze", "name": {"en": "Time to Strike!"}, "description": {"en": "Use Planks and Sticks to make a Sword."}},
+        {"id": "killEnemy", "gameIndex": 13, "tier": "bronze", "name": {"en": "Monster Hunter"}, "description": {"en": "Attack and destroy a monster."}},
+        {"id": "killCow", "gameIndex": 14, "tier": "bronze", "name": {"en": "Cow Tipper"}, "description": {"en": "Harvest some Leather."}},
+        {"id": "flyPig", "gameIndex": 15, "tier": "gold", "name": {"en": "When Pigs Fly"}, "description": {"en": "Use a Saddle to ride a Pig, and then have the Pig get hurt from fall damage while riding it."}},
+        {"id": "leaderOfThePack", "gameIndex": 16, "tier": "silver", "name": {"en": "Leader of the Pack"}, "description": {"en": "Befriend five Wolves."}},
+        {"id": "MOARTools", "gameIndex": 17, "tier": "bronze", "name": {"en": "MOAR Tools"}, "description": {"en": "Construct one type of each tool."}},
+        {"id": "dispenseWithThis", "gameIndex": 18, "tier": "silver", "name": {"en": "Dispense With This"}, "description": {"en": "Construct a Dispenser."}},
+        {"id": "InToTheNether", "gameIndex": 19, "tier": "silver", "name": {"en": "Into The Nether"}, "description": {"en": "Construct a Nether Portal."}},
+        {"id": "eatPorkChop", "gameIndex": 22, "tier": "bronze", "name": {"en": "Pork Chop"}, "description": {"en": "Cook and eat a Pork Chop."}},
+        {"id": "play100Days", "gameIndex": 23, "tier": "bronze", "name": {"en": "Passing the Time"}, "description": {"en": "Play for 100 days."}},
+        {"id": "arrowKillCreeper", "gameIndex": 24, "tier": "bronze", "name": {"en": "Archer"}, "description": {"en": "Kill a Creeper with Arrows."}},
+        {"id": "snipeSkeleton", "gameIndex": 26, "tier": "silver", "name": {"en": "Sniper Duel"}, "description": {"en": "Kill a Skeleton with an Arrow from more than 50 meters."}},
+        {"id": "diamonds", "gameIndex": 27, "tier": "gold", "name": {"en": "DIAMONDS!"}, "description": {"en": "Acquire Diamonds with your iron tools."}},
+        {"id": "ghast", "gameIndex": 29, "tier": "gold", "name": {"en": "Return to Sender"}, "description": {"en": "Destroy a Ghast with a Fireball."}},
+        {"id": "blazeRod", "gameIndex": 30, "tier": "silver", "name": {"en": "Into Fire"}, "description": {"en": "Relieve a Blaze of its rod."}},
+        {"id": "potion", "gameIndex": 31, "tier": "silver", "name": {"en": "Local Brewery"}, "description": {"en": "Brew a Potion."}},
+        {"id": "theEnd", "gameIndex": 32, "tier": "gold", "name": {"en": "The End?"}, "description": {"en": "Enter an End Portal."}},
+        {"id": "theEnd2", "gameIndex": 33, "tier": "gold", "name": {"en": "The End."}, "description": {"en": "Kill the Enderdragon."}, "picture": "theEnd"},
+        {"id": "enchantments", "gameIndex": 34, "tier": "silver", "name": {"en": "Enchanter"}, "description": {"en": "Construct an Enchantment Table."}},
+        {"id": "overkill", "gameIndex": 35, "tier": "bronze", "name": {"en": "Overkill"}, "description": {"en": "Deal nine hearts of damage in a single hit."}},
+        {"id": "bookcase", "gameIndex": 36, "tier": "bronze", "name": {"en": "Librarian"}, "description": {"en": "Build some Bookshelves to improve your Enchantment Table."}},
+        {"id": "adventuringTime", "gameIndex": 37, "tier": "silver", "name": {"en": "Adventuring Time"}, "description": {"en": "Discover 17 of the 40 different biomes."}},
+        {"id": "repopulation", "gameIndex": 38, "tier": "bronze", "name": {"en": "Repopulation"}, "description": {"en": "Breed two Cows with Wheat."}},
+        {"id": "diamondsToYou", "gameIndex": 39, "tier": "bronze", "name": {"en": "Diamonds to you!"}, "description": {"en": "Throw Diamonds at another player."}},
+        {"id": "theHaggler", "gameIndex": 40, "tier": "silver", "name": {"en": "The Haggler"}, "description": {"en": "Mine or purchase 30 Emeralds."}},
+        {"id": "potPlanter", "gameIndex": 41, "tier": "bronze", "name": {"en": "Pot Planter"}, "description": {"en": "Craft and place a Flower Pot."}},
+        {"id": "itsASign", "gameIndex": 42, "tier": "bronze", "name": {"en": "It's a Sign!"}, "description": {"en": "Craft and place a Sign."}},
+        {"id": "ironBelly", "gameIndex": 43, "tier": "bronze", "name": {"en": "Iron Belly"}, "description": {"en": "Stop starvation using Rotten Flesh."}},
+        {"id": "haveAShearfulDay", "gameIndex": 44, "tier": "bronze", "name": {"en": "Have a Shearful Day"}, "description": {"en": "Use Shears to obtain Wool from a Sheep."}},
+        {"id": "rainbowCollection", "gameIndex": 45, "tier": "silver", "name": {"en": "Rainbow Collection"}, "description": {"en": "Gather all 16 colors of Wool."}},
+        {"id": "stayingFrosty", "gameIndex": 46, "tier": "bronze", "name": {"en": "Stayin' Frosty"}, "description": {"en": "Swim in Lava while having the Fire Resistance effect."}},
+        {"id": "chestfulOfCobblestone", "gameIndex": 47, "tier": "bronze", "name": {"en": "Chestful of Cobblestone"}, "description": {"en": "Mine 1,728 Cobblestone and place it in a Chest."}},
+        {"id": "renewableEnergy", "gameIndex": 48, "tier": "bronze", "name": {"en": "Renewable Energy"}, "description": {"en": "Smelt Wood Trunks using Charcoal to make more Charcoal."}},
+        {"id": "musicToMyEars", "gameIndex": 49, "tier": "bronze", "name": {"en": "Music to my Ears"}, "description": {"en": "Play a Music Disc in a Jukebox."}},
+        {"id": "bodyGuard", "gameIndex": 50, "tier": "bronze", "name": {"en": "Body Guard"}, "description": {"en": "Create an Iron Golem."}},
+        {"id": "ironMan", "gameIndex": 51, "tier": "bronze", "name": {"en": "Iron Man"}, "description": {"en": "Wear a full suit of Iron Armor."}},
+        {"id": "zombieDoctor", "gameIndex": 52, "tier": "gold", "name": {"en": "Zombie Doctor"}, "description": {"en": "Cure a Zombie Villager."}},
+        {"id": "lionTamer", "gameIndex": 53, "tier": "bronze", "name": {"en": "Lion Tamer"}, "description": {"en": "Tame an Ocelot."}},
+        {"id": "spawnWither", "gameIndex": 54, "tier": "silver", "name": {"en": "The Beginning?"}, "description": {"en": "Spawn the Wither."}},
+        {"id": "killWither", "gameIndex": 55, "tier": "silver", "name": {"en": "The Beginning."}, "description": {"en": "Kill the Wither."}, "picture": "spawnWither"},
+        {"id": "fullBeacon", "gameIndex": 56, "tier": "gold", "name": {"en": "Beaconator"}, "description": {"en": "Create and fully power a Beacon."}},
+        {"id": "overpowered", "gameIndex": 57, "tier": "silver", "name": {"en": "Overpowered"}, "description": {"en": "Eat a Notch Apple."}},
+        {"id": "theDyeOutfit", "gameIndex": 58, "tier": "bronze", "name": {"en": "Tie Dye Outfit"}, "description": {"en": "Dye all 4 unique pieces of Leather Armor."}},
+        {"id": "trampoline", "gameIndex": 59, "tier": "bronze", "name": {"en": "Trampoline"}, "description": {"en": "Bounce 30 blocks upward off a Slime Block."}},
+        {"id": "theEndAgain", "gameIndex": 66, "tier": "silver", "name": {"en": "The End... Again..."}, "description": {"en": "Respawn the Enderdragon."}},
+        {"id": "youNeedAMint", "gameIndex": 67, "tier": "silver", "name": {"en": "You Need a Mint"}, "description": {"en": "Collect Dragon's Breath in a Glass Bottle."}},
+        {"id": "superSonic", "gameIndex": 68, "tier": "gold", "name": {"en": "Super Sonic"}, "description": {"en": "Use an Elytra to fly through a 1 by 1 gap while moving faster than 40 m/s."}},
+        {"id": "drySpell", "gameIndex": 69, "tier": "bronze", "name": {"en": "Dry Spell"}, "description": {"en": "Dry a Sponge in a Furnace."}},
+        {"id": "freeDiver", "gameIndex": 70, "tier": "silver", "name": {"en": "Free Diver"}, "description": {"en": "Stay underwater for 2 minutes."}},
+        {"id": "superFuel", "gameIndex": 71, "tier": "bronze", "name": {"en": "Super Fuel"}, "description": {"en": "Power a Furnace with Lava."}},
+        {"id": "saddleUp", "gameIndex": 72, "tier": "bronze", "name": {"en": "Saddle Up"}, "description": {"en": "Tame a Horse."}},
+        {"id": "tasteOfYourOwnMedicine", "gameIndex": 73, "tier": "silver", "name": {"en": "Taste of Your Own Medicine"}, "description": {"en": "Poison a Witch with a Splash Potion."}},
+        {"id": "beamMeUp", "gameIndex": 74, "tier": "silver", "name": {"en": "Beam Me Up"}, "description": {"en": "Teleport over 100 meters from a single throw of an Ender Pearl."}},
+        {"id": "mapRoom", "gameIndex": 75, "tier": "silver", "name": {"en": "Map Room"}, "description": {"en": "Place a fully explored Map into an Item Frame."}},
+        {"id": "camouflage", "gameIndex": 76, "tier": "bronze", "name": {"en": "Camouflage"}, "description": {"en": "Kill a Mob while wearing the same type of Mob Head."}},
+        {"id": "theDeepEnd", "gameIndex": 84, "tier": "silver", "name": {"en": "The Deep End"}, "description": {"en": "Defeat an Elder Guardian."}},
+        {"id": "greatViewFromUpHere", "gameIndex": 85, "tier": "bronze", "name": {"en": "Great View From Up Here"}, "description": {"en": "Levitate up 50 blocks from the attacks of a Shulker."}},
+        {"id": "changeOfSheets", "gameIndex": 86, "tier": "bronze", "name": {"en": "Change of Sheets"}, "description": {"en": "Dye your bed a different color."}},
+        {"id": "cheatingDeath", "gameIndex": 87, "tier": "silver", "name": {"en": "Cheating Death"}, "description": {"en": "Use the Totem of Undying to cheat death."}},
+        {"id": "soIGotThatGoingForMe", "gameIndex": 88, "tier": "bronze", "name": {"en": "So I Got That Going For Me..."}, "description": {"en": "Lead a Caravan containing at least 5 Llamas."}},
+        {"id": "letItGo", "gameIndex": 89, "tier": "bronze", "name": {"en": "Let It Go!"}, "description": {"en": "Walk across the surface of a deep ocean by freezing the water with Frost Walker boots."}},
+        {"id": "feelingIll", "gameIndex": 90, "tier": "silver", "name": {"en": "Feeling Ill"}, "description": {"en": "Defeat an Evoker."}},
+        {"id": "_1234Pickle", "gameIndex": 91, "tier": "bronze", "name": {"en": "One Pickle, Two Pickle, Sea Pickle, Four"}, "description": {"en": "Place four Sea Pickles in one block."}},
+        {"id": "alternativeFuel", "gameIndex": 92, "tier": "bronze", "name": {"en": "Alternative Fuel"}, "description": {"en": "Use a Dried Kelp block as fuel in a furnace."}},
+        {"id": "moskstraumen", "gameIndex": 93, "tier": "gold", "name": {"en": "Moskstraumen"}, "description": {"en": "Activate a Conduit."}},
+        {"id": "castaway", "gameIndex": 94, "tier": "bronze", "name": {"en": "Castaway"}, "description": {"en": "Eat nothing but Kelp for 3 days."}},
+        {"id": "sleepWithTheFishes", "gameIndex": 95, "tier": "silver", "name": {"en": "Sleep with the Fishes"}, "description": {"en": "Stay underwater for one full day without using potions."}},
+        {"id": "echolocation", "gameIndex": 96, "tier": "silver", "name": {"en": "Echolocation"}, "description": {"en": "Bribe a Dolphin."}}
+    ]
+}

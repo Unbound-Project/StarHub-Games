@@ -1,0 +1,80 @@
+// Deus Ex: Human Revolution - Director's Cut (Wii U) achievements: the
+// game's own 64 achievements from its Achievements screen (the PlayStation's 59 trophies plus 5 of the
+// Wii U's). From the game itself (EUR, 000500001012B200, v0):
+//   id         DXHR_<n>: achievement n
+//   gameIndex  n, 1-64: the game's record n (see the plugin's DeusExAchievements)
+//   name, description  the text the game's Achievements screen shows
+//   tier       the PS3 edition's trophy grades (PSNProfiles), by name; the Wii U's own five are ours
+//   image      the game's own achievement picture (textures/icons/achievements/NN_dx_hr_achievement_*)
+// Heed My Words needs Miiverse, which no longer exists.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "DXHR_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "First Takedown"}, "description": {"en": "Perform your first Takedown. Civilians don't count, so be nice."}},
+        {"id": "DXHR_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Opportunist"}, "description": {"en": "Perform 50 takedowns within the same playthrough. (Civilians don't count.)"}},
+        {"id": "DXHR_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "First Hack"}, "description": {"en": "Perform your first Hack successfully."}},
+        {"id": "DXHR_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Hax0r1!"}, "description": {"en": "Successfully hack 50 devices within the same playthrough."}},
+        {"id": "DXHR_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Transhumanist"}, "description": {"en": "Fully upgrade your first augmentation of choice."}},
+        {"id": "DXHR_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Consciousness is Over-rated"}, "description": {"en": "Knock out 100 enemies in a single playthrough."}},
+        {"id": "DXHR_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Up the Ante!"}, "description": {"en": "Upgrade your first weapon of choice."}},
+        {"id": "DXHR_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Trooper"}, "description": {"en": "Complete Deus Ex: Human Revolution - Director's Cut."}},
+        {"id": "DXHR_09", "gameIndex": 9, "tier": "silver", "name": {"en": "Legend"}, "description": {"en": "Complete Deus Ex: Human Revolution - Director's Cut at its hardest setting without ever changing the difficulty."}},
+        {"id": "DXHR_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Deus Ex Machina"}, "description": {"en": "Experience all the different endings that Deus Ex: Human Revolution - Director's Cut has to offer."}},
+        {"id": "DXHR_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Pacifist"}, "description": {"en": "Complete Deus Ex: Human Revolution - Director's Cut without anyone dying by your hand. (Boss fights don't count.)"}},
+        {"id": "DXHR_12", "gameIndex": 12, "tier": "gold", "name": {"en": "Foxiest of the Hounds"}, "description": {"en": "Complete Deus Ex: Human Revolution - Director's Cut without setting off any alarms."}},
+        {"id": "DXHR_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Doctorate"}, "description": {"en": "Read all 29 XP books within a single playthrough."}},
+        {"id": "DXHR_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Lesser Evil"}, "description": {"en": "Deal with Mr. Carella's indiscretion."}},
+        {"id": "DXHR_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Motherly Ties"}, "description": {"en": "Put a grieving mother's doubts to rest."}},
+        {"id": "DXHR_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Cloak & Daggers"}, "description": {"en": "Deal with the man in the shadows."}},
+        {"id": "DXHR_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Smash the State"}, "description": {"en": "Help Officer Nicholas take out the trash."}},
+        {"id": "DXHR_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Acquaintances Forgotten"}, "description": {"en": "Follow Pritchard's lead to uncover the truth."}},
+        {"id": "DXHR_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Bar Tab"}, "description": {"en": "Help the Hive Bartender settle a tab."}},
+        {"id": "DXHR_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Rotten Business"}, "description": {"en": "Help a lady in the oldest of professions clean house."}},
+        {"id": "DXHR_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Shanghai Justice"}, "description": {"en": "It may take some sleuthing, but justice must be served."}},
+        {"id": "DXHR_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Corporate Warfare"}, "description": {"en": "Protect a client's interests by performing a less-than-hostile takeover."}},
+        {"id": "DXHR_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Talion A.D."}, "description": {"en": "Descend into the bowels of an urban jungle and confront a warrior-priest."}},
+        {"id": "DXHR_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Gun Nut"}, "description": {"en": "Fully upgrade one of your weapons."}},
+        {"id": "DXHR_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Ghost"}, "description": {"en": "You made it through an entire hostile area without so much as a squeak."}},
+        {"id": "DXHR_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "The Bull"}, "description": {"en": "You defeated Lawrence Barrett, elite member of a secret mercenary hit squad."}},
+        {"id": "DXHR_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "The Mantis"}, "description": {"en": "You defeated Yelena Fedorova, elite member of a secret mercenary hit squad."}},
+        {"id": "DXHR_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "The Snake"}, "description": {"en": "You defeated Jaron Namir, Leader of Belltower's Elite Special Operations Unit."}},
+        {"id": "DXHR_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "The End"}, "description": {"en": "You defeated Zhao Yun Ru and destroyed the Hyron Project."}},
+        {"id": "DXHR_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Old School Gamer"}, "description": {"en": "You found all the hidden story items in Megan's office. Point and Click much?"}},
+        {"id": "DXHR_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Unforeseen Consequence"}, "description": {"en": "You convinced Zeke Sanders to let his hostage go."}},
+        {"id": "DXHR_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "The Desk Job"}, "description": {"en": "You convinced Wayne Haas to let you into the morgue."}},
+        {"id": "DXHR_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Yes Boss"}, "description": {"en": "You had an argument with your boss, David Sarif, and won."}},
+        {"id": "DXHR_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Darker Shades"}, "description": {"en": "You convinced a fast-talking bartender to let you see Tong Si Hung."}},
+        {"id": "DXHR_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "The Throwdown"}, "description": {"en": "You convinced the smooth-talking politician Bill Taggart to tell the truth in public."}},
+        {"id": "DXHR_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "The Last Straw"}, "description": {"en": "You talked Doctor Isaias Sandoval out of suicide."}},
+        {"id": "DXHR_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "The Final Countdown"}, "description": {"en": "You showed millionaire Hugh Darrow that his logic was flawed."}},
+        {"id": "DXHR_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "The D Project"}, "description": {"en": "You watched the entire credit list and saw the surprise at the end."}},
+        {"id": "DXHR_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Good Soul"}, "description": {"en": "Against all odds, you saved Faridah Malik's life."}},
+        {"id": "DXHR_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Hangar 18"}, "description": {"en": "You found and read the secret message. Now you know too much..."}},
+        {"id": "DXHR_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Sentimental Value"}, "description": {"en": "You kept Megan's bracelet for yourself. Apparently, letting go really is the hardest part."}},
+        {"id": "DXHR_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "The Take"}, "description": {"en": "Greedy bastard. You accepted O'Malley's blood money and let him go."}},
+        {"id": "DXHR_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Guardian Angel"}, "description": {"en": "You paid poor Jaya's debt in full. How very... humane... of you."}},
+        {"id": "DXHR_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Lucky Guess"}, "description": {"en": "Next time, Jacob better use a more complex code to arm his bombs."}},
+        {"id": "DXHR_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Kevorkian Complex"}, "description": {"en": "You granted a dying man his final request."}},
+        {"id": "DXHR_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "The Fall"}, "description": {"en": "You sent Diamond Chan on the trip of a lifetime."}},
+        {"id": "DXHR_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Super Sleuth"}, "description": {"en": "You really nailed your case against Lee Hong."}},
+        {"id": "DXHR_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Ladies Man"}, "description": {"en": "You convinced Mengyao to spill the beans on the mysterious Hyron Project."}},
+        {"id": "DXHR_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Basketball"}, "description": {"en": "Seems you like playing with balls, eh?"}},
+        {"id": "DXHR_50", "gameIndex": 50, "tier": "bronze", "name": {"en": "Good Samaritan"}, "description": {"en": "You replaced the power supply on a damaged stasis pod, saving the occupant's life."}},
+        {"id": "DXHR_51", "gameIndex": 51, "tier": "bronze", "name": {"en": "Never Forget"}, "description": {"en": "You revisited the site where Belltower discovered and captured you."}},
+        {"id": "DXHR_52", "gameIndex": 52, "tier": "bronze", "name": {"en": "Out of the Frying Pan"}, "description": {"en": "You made it off the boat... but to what end?"}},
+        {"id": "DXHR_53", "gameIndex": 53, "tier": "bronze", "name": {"en": "The Learn'd Scholar"}, "description": {"en": "When the proofs, the figures, were ranged in columns before me..."}},
+        {"id": "DXHR_54", "gameIndex": 54, "tier": "bronze", "name": {"en": "All of the Above"}, "description": {"en": "You managed to save Dr. Kavanagh and all the prisoners, too."}},
+        {"id": "DXHR_55", "gameIndex": 55, "tier": "bronze", "name": {"en": "Back Stage Pass"}, "description": {"en": "You gained access to Quinn's secret store."}},
+        {"id": "DXHR_56", "gameIndex": 56, "tier": "bronze", "name": {"en": "Apex Predator"}, "description": {"en": "You performed a takedown on Burke without being detected."}},
+        {"id": "DXHR_57", "gameIndex": 57, "tier": "bronze", "name": {"en": "That Old Adage"}, "description": {"en": "Apparently, your CASIE augmentation doesn't work on everyone..."}},
+        {"id": "DXHR_58", "gameIndex": 58, "tier": "silver", "name": {"en": "Factory Zero"}, "description": {"en": "You survived Hei Zhen Zhu and Rifleman Bank Station using no Praxis kits, weapons, grenades or mines. Whoa."}},
+        {"id": "DXHR_59", "gameIndex": 59, "tier": "bronze", "name": {"en": "Never Stop Looking"}, "description": {"en": "You escaped Rifleman Bank Station. Nothing will stop you from finding Megan now."}},
+        {"id": "DXHR_60", "gameIndex": 60, "tier": "bronze", "name": {"en": "Right Back Atcha!"}, "description": {"en": "Kill an enemy with their own grenade."}},
+        {"id": "DXHR_61", "gameIndex": 61, "tier": "bronze", "name": {"en": "Heed My Words"}, "description": {"en": "You have created and shared an infolog on Miiverse."}},
+        {"id": "DXHR_62", "gameIndex": 62, "tier": "silver", "name": {"en": "Who's the Boyscout Now, Pilgrim!"}, "description": {"en": "You have bested Lawrence Barrett without using any weapons or grenades."}},
+        {"id": "DXHR_63", "gameIndex": 63, "tier": "silver", "name": {"en": "I'm Just Toying with You"}, "description": {"en": "You have dealt with Yelena Fedorova without using any weapons or grenades."}},
+        {"id": "DXHR_64", "gameIndex": 64, "tier": "silver", "name": {"en": "Didn't Even Break a Sweat"}, "description": {"en": "You have crushed Jaron Namir without using any weapons or grenades."}}
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Donkey Kong Country: Tropical Freeze",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010137F00", "region": "USA", "productCode": "WUP-P-ARKE"},
+            {"titleId": "0005000010138300", "region": "EUR", "productCode": "WUP-P-ARKP"},
+            {"titleId": "0005000010144800", "region": "JPN", "productCode": "WUP-P-ARKJ"}
+        ]
+    }
+}

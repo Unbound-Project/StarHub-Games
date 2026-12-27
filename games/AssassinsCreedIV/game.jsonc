@@ -1,0 +1,10 @@
+{
+    "name": "Assassin's Creed IV Black Flag",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010138B00", "region": "USA", "productCode": "WUP-P-ASBE"},
+            {"titleId": "0005000010138800", "region": "EUR", "productCode": "WUP-P-ASBP"},
+            {"titleId": "000500001014C800", "region": "JPN", "productCode": "WUP-P-ASBJ"}
+        ]
+    }
+}

@@ -1,4 +1,4 @@
-// Mass Effect 3 Special Edition achievements, built into the Achievement Centre.
+// Mass Effect 3 Special Edition achievements.
 //
 // The game keeps BioWare's accomplishments: when one is completed it shows its own "unlocked" notice, and the
 // first 50 accomplishments carry their PlayStation trophy's number; the plugin catches the notice. "id" is ME3_<n>

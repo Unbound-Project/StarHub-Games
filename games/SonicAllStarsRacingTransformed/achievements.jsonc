@@ -1,0 +1,64 @@
+// Sonic & All-Stars Racing Transformed achievements.
+//
+// The game keeps its achievement code: when the console's player completes one of the first 50 stickers, the game
+// awards the achievement of the same name, which on Wii U goes to an empty platform layer; the plugin catches that
+// call. "id" is SAS_<n> and "gameIndex" n, n being the PlayStation 3 trophy number (1-50; 0, the platinum, is left
+// out, and so are 20 and 29, which need online matchmaking).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1742-sonic-all-stars-racing-transformed),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "SAS_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Racing Transformed"}, "description": {"en": "Activate All-Star mode."}},
+        {"id": "SAS_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Parts Shop"}, "description": {"en": "Win an event with a mod fitted."}},
+        {"id": "SAS_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Sonic Drift"}, "description": {"en": "Hold a drift for 10 seconds as Sonic."}},
+        {"id": "SAS_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Tornado"}, "description": {"en": "Reach a level 3 air drift."}},
+        {"id": "SAS_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Magic Second"}, "description": {"en": "Finish a race 0.5 seconds ahead of a rival."}},
+        {"id": "SAS_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Spin Dash"}, "description": {"en": "Pull off a boost start as a car, a boat and a plane."}},
+        {"id": "SAS_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Scud Racer"}, "description": {"en": "Win a race without being hit by a weapon."}},
+        {"id": "SAS_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Blast Processing"}, "description": {"en": "Catch 2 rivals in one Hot Rod blast."}},
+        {"id": "SAS_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Fighting Viper"}, "description": {"en": "Dodge or block a homing weapon 3 times in one race."}},
+        {"id": "SAS_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Catcher Pitcher"}, "description": {"en": "Catch a weapon with the Glove and send it back at whoever fired it."}},
+        {"id": "SAS_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Eyes On The Road"}, "description": {"en": "Hit a rival with a weapon while looking behind you."}},
+        {"id": "SAS_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Cosmic Smash"}, "description": {"en": "Set off the Hot Rod at the last possible moment."}},
+        {"id": "SAS_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Nomad"}, "description": {"en": "Race at every location in the game."}},
+        {"id": "SAS_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Rank B"}, "description": {"en": "Reach the B Class licence."}},
+        {"id": "SAS_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Rank A"}, "description": {"en": "Reach the A Class licence."}},
+        {"id": "SAS_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Rank S"}, "description": {"en": "Reach the S Class licence."}},
+        {"id": "SAS_17", "gameIndex": 17, "tier": "silver", "name": {"en": "SEGA All Star"}, "description": {"en": "Reach the Star licence."}},
+        {"id": "SAS_18", "gameIndex": 18, "tier": "gold", "name": {"en": "SEGA Super Star"}, "description": {"en": "Reach the Triple-Star licence."}},
+        {"id": "SAS_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Hardcore"}, "description": {"en": "Clear a World Tour event on Expert."}},
+        {"id": "SAS_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "SUMO Wrestled"}, "description": {"en": "Beat a Staff Ghost in Time Attack."}},
+        {"id": "SAS_22", "gameIndex": 22, "tier": "silver", "name": {"en": "Yokozuna"}, "description": {"en": "Beat every Staff Ghost in Time Attack."}},
+        {"id": "SAS_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "De Rol Le Credits"}, "description": {"en": "Open up Superstar Showdown in World Tour."}},
+        {"id": "SAS_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Takes AGES"}, "description": {"en": "Unlock every character."}},
+        {"id": "SAS_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Racing Hero"}, "description": {"en": "Finish in the top three in every Grand Prix."}},
+        {"id": "SAS_26", "gameIndex": 26, "tier": "silver", "name": {"en": "Welcome To The Fantasy Zone"}, "description": {"en": "Win a Grand Prix."}},
+        {"id": "SAS_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Holosseum"}, "description": {"en": "Open up the Mirror Grand Prix."}},
+        {"id": "SAS_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Gale Racer"}, "description": {"en": "Finish in the top three in every Grand Prix on Expert."}},
+        {"id": "SAS_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "House Party Of The Dead"}, "description": {"en": "Finish an event with 4 players on one console."}},
+        {"id": "SAS_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Virtua Trickster"}, "description": {"en": "Roll left, roll right, backflip and front flip in one jump, then land as a car or boat."}},
+        {"id": "SAS_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Link Chain"}, "description": {"en": "Clear the Dream Valley Ring Race as NiGHTS or Reala without missing a ring."}},
+        {"id": "SAS_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Vyse The Legend"}, "description": {"en": "Beat 01:11.16 in Time Attack at Rogue's Landing as Vyse."}},
+        {"id": "SAS_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "You Got The Horn"}, "description": {"en": "Level up a character."}},
+        {"id": "SAS_35", "gameIndex": 35, "tier": "gold", "name": {"en": "All Stars"}, "description": {"en": "Earn every star in World Tour."}},
+        {"id": "SAS_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Battle Outrunner"}, "description": {"en": "Overtake 5 rivals during one drift."}},
+        {"id": "SAS_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Genesis"}, "description": {"en": "Do a triple stunt while transforming into a car or boat."}},
+        {"id": "SAS_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Drift More"}, "description": {"en": "Score a perfect drift in a Drift Challenge."}},
+        {"id": "SAS_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Mega Jet"}, "description": {"en": "Pull off a Reckless Boost."}},
+        {"id": "SAS_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Ax Battler"}, "description": {"en": "Finish a Battle Race with every life left."}},
+        {"id": "SAS_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Arrow of Light"}, "description": {"en": "Freeze a rival with Ice from 100 metres or more."}},
+        {"id": "SAS_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Buzz Bomber"}, "description": {"en": "Hit the racers in 1st, 2nd and 3rd with one Swarm."}},
+        {"id": "SAS_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Lock On Sight"}, "description": {"en": "Land 90% of your aimed weapons in one event."}},
+        {"id": "SAS_44", "gameIndex": 44, "tier": "gold", "name": {"en": "Welcome To Victory Lane"}, "description": {"en": "Win every Grand Prix on Expert."}},
+        {"id": "SAS_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Meteor Strike"}, "description": {"en": "Earn 10 stars in World Tour."}},
+        {"id": "SAS_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Justice Shot"}, "description": {"en": "Land 10 hits with weapons fired backwards in one event."}},
+        {"id": "SAS_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Shadow Step"}, "description": {"en": "Pull off 10 stunt combos in one event."}},
+        {"id": "SAS_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Crack Down"}, "description": {"en": "Land 20 weapon hits in one race."}},
+        {"id": "SAS_49", "gameIndex": 49, "tier": "silver", "name": {"en": "The King Of Speed"}, "description": {"en": "Win a Grand Prix on Expert."}},
+        {"id": "SAS_50", "gameIndex": 50, "tier": "bronze", "name": {"en": "Team Sonic"}, "description": {"en": "With players on one console, take 1st, 2nd, 3rd and 4th in a 10-racer race."}}
+    ]
+}

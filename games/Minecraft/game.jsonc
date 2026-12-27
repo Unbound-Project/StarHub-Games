@@ -1,0 +1,10 @@
+{
+    "name": "Minecraft: Wii U Edition",
+    "wiiu": {
+        "releases": [
+            {"titleId": "00050000101D9D00", "region": "USA", "productCode": "WUP-P-AUME"},
+            {"titleId": "00050000101D7500", "region": "EUR", "productCode": "WUP-P-AUMP"},
+            {"titleId": "00050000101DBE00", "region": "JPN", "productCode": "WUP-P-AUMJ"}
+        ]
+    }
+}

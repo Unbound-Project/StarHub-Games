@@ -1,0 +1,9 @@
+{
+    "name": "Just Dance 2016",
+    "wiiu": {
+        "releases": [
+            {"titleId": "00050000101B9000", "region": "USA", "productCode": "WUP-P-AJ6E"},
+            {"titleId": "00050000101B9800", "region": "EUR", "productCode": "WUP-P-AJ6P"}
+        ]
+    }
+}

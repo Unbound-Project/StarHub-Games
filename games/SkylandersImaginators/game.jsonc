@@ -1,0 +1,9 @@
+{
+    "name": "Skylanders Imaginators",
+    "wiiu": {
+        "releases": [
+            {"titleId": "00050000101F4D00", "region": "USA", "productCode": "WUP-P-BL6E"},
+            {"titleId": "00050000101FB100", "region": "EUR", "productCode": "WUP-P-BL6P"}
+        ]
+    }
+}

@@ -1,0 +1,29 @@
+// Just Dance Kids 2014 achievements.
+//
+// The Wii U game (Application.rpx, EUR v0) has no console achievements, but it keeps 12 awards of its own (Parents >
+// Awards): an award manager holds a state byte per award (0 locked, 1 new, 2 seen). The plugin reads those bytes.
+// "id" is JDK14_<n> and "gameIndex" n, n being the award's slot + 1 in the game's order. The Xbox 360 list (50) isn't
+// tracked on Wii U; these 12 are the Wii U screen's (its WiiU_AwardsName list: 8 shared with other versions plus 4
+// Wii U GamePad Style awards).
+//
+// Names: the game's English text; descriptions: its award hints in our words. Tiers: the game has none, so a
+// PSN-like spread (2 gold, 5 silver, 5 bronze). Images: the awards screen's own medals, scaled to 128x128 and shared.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "JDK14_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "A Star is Born"}, "description": {"en": "Dance to a song in Just Dance mode."}},
+        {"id": "JDK14_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "It Takes Two"}, "description": {"en": "Dance to Team High Score with 2 or more players."}, "picture": "JDK14_01"},
+        {"id": "JDK14_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Raccoon Power"}, "description": {"en": "Get 4 stars in Just Dance mode on three songs with a raccoon in the video."}},
+        {"id": "JDK14_04", "gameIndex": 4, "tier": "silver", "name": {"en": "Fantastic Fifty"}, "description": {"en": "Dance 50 times in Just Dance mode."}},
+        {"id": "JDK14_05", "gameIndex": 5, "tier": "silver", "name": {"en": "Teaming Up"}, "description": {"en": "Dance to Team High Score 50 times with 2 or more players."}, "picture": "JDK14_04"},
+        {"id": "JDK14_06", "gameIndex": 6, "tier": "silver", "name": {"en": "Stay Frosty"}, "description": {"en": "Dance to Freeze & Shake 50 times."}, "picture": "JDK14_04"},
+        {"id": "JDK14_07", "gameIndex": 7, "tier": "silver", "name": {"en": "1000-Note Club"}, "description": {"en": "Collect 1,000 music notes in Team High Score."}, "picture": "JDK14_04"},
+        {"id": "JDK14_08", "gameIndex": 8, "tier": "gold", "name": {"en": "Superstar"}, "description": {"en": "Get 4 stars on every song in Just Dance mode."}},
+        {"id": "JDK14_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Follow My Lead"}, "description": {"en": "Pick a Style for another player to dance with the Wii U GamePad."}, "picture": "JDK14_01"},
+        {"id": "JDK14_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Switch Your Style Up"}, "description": {"en": "Pick every Style for other players to dance with the Wii U GamePad."}, "picture": "JDK14_04"},
+        {"id": "JDK14_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "You Got Style"}, "description": {"en": "Receive 1,000 Style Points in total from a player on the Wii U GamePad."}, "picture": "JDK14_01"},
+        {"id": "JDK14_12", "gameIndex": 12, "tier": "gold", "name": {"en": "Style for Miles"}, "description": {"en": "Receive 20,000 Style Points in total from a player on the Wii U GamePad."}, "picture": "JDK14_08"}
+    ]
+}

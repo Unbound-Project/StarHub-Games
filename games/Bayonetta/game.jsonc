@@ -1,0 +1,10 @@
+{
+    "name": "Bayonetta",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010157E00", "region": "USA", "productCode": "WUP-P-AAFE"},
+            {"titleId": "0005000010157F00", "region": "EUR", "productCode": "WUP-P-AAFD"},
+            {"titleId": "000500001014DB00", "region": "JPN", "productCode": "WUP-P-AAFJ"}
+        ]
+    }
+}

@@ -1,0 +1,55 @@
+// Skylanders SWAP Force achievements.
+//
+// The game keeps its own Accolades, and each accolade's data still names its PlayStation trophy (_trophyId),
+// though the Wii U build never reads it. The plugin polls the accolade system and reports the trophy of each
+// accolade the console's player has completed. "id" is SSF_<n> and "gameIndex" n, n being that trophy number
+// (1-39; 0, the platinum, is left out), taken to be the PlayStation 3 list's order.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/2175-skylanders-swap-force),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "SSF_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Welcome To Woodburrow"}, "description": {"en": "Complete Mount Cloudbreak on any difficulty."}},
+        {"id": "SSF_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Chieftess Rescued"}, "description": {"en": "Complete Cascade Glade on any difficulty."}},
+        {"id": "SSF_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Swamp Secured"}, "description": {"en": "Complete Mudwater Hollow on any difficulty."}},
+        {"id": "SSF_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Ruins Romped"}, "description": {"en": "Complete Rampant Ruins on any difficulty."}},
+        {"id": "SSF_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Glumshanks De-Evilized"}, "description": {"en": "Complete Jungle Rumble on any difficulty."}},
+        {"id": "SSF_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Lawman"}, "description": {"en": "Complete Iron Jaw Gulch on any difficulty."}},
+        {"id": "SSF_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "New Law in Town"}, "description": {"en": "Complete Motleyville on any difficulty."}},
+        {"id": "SSF_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Squid Squabble"}, "description": {"en": "Complete Twisty Tunnels on any difficulty."}},
+        {"id": "SSF_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Vexed Viper"}, "description": {"en": "Complete Serpent's Peak on any difficulty."}},
+        {"id": "SSF_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Cold Caravan"}, "description": {"en": "Complete Boney Islands on any difficulty."}},
+        {"id": "SSF_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Snowball Fight!"}, "description": {"en": "Complete Winter Keep on any difficulty."}},
+        {"id": "SSF_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Blizzard Bailout"}, "description": {"en": "Complete Frostfest Mountains on any difficulty."}},
+        {"id": "SSF_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Puppet Master Pounded"}, "description": {"en": "Complete Mesmeralda's Show on any difficulty."}},
+        {"id": "SSF_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Woods Wetted"}, "description": {"en": "Complete Fantasm Forest on any difficulty."}},
+        {"id": "SSF_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Kastle Krashed"}, "description": {"en": "Complete Kaos' Fortress on any difficulty."}},
+        {"id": "SSF_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Kalamity Averted"}, "description": {"en": "Complete Motherly Mayhem on any difficulty."}},
+        {"id": "SSF_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Kaos Quashed"}, "description": {"en": "Complete Cloudbreak Core on any difficulty."}},
+        {"id": "SSF_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Boom!"}, "description": {"en": "Light the fireworks in Woodburrow."}},
+        {"id": "SSF_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Perch Plunge"}, "description": {"en": "Dive off the tree in Woodburrow."}},
+        {"id": "SSF_20", "gameIndex": 20, "tier": "gold", "name": {"en": "Champion of Skylands"}, "description": {"en": "Complete every main chapter of Story Mode on any difficulty."}},
+        {"id": "SSF_21", "gameIndex": 21, "tier": "gold", "name": {"en": "Times are Hard"}, "description": {"en": "Complete every main chapter of Story Mode on Hard."}},
+        {"id": "SSF_22", "gameIndex": 22, "tier": "gold", "name": {"en": "Knight of Nightmares"}, "description": {"en": "Complete every main chapter of Story Mode on Nightmare."}},
+        {"id": "SSF_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Newsworthy"}, "description": {"en": "Read the Message of the Day on the Woodburrow signpost (needs to be online)."}},
+        {"id": "SSF_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Golem Graveyard"}, "description": {"en": "Defeat 10 Golems."}},
+        {"id": "SSF_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Race to the Finish"}, "description": {"en": "Complete a Time Attack level."}},
+        {"id": "SSF_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Mad Dash"}, "description": {"en": "Earn 3 stars in a Time Attack level."}},
+        {"id": "SSF_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Speed Demon"}, "description": {"en": "Earn 3 stars in 3 Time Attack levels."}},
+        {"id": "SSF_28", "gameIndex": 28, "tier": "silver", "name": {"en": "Fastest One Around"}, "description": {"en": "Earn 3 stars in 17 Time Attack levels."}},
+        {"id": "SSF_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Reach for the Sky"}, "description": {"en": "Complete a Score Mode level."}},
+        {"id": "SSF_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Racking Up the Points"}, "description": {"en": "Earn 3 stars in a Score Mode level."}},
+        {"id": "SSF_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "High Roller"}, "description": {"en": "Earn 3 stars in 3 Score Mode levels."}},
+        {"id": "SSF_32", "gameIndex": 32, "tier": "silver", "name": {"en": "Winning Streak"}, "description": {"en": "Earn 3 stars in 17 Score Mode levels."}},
+        {"id": "SSF_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "New Challenger"}, "description": {"en": "Complete a Bonus Mission."}},
+        {"id": "SSF_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Up and Coming"}, "description": {"en": "Earn 3 stars in a Bonus Mission."}},
+        {"id": "SSF_35", "gameIndex": 35, "tier": "silver", "name": {"en": "Rising Star"}, "description": {"en": "Earn 3 stars in 3 Bonus Missions."}},
+        {"id": "SSF_36", "gameIndex": 36, "tier": "gold", "name": {"en": "Heroic Champion"}, "description": {"en": "Earn 3 stars in 5 Bonus Missions."}},
+        {"id": "SSF_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Slings and Arrows"}, "description": {"en": "Complete a Team Survival Arena level."}},
+        {"id": "SSF_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Enduring the Onslaught"}, "description": {"en": "Earn 3 stars in a Team Survival Arena level."}},
+        {"id": "SSF_39", "gameIndex": 39, "tier": "gold", "name": {"en": "Coming out Ahead"}, "description": {"en": "Earn 3 stars in 3 Team Survival Arena levels."}}
+    ]
+}

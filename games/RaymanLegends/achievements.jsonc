@@ -1,0 +1,65 @@
+// Rayman Legends achievements.
+//
+// The Wii U game still has UbiArt's reward system (its 50 rewards in enginedata/gameconfig/rewardlist.isg.ckd,
+// with their conditions), but no platform adapter for it to report to; the plugin gives it one. "id" is
+// RL_<reward index>; the reward's index is its trophy's number in the PlayStation list.
+//
+// Names, descriptions, tiers and images: PSNProfiles' Rayman Legends trophies, scaled to 128x128 (the
+// platinum is left out).
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "RL_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Barbara's Free!"}, "description": {"en": "Free The Barbarian princess"}},
+        {"id": "RL_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Rock that castle!"}, "description": {"en": "Complete the \"Castle Rock\" painting"}},
+        {"id": "RL_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Orchestrate this!"}, "description": {"en": "Complete the \"Orchestral Chaos\" painting"}},
+        {"id": "RL_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Mad world!"}, "description": {"en": "Complete the \"Mariachi Madness\" painting"}},
+        {"id": "RL_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Splash!"}, "description": {"en": "Complete the \"Gloo Gloo\" painting"}},
+        {"id": "RL_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Dragon Rider!"}, "description": {"en": "Complete the \"Dragon Slayer\" painting"}},
+        {"id": "RL_07", "gameIndex": 7, "tier": "silver", "name": {"en": "Journey to the moon"}, "description": {"en": "Get rid of the five Dark Teensies"}},
+        {"id": "RL_08", "gameIndex": 8, "tier": "gold", "name": {"en": "World Tour!"}, "description": {"en": "Complete the \"Living Dead Party\" world"}},
+        {"id": "RL_09", "gameIndex": 9, "tier": "silver", "name": {"en": "Princess savior!"}, "description": {"en": "Rescue the 10 princesses"}},
+        {"id": "RL_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Teensies' friend"}, "description": {"en": "Rescue 150 Teensies"}},
+        {"id": "RL_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Teensies' hero"}, "description": {"en": "Rescue 300 Teensies"}},
+        {"id": "RL_12", "gameIndex": 12, "tier": "gold", "name": {"en": "The chosen one"}, "description": {"en": "Rescue all the kidnapped Teensies"}},
+        {"id": "RL_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Lucky!"}, "description": {"en": "Scratch 10 lucky tickets"}},
+        {"id": "RL_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Scratch me!"}, "description": {"en": "Win and scratch all the lucky tickets"}},
+        {"id": "RL_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "We could be heroes"}, "description": {"en": "Collect enough lums to unlock 10 Heroes paintings in the Heroes Gallery"}},
+        {"id": "RL_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Sooo rich!"}, "description": {"en": "Gather 1 million lums and unlock the final Hero"}},
+        {"id": "RL_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "They're so cute!"}, "description": {"en": "Win 30 creatures"}},
+        {"id": "RL_18", "gameIndex": 18, "tier": "silver", "name": {"en": "I just love them!"}, "description": {"en": "Win all the creatures"}},
+        {"id": "RL_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Master of the locks"}, "description": {"en": "Break all the locks on the worlds' and levels' paintings"}},
+        {"id": "RL_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Invaders!"}, "description": {"en": "Save enough Teensies and get rid of the Dark Teensies to make all the Invasion paintings appear"}},
+        {"id": "RL_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "That was fast!"}, "description": {"en": "Go fast enough to save 3 Teensies in an Invasion painting"}},
+        {"id": "RL_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Perfect!"}, "description": {"en": "Get the 3 lums cups and the 3 Teensy cups of a painting"}},
+        {"id": "RL_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Swiped clean!"}, "description": {"en": "Save all the Teensies in one world to win a Diamond Cup"}},
+        {"id": "RL_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Bronze Addict"}, "description": {"en": "Win all the Bronze Cups from the paintings"}},
+        {"id": "RL_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Silver Addict"}, "description": {"en": "Win all the Silver Cups from the paintings"}},
+        {"id": "RL_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Gold Addict"}, "description": {"en": "Win all the Gold Cups from the paintings"}},
+        {"id": "RL_27", "gameIndex": 27, "tier": "silver", "name": {"en": "Diamond Addict"}, "description": {"en": "Win all the Diamond Cups from the World paintings"}},
+        {"id": "RL_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Nostalgia"}, "description": {"en": "Finish your first \"Back to Origins\" painting"}},
+        {"id": "RL_29", "gameIndex": 29, "tier": "silver", "name": {"en": "Old school"}, "description": {"en": "Finish all the \"Back to Origins\" paintings"}},
+        {"id": "RL_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Turnip combo"}, "description": {"en": "Pull a turnip out of the ground with a crush attack, then hit it with a jump kick"}},
+        {"id": "RL_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Strike!"}, "description": {"en": "Kill 5 enemies using turnips"}},
+        {"id": "RL_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Gardener"}, "description": {"en": "Pull 100 turnips out of the ground"}},
+        {"id": "RL_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "This ain't a platform!"}, "description": {"en": "Stand on top of an enemy with a shield until he tries to attack you"}},
+        {"id": "RL_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Axe skater"}, "description": {"en": "With Barbara or Elysia, slide on your axe for 30 meters"}},
+        {"id": "RL_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Bad joke"}, "description": {"en": "Destroy the parachutes of 5 enemies to make them fall"}},
+        {"id": "RL_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Shoot them up!"}, "description": {"en": "Get rid of 100 enemies with the Flying Punch"}},
+        {"id": "RL_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Let him do the job"}, "description": {"en": "In one run of \"Lucha Libre Get Away\", let the Luchador kill 10 enemies for you"}},
+        {"id": "RL_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Bouncing Island"}, "description": {"en": "Collect all the lums flying above the bouncing island in \"The Mysterious Inflatable Island\""}},
+        {"id": "RL_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Watch out!"}, "description": {"en": "Kill 10 Toads using their electric projectiles"}},
+        {"id": "RL_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Splinter Ray"}, "description": {"en": "Go through \"Mansion of the Deep\" without crossing any light from a Dark Sentry or touching any laser"}},
+        {"id": "RL_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Rubber Ducks"}, "description": {"en": "Destroy 5 Rubber Ducks sent by Sharkmen"}},
+        {"id": "RL_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Just kick it!"}, "description": {"en": "Win one Kung Foot game"}},
+        {"id": "RL_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Challenger!"}, "description": {"en": "Unlock all the Challenge paintings"}},
+        {"id": "RL_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Everywhere!"}, "description": {"en": "Take part at least once in the 4 different Challenges"}},
+        {"id": "RL_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "First steps"}, "description": {"en": "Win a Bronze cup at the end of a Challenge"}},
+        {"id": "RL_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "On the way to the top!"}, "description": {"en": "Win a Silver cup at the end of a Challenge"}},
+        {"id": "RL_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "A true champion"}, "description": {"en": "Win a Gold cup at the end of a Challenge"}},
+        {"id": "RL_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "I'm ahead!"}, "description": {"en": "Beat one of your friends' scores in a Challenge"}},
+        {"id": "RL_49", "gameIndex": 49, "tier": "silver", "name": {"en": "The competitor"}, "description": {"en": "Beat your friends' scores in the Challenges 30 times"}},
+        {"id": "RL_50", "gameIndex": 50, "tier": "silver", "name": {"en": "Truly awesome!"}, "description": {"en": "Reach the final level of Awesomeness"}}
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Rayman Legends",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010B100", "region": "USA", "productCode": "WUP-P-ARME"},
+            {"titleId": "0005000010111400", "region": "EUR", "productCode": "WUP-P-ARMP"},
+            {"titleId": "0005000010112600", "region": "JPN", "productCode": "WUP-P-ARMJ"}
+        ]
+    }
+}

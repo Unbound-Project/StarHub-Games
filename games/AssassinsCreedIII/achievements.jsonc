@@ -1,0 +1,73 @@
+// Assassin's Creed III (Wii U) achievements: the game's own
+// accomplishments that the other consoles report as trophies. The Wii U game keeps them too
+// (AccomplishmentManager), with the PS3 trophy mapping in its data (EUR, 000500001010F600):
+//   id         AC3_<n>: trophy n
+//   gameIndex  the trophy number in the game's TrophyMapping (1-45 the game, 55-64 The Tyranny of King
+//              Washington); the plugin reads the mapped accomplishment's state (see the plugin's
+//              AnvilAccomplishments)
+//   name, description, tier  the PS3 trophy of that number (DLC descriptions start with the DLC's name)
+//   image      the PS3 trophy icon
+// Left out: the platinum, the multiplayer trophies (46-50) and The Battle Hardened (51-54, multiplayer
+// only): the Wii U version's multiplayer can't be played any more.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "AC3_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Rude Awakening"}, "description": {"en": "Re-Enter the Animus."}},
+        {"id": "AC3_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Daddy Dearest"}, "description": {"en": "Complete Present - Stadium."}},
+        {"id": "AC3_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Criss Cross"}, "description": {"en": "Complete Present - Skyscraper."}},
+        {"id": "AC3_04", "gameIndex": 4, "tier": "silver", "name": {"en": "The End is Nigh"}, "description": {"en": "Complete Present - Abstergo."}},
+        {"id": "AC3_05", "gameIndex": 5, "tier": "silver", "name": {"en": "No Good Deed Goes Unpunished"}, "description": {"en": "Open the Temple Door and learn Desmond's fate."}},
+        {"id": "AC3_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Mystery Guest"}, "description": {"en": "Complete Sequence 1 & 2."}},
+        {"id": "AC3_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "How D'ya Like Them Apples"}, "description": {"en": "Complete Sequence 3."}},
+        {"id": "AC3_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Heroes are Born"}, "description": {"en": "Complete Sequence 4."}},
+        {"id": "AC3_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "The Day the Templars Cried"}, "description": {"en": "Complete Sequence 5."}},
+        {"id": "AC3_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Tea is for Englishmen"}, "description": {"en": "Complete Sequence 6."}},
+        {"id": "AC3_11", "gameIndex": 11, "tier": "silver", "name": {"en": "The Whites of Their Eyes"}, "description": {"en": "Complete Sequence 7."}},
+        {"id": "AC3_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Caged Wolf"}, "description": {"en": "Complete Sequence 8."}},
+        {"id": "AC3_13", "gameIndex": 13, "tier": "silver", "name": {"en": "Two if by Sea"}, "description": {"en": "Complete Sequence 9."}},
+        {"id": "AC3_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Grim Expectations"}, "description": {"en": "Complete Sequence 10."}},
+        {"id": "AC3_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Difficult End"}, "description": {"en": "Complete Sequence 11."}},
+        {"id": "AC3_16", "gameIndex": 16, "tier": "gold", "name": {"en": "The Sum of Truth"}, "description": {"en": "Complete Sequence 12."}},
+        {"id": "AC3_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Perfectionist"}, "description": {"en": "Complete 100% of all main mission constraints."}},
+        {"id": "AC3_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "An Extraordinary Man"}, "description": {"en": "Complete the Encyclopedia of the Common Man."}},
+        {"id": "AC3_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Patent Not Pending"}, "description": {"en": "Craft one of Franklin's inventions to decorate your Manor."}},
+        {"id": "AC3_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "House Party"}, "description": {"en": "Recruit any of the Artisans and see them settled on the Homestead."}},
+        {"id": "AC3_21", "gameIndex": 21, "tier": "silver", "name": {"en": "A Complete Set"}, "description": {"en": "See all the optional characters settled at the Homestead."}},
+        {"id": "AC3_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Original Gamer"}, "description": {"en": "Win a game of Fanorona, Morris and Bowls on the Homestead."}},
+        {"id": "AC3_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Bring Down the House"}, "description": {"en": "Explore Fort Wolcott."}},
+        {"id": "AC3_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Kidd Gloves"}, "description": {"en": "Uncover the mystery of Oak Island."}},
+        {"id": "AC3_25", "gameIndex": 25, "tier": "silver", "name": {"en": "All Washed Up"}, "description": {"en": "Complete all Naval Missions aboard the Aquila."}},
+        {"id": "AC3_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Entrepreneur, not Pirate!"}, "description": {"en": "Complete all 12 Privateer Contracts."}},
+        {"id": "AC3_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Tumblehome"}, "description": {"en": "Upgrade the Aquila."}},
+        {"id": "AC3_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "By Invitation Only"}, "description": {"en": "Be invited to join a Club."}},
+        {"id": "AC3_29", "gameIndex": 29, "tier": "silver", "name": {"en": "In Good Standing"}, "description": {"en": "Complete all challenges for any of the Clubs."}},
+        {"id": "AC3_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Man of the People"}, "description": {"en": "Liberate all districts in Boston OR New York."}},
+        {"id": "AC3_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Monopoly Man"}, "description": {"en": "Send a convoy to Boston, New York and the Frontier."}},
+        {"id": "AC3_32", "gameIndex": 32, "tier": "silver", "name": {"en": "Head in the Cloud"}, "description": {"en": "Find all pivots and sync the Animus to the Cloud."}},
+        {"id": "AC3_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Blowing in the Wind"}, "description": {"en": "Retrieve every page for one of Ben Franklin's Almanacs."}},
+        {"id": "AC3_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Completionist"}, "description": {"en": "Complete ALL progress tracker grid entries."}},
+        {"id": "AC3_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Multitasking"}, "description": {"en": "Complete 50% of the Progress Tracker entries."}},
+        {"id": "AC3_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Spit Roast"}, "description": {"en": "Perform a double assassination using a musket."}},
+        {"id": "AC3_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Circus Act"}, "description": {"en": "Kill 15 guards with a single cannon shot."}},
+        {"id": "AC3_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Predator"}, "description": {"en": "Hang 5 enemies by using rope darts."}},
+        {"id": "AC3_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Prince of Thieves"}, "description": {"en": "Loot a convoy without killing any of its guards."}},
+        {"id": "AC3_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Whit's fur ye'll no go by ye!"}, "description": {"en": "Block a firing line 5 times by using a human shield."}},
+        {"id": "AC3_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Jager Bomb"}, "description": {"en": "After becoming fully Notorious, kill 10 Jagers before losing your notoriety."}},
+        {"id": "AC3_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Magna cum Laude"}, "description": {"en": "Have a Trainee reach the Assassin Rank."}},
+        {"id": "AC3_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Coureur des Bois"}, "description": {"en": "Exchange undamaged pelts at all different general stores."}},
+        {"id": "AC3_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Eye Witness"}, "description": {"en": "Witness a predator killing an enemy."}},
+        {"id": "AC3_45", "gameIndex": 45, "tier": "silver", "name": {"en": "Fin"}, "description": {"en": "Complete each of the epilogue missions unlocked after the credits roll."}},
+        {"id": "AC3_55", "gameIndex": 55, "tier": "bronze", "name": {"en": "Uniquely Familiar"}, "description": {"en": "The Tyranny of King Washington: Receive an unexpected gift."}},
+        {"id": "AC3_56", "gameIndex": 56, "tier": "silver", "name": {"en": "A Wolf in Sheep's Clothing"}, "description": {"en": "The Tyranny of King Washington: Kill 25 enemies while staying cloaked."}},
+        {"id": "AC3_57", "gameIndex": 57, "tier": "silver", "name": {"en": "Frontiersman"}, "description": {"en": "The Tyranny of King Washington: Reach 100% synchronization in the Frontier."}},
+        {"id": "AC3_58", "gameIndex": 58, "tier": "silver", "name": {"en": "West Point Payback"}, "description": {"en": "The Tyranny of King Washington: Defeat Benedict Arnold."}},
+        {"id": "AC3_59", "gameIndex": 59, "tier": "silver", "name": {"en": "Frequent Flyer"}, "description": {"en": "The Tyranny of King Washington: Use Eagle Flight to travel 1 km."}},
+        {"id": "AC3_60", "gameIndex": 60, "tier": "silver", "name": {"en": "The New Tea Party"}, "description": {"en": "The Tyranny of King Washington: Reach 100% synchronization in Boston."}},
+        {"id": "AC3_61", "gameIndex": 61, "tier": "silver", "name": {"en": "Blindsided"}, "description": {"en": "The Tyranny of King Washington: Defeat Putnam."}},
+        {"id": "AC3_62", "gameIndex": 62, "tier": "silver", "name": {"en": "Aftershock"}, "description": {"en": "The Tyranny of King Washington: Kill 125 enemies using Bear Might."}},
+        {"id": "AC3_63", "gameIndex": 63, "tier": "silver", "name": {"en": "If I Can Make It There"}, "description": {"en": "The Tyranny of King Washington: Reach 100% synchronization in New York."}},
+        {"id": "AC3_64", "gameIndex": 64, "tier": "silver", "name": {"en": "First in the Hearts"}, "description": {"en": "The Tyranny of King Washington: Defeat George Washington."}}
+    ]
+}

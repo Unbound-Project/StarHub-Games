@@ -1,0 +1,10 @@
+{
+    "name": "NES Remix 2",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010162500", "region": "USA", "productCode": "WUP-P-WF2E"},
+            {"titleId": "0005000010162600", "region": "EUR", "productCode": "WUP-P-WF2P"},
+            {"titleId": "0005000010162400", "region": "JPN", "productCode": "WUP-P-WF2J"}
+        ]
+    }
+}

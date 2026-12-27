@@ -1,0 +1,47 @@
+// Batman: Arkham Origins Blackgate (Deluxe Edition) achievements.
+//
+// "id" is BAG_<n>, n being the game's own trophy number (ETrophies, 0-29; names from the game's
+// BP_TrophySystem_GetDebugString: FindEverything, DefeatJoker ... AllGauntlet). The Wii U game still calls
+// BP_TrophySystem_UnlockTrophy(n), which on Wii U only logs; the plugin catches the call. Trophy n+1 of the
+// PlayStation list is the game's n ("gameIndex").
+//
+// Names, descriptions, tiers and images: PSNProfiles' trophies
+// (https://psnprofiles.com/trophies/2527-batman-arkham-origins-blackgate), scaled to 128x128; the platinum is
+// left out.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "BAG_00", "gameIndex": 0, "tier": "gold", "name": {"en": "The Collector"}, "description": {"en": "Find all detective cases and have all pickups and upgrades."}},
+        {"id": "BAG_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Last Laugh"}, "description": {"en": "Defeat Joker."}},
+        {"id": "BAG_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Cobblepot's Plot Was All For Naught"}, "description": {"en": "Defeat Penguin."}},
+        {"id": "BAG_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Face Off"}, "description": {"en": "Defeat Black Mask."}},
+        {"id": "BAG_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Cage Match"}, "description": {"en": "Defeat Bronze Tiger."}},
+        {"id": "BAG_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Born on a Monday"}, "description": {"en": "Defeat Solomon Grundy."}},
+        {"id": "BAG_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "The Man Who Sometimes Misses"}, "description": {"en": "Defeat Deadshot."}},
+        {"id": "BAG_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Domestic Disturbance"}, "description": {"en": "Catch Catwoman in Gotham City."}},
+        {"id": "BAG_08", "gameIndex": 8, "tier": "gold", "name": {"en": "Cat Scratch Fever"}, "description": {"en": "Defeat Catwoman."}},
+        {"id": "BAG_09", "gameIndex": 9, "tier": "gold", "name": {"en": "Bad Case of the Mondays"}, "description": {"en": "Defeat Grundy using the Shock Batarang and water."}},
+        {"id": "BAG_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "CSI: Blackgate"}, "description": {"en": "Complete your first detective case."}},
+        {"id": "BAG_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Party Pooper"}, "description": {"en": "Defuse all Joker presents."}},
+        {"id": "BAG_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Flew the Coop"}, "description": {"en": "Rescue all Penguin hostages."}},
+        {"id": "BAG_13", "gameIndex": 13, "tier": "silver", "name": {"en": "Circuit Breaker"}, "description": {"en": "Disarm all Black Mask junction boxes."}},
+        {"id": "BAG_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Now You're Getting It"}, "description": {"en": "Get a 12 hit combo."}},
+        {"id": "BAG_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "In the Flow"}, "description": {"en": "Get a 25 hit combo."}},
+        {"id": "BAG_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Unnecessary Roughness"}, "description": {"en": "Get a 50 hit combo."}},
+        {"id": "BAG_17", "gameIndex": 17, "tier": "silver", "name": {"en": "LEAGUE OF SHADOWS"}, "description": {"en": "Get a 100 hit combo."}},
+        {"id": "BAG_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Fresh Beats"}, "description": {"en": "Beatdown 10 thugs."}},
+        {"id": "BAG_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "He's Sleeping"}, "description": {"en": "Perform 20 stealth takedowns."}},
+        {"id": "BAG_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Breathless"}, "description": {"en": "Die from inhaling gas."}},
+        {"id": "BAG_21", "gameIndex": 21, "tier": "gold", "name": {"en": "Grave Digger"}, "description": {"en": "Unlock the Zombie Suit."}},
+        {"id": "BAG_22", "gameIndex": 22, "tier": "gold", "name": {"en": "World's Greatest Detective"}, "description": {"en": "Complete all detective cases."}},
+        {"id": "BAG_23", "gameIndex": 23, "tier": "silver", "name": {"en": "Oral Hygiene"}, "description": {"en": "Find and destroy all Joker teeth."}},
+        {"id": "BAG_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Bird on a Wire"}, "description": {"en": "Find and destroy all Penguin bird cages."}},
+        {"id": "BAG_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Unmasked"}, "description": {"en": "Find and destroy all of Black Mask's masks."}},
+        {"id": "BAG_26", "gameIndex": 26, "tier": "gold", "name": {"en": "World's Snazziest Dresser"}, "description": {"en": "Obtain all Batsuits attainable through gameplay."}},
+        {"id": "BAG_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Armored Edition"}, "description": {"en": "Find all armor upgrades."}},
+        {"id": "BAG_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "2112"}, "description": {"en": "Find all RUSH upgrades."}},
+        {"id": "BAG_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Talk to the Hand"}, "description": {"en": "Find all gauntlet upgrades."}}
+    ]
+}

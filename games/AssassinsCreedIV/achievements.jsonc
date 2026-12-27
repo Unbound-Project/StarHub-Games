@@ -1,0 +1,62 @@
+// Assassin's Creed IV Black Flag (Wii U) achievements: the game's own
+// accomplishments that the other consoles report as trophies. The Wii U game keeps them too
+// (AccomplishmentManager), with the PS3 trophy mapping in its data (EUR, 0005000010138800):
+//   id         AC4_<n>: trophy n
+//   gameIndex  the trophy number in the game's TrophyMapping (1-45); the plugin reads the mapped
+//              accomplishment's state (see the plugin's AnvilAccomplishments)
+//   name, description, tier  the PS3 trophy of that number
+//   image      the PS3 trophy icon
+// Left out: the platinum and the multiplayer trophies (46-50): the Wii U version's multiplayer can't be
+// played any more. There's no DLC on Wii U (Freedom Cry and Blackbeard's Wrath weren't released for it).
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "AC4_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Heroes Aren't Born"}, "description": {"en": "Complete memory sequence 1."}},
+        {"id": "AC4_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Good While It Lasted"}, "description": {"en": "Complete memory sequence 2."}},
+        {"id": "AC4_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "A Pirate's Life For Me"}, "description": {"en": "Complete memory sequence 3."}},
+        {"id": "AC4_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "No Apologies"}, "description": {"en": "Complete memory sequence 4."}},
+        {"id": "AC4_05", "gameIndex": 5, "tier": "silver", "name": {"en": "Death Of A Salesman"}, "description": {"en": "Complete memory sequence 5."}},
+        {"id": "AC4_06", "gameIndex": 6, "tier": "silver", "name": {"en": "Mixing Up The Medicines"}, "description": {"en": "Complete memory sequence 6."}},
+        {"id": "AC4_07", "gameIndex": 7, "tier": "silver", "name": {"en": "The Hammer Falls"}, "description": {"en": "Complete memory sequence 7."}},
+        {"id": "AC4_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Adrift"}, "description": {"en": "Complete memory sequence 8."}},
+        {"id": "AC4_09", "gameIndex": 9, "tier": "silver", "name": {"en": "A New Hope"}, "description": {"en": "Complete memory sequence 9."}},
+        {"id": "AC4_10", "gameIndex": 10, "tier": "silver", "name": {"en": "My Elusive Fortune"}, "description": {"en": "Complete memory sequence 10."}},
+        {"id": "AC4_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Been Down So Long..."}, "description": {"en": "Complete memory sequence 11."}},
+        {"id": "AC4_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Just Like Starting Over"}, "description": {"en": "Complete memory sequence 12."}},
+        {"id": "AC4_13", "gameIndex": 13, "tier": "gold", "name": {"en": "Saw That One Coming..."}, "description": {"en": "Complete memory sequence 13."}},
+        {"id": "AC4_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Routine Hacking"}, "description": {"en": "Complete present day mission 2."}},
+        {"id": "AC4_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Getting Weird Around Here"}, "description": {"en": "Complete present day mission 3."}},
+        {"id": "AC4_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Bunker Buddies"}, "description": {"en": "Complete present day mission 4."}},
+        {"id": "AC4_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "It's All Good"}, "description": {"en": "Complete present day mission 5."}},
+        {"id": "AC4_18", "gameIndex": 18, "tier": "silver", "name": {"en": "By The Book"}, "description": {"en": "Complete 100% of all main mission constraints."}},
+        {"id": "AC4_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Hungover"}, "description": {"en": "Wake up in a haystack."}},
+        {"id": "AC4_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Silence, Fool!"}, "description": {"en": "Kill a guard ringing a bell."}},
+        {"id": "AC4_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Owned"}, "description": {"en": "Complete every activity in a single location."}},
+        {"id": "AC4_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Vault Raider"}, "description": {"en": "Unlock the secret door in Tulum."}},
+        {"id": "AC4_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Killer Killer"}, "description": {"en": "Harpoon a killer whale."}},
+        {"id": "AC4_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Help A Brother Out"}, "description": {"en": "Complete a Templar Hunt sequence."}},
+        {"id": "AC4_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Sea Legs"}, "description": {"en": "Complete all naval contracts."}},
+        {"id": "AC4_26", "gameIndex": 26, "tier": "silver", "name": {"en": "King Of The Castle"}, "description": {"en": "Capture all forts."}},
+        {"id": "AC4_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Employee Of The Month"}, "description": {"en": "Complete 25 Abstergo challenges."}},
+        {"id": "AC4_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Business And Pleasure"}, "description": {"en": "Earn 50,000 reales."}},
+        {"id": "AC4_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Mer-man"}, "description": {"en": "Swim a total of 1 nmi."}},
+        {"id": "AC4_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Redingote Up!"}, "description": {"en": "Craft the Hunter outfit."}},
+        {"id": "AC4_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Thug Life"}, "description": {"en": "Plunder 30 ships."}},
+        {"id": "AC4_32", "gameIndex": 32, "tier": "silver", "name": {"en": "Devil Of The Caribbean"}, "description": {"en": "Defeat all 4 legendary ships."}},
+        {"id": "AC4_33", "gameIndex": 33, "tier": "silver", "name": {"en": "Destroyer"}, "description": {"en": "Fully upgrade the Jackdaw."}},
+        {"id": "AC4_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Seven Deadly Seas"}, "description": {"en": "Explore all underwater shipwrecks."}},
+        {"id": "AC4_35", "gameIndex": 35, "tier": "silver", "name": {"en": "Barfly"}, "description": {"en": "Unlock all taverns."}},
+        {"id": "AC4_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Cannon fodder"}, "description": {"en": "Recruit 500 crew members."}},
+        {"id": "AC4_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "FTFY"}, "description": {"en": "Fully upgrade your hideout."}},
+        {"id": "AC4_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Cartographer"}, "description": {"en": "Visit every location of the game."}},
+        {"id": "AC4_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Ghost In The Machine"}, "description": {"en": "Hack 15 computers in Abstergo Entertainment."}},
+        {"id": "AC4_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Roped In"}, "description": {"en": "Perform 5 air assassinations from a swinging rope."}},
+        {"id": "AC4_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Sharing Is Caring"}, "description": {"en": "Share each type of discovery with friends once."}},
+        {"id": "AC4_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "All Aboard!"}, "description": {"en": "Board a ship without losing any crew members."}},
+        {"id": "AC4_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Siren Song"}, "description": {"en": "Rescue pirate hostages by distracting enemies with \"dancers.\""}},
+        {"id": "AC4_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Wild West Indies"}, "description": {"en": "Kill 4 enemies in a row using multi-pistols."}},
+        {"id": "AC4_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Excavator"}, "description": {"en": "Find a buried treasure."}}
+    ]
+}

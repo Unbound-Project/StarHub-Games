@@ -1,0 +1,69 @@
+// Bayonetta (Wii U) achievements.
+//
+// On Wii U the original game's 50 achievements are in-game "Bewitchments", kept as game flags 1-50
+// (BayonetWU.rpl, EUR v0: the Bewitchment counter at 0x022898CC checks flags 1-50; the flags are
+// bits of a word array read by 0x022EC9DC, or bits of the save at +312 read by 0x02529974).
+//   id         BAYO_<flag>: the plugin reads the flag of that number
+//   gameIndex  the flag number
+//   name, description, tier, image  the PS3 trophy list (https://psnprofiles.com/trophies/10387-bayonetta,
+//              Platinum left out), which keeps the original order; "the kick button" replaces the PS3's
+//              triangle in The Deepest Cut.
+// The flag order is taken to be the list's order; it hasn't been checked against the game's own
+// Bewitchment screen yet (the plugin logs each flag number it sees set).
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "BAYO_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "A Primer In The Magical Arts"}, "description": {"en": "Complete the Vestibule."}},
+        {"id": "BAYO_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Fortitudo, Bringer Of Flame"}, "description": {"en": "Defeat Fortitudo on any difficulty."}},
+        {"id": "BAYO_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Temperantia, Manipulator Of Wind"}, "description": {"en": "Defeat Temperantia on any difficulty."}},
+        {"id": "BAYO_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Iustitia, Giver Of Life"}, "description": {"en": "Defeat Iustitia on any difficulty."}},
+        {"id": "BAYO_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Sapientia, Controller Of Seas"}, "description": {"en": "Defeat Sapientia on any difficulty."}},
+        {"id": "BAYO_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Master Of The Heavens"}, "description": {"en": "Defeat Father Balder on any difficulty."}},
+        {"id": "BAYO_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Taste Of The Witching Hour"}, "description": {"en": "Complete all Chapters on any difficulty."}},
+        {"id": "BAYO_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Chapters 1-4 (Normal)"}, "description": {"en": "Complete Chapters 1 through 4 on Normal difficulty."}},
+        {"id": "BAYO_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Chapters 5-7 (Normal)"}, "description": {"en": "Complete Chapters 5 through 7 on Normal difficulty."}},
+        {"id": "BAYO_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Chapters 8-11 (Normal)"}, "description": {"en": "Complete Chapters 8 through 11 on Normal difficulty."}},
+        {"id": "BAYO_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Chapters 12-13 (Normal)"}, "description": {"en": "Complete Chapters 12 and 13 on Normal difficulty."}},
+        {"id": "BAYO_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Chapters 14-Epilogue (Normal)"}, "description": {"en": "Complete Chapters 14 through the Epilogue on Normal difficulty."}},
+        {"id": "BAYO_13", "gameIndex": 13, "tier": "silver", "name": {"en": "Umbra Witch"}, "description": {"en": "Complete all Chapters on Normal difficulty."}},
+        {"id": "BAYO_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "New Testament: Ch. 1-4 (Hard)"}, "description": {"en": "Complete Chapters 1 through 4 on Hard difficulty."}},
+        {"id": "BAYO_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "New Testament: Ch. 5-7 (Hard)"}, "description": {"en": "Complete Chapters 5 through 7 on Hard difficulty."}},
+        {"id": "BAYO_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "New Testament: Ch. 8-11 (Hard)"}, "description": {"en": "Complete Chapters 8 through 11 on Hard difficulty."}},
+        {"id": "BAYO_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "New Testament: Ch. 12-13 (Hard)"}, "description": {"en": "Complete Chapters 12 and 13 on Hard difficulty."}},
+        {"id": "BAYO_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "New Testament: Close The Book"}, "description": {"en": "Complete Chapters 14 through the Epilogue on Hard difficulty."}},
+        {"id": "BAYO_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Umbra Elder"}, "description": {"en": "Complete all Chapters on Hard difficulty."}},
+        {"id": "BAYO_20", "gameIndex": 20, "tier": "gold", "name": {"en": "Legendary Dark Witch"}, "description": {"en": "Complete all Chapters on ∞ Climax difficulty."}},
+        {"id": "BAYO_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "I'm A Bit... I Mean Witch."}, "description": {"en": "Execute a Torture Attack."}},
+        {"id": "BAYO_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Feels Good, Doesn't It?"}, "description": {"en": "Execute 50 Torture Attacks."}},
+        {"id": "BAYO_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "You Want To Touch Me?"}, "description": {"en": "Engage Witch Time successfully 10 times."}},
+        {"id": "BAYO_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Nice Try"}, "description": {"en": "Engage Witch Time successfully 10 times consecutively."}},
+        {"id": "BAYO_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Platinum!"}, "description": {"en": "Earn 10 Platinum Medals. Must be earned in 10 different battles."}},
+        {"id": "BAYO_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Double, Double, Toil And Trouble"}, "description": {"en": "Create 20 Concoctions."}},
+        {"id": "BAYO_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Tread Not So Softly"}, "description": {"en": "Kill an enemy by jumping on top of them."}},
+        {"id": "BAYO_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Nice And Relaxed"}, "description": {"en": "Avert 10 enemy attacks with the Moon of Mahaa-Kalaa equipped."}},
+        {"id": "BAYO_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Touch And It Will Hurt"}, "description": {"en": "Counter 10 enemy attacks with the Moon of Mahaa-Kalaa equipped."}},
+        {"id": "BAYO_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Touch And It Will REALLY Hurt"}, "description": {"en": "Counter three enemy attacks consecutively with the Moon of Mahaa-Kalaa equipped."}},
+        {"id": "BAYO_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Come Here, Little Boy"}, "description": {"en": "Taunt and defeat five plus angered enemies while taking no damage. Gaze of Despair may be equipped."}},
+        {"id": "BAYO_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Wicked Weaver"}, "description": {"en": "Execute a Wicked Weave attack while using Dodge Offset."}},
+        {"id": "BAYO_33", "gameIndex": 33, "tier": "silver", "name": {"en": "Wicked Weave Master"}, "description": {"en": "Execute 20 Wicked Weave attacks while using Dodge Offset."}},
+        {"id": "BAYO_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "The Deepest Cut"}, "description": {"en": "Kill 20 enemies using only Iai-Jutsu with Shuraba. (Iai-Jutsu performed by holding the kick button.)"}},
+        {"id": "BAYO_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Higher And Higher"}, "description": {"en": "While never setting foot on the ground, grab enemies 10 times using Kulshedra."}},
+        {"id": "BAYO_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "The Ice Witch"}, "description": {"en": "Freeze 20 enemies while wearing Odette."}},
+        {"id": "BAYO_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Seeker Of Magic"}, "description": {"en": "Purchase three new techniques."}},
+        {"id": "BAYO_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Commander Of Magic"}, "description": {"en": "Purchase all techniques."}},
+        {"id": "BAYO_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Record Collector"}, "description": {"en": "Obtain three complete Angelic Hymn Gold LPs."}},
+        {"id": "BAYO_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Record Fanatic"}, "description": {"en": "Obtain seven complete Angelic Hymn Gold LPs."}},
+        {"id": "BAYO_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Treasure Collector"}, "description": {"en": "Discover half of all the Umbra Witches' final resting places."}},
+        {"id": "BAYO_42", "gameIndex": 42, "tier": "silver", "name": {"en": "Treasure Fanatic"}, "description": {"en": "Discover all of the Umbra Witches' final resting places."}},
+        {"id": "BAYO_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "The Path To The Heavens"}, "description": {"en": "Discover all Alfheim portals."}},
+        {"id": "BAYO_44", "gameIndex": 44, "tier": "silver", "name": {"en": "Angel May Cry"}, "description": {"en": "Complete half of all Alfheim portals."}},
+        {"id": "BAYO_45", "gameIndex": 45, "tier": "gold", "name": {"en": "Angel Slayer"}, "description": {"en": "Complete all Alfheim portals."}},
+        {"id": "BAYO_46", "gameIndex": 46, "tier": "silver", "name": {"en": "Truth In Its Purest Form"}, "description": {"en": "Collect all of Antonio's notes."}},
+        {"id": "BAYO_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Naughty Tentacles"}, "description": {"en": "Destroy all the tentacles that drop down together during a single sequence in Chapter 9."}},
+        {"id": "BAYO_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "A Mother's Love"}, "description": {"en": "Defend Cereza during the out of body experience, ensuring she takes no damage."}},
+        {"id": "BAYO_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Fire The Afterburners"}, "description": {"en": "Earn Platinum Medals during Verse 1 and Verse 2 of Chapter 14."}},
+        {"id": "BAYO_50", "gameIndex": 50, "tier": "bronze", "name": {"en": "Just In The Nick Of Time"}, "description": {"en": "Dodge the runaway streetcar during Chapter 2."}}
+    ]
+}

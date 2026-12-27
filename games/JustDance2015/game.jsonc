@@ -1,0 +1,9 @@
+{
+    "name": "Just Dance 2015",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010179100", "region": "USA", "productCode": "WUP-P-BJDE"},
+            {"titleId": "0005000010176F00", "region": "EUR", "productCode": "WUP-P-BJDP"}
+        ]
+    }
+}

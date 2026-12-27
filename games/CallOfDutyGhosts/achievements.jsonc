@@ -1,0 +1,70 @@
+// Call of Duty: Ghosts achievements.
+//
+// Names, descriptions, tiers and images: PSNProfiles' trophy list
+// (https://psnprofiles.com/trophies/2225-call-of-duty-ghosts), scaled to 128x128.
+//
+// "id" is the game's own achievement ID, the one the Wii U game's scripts pass to the giveAchievement
+// player method (a stub on Wii U, which the plugin hooks): found in the Wii U game's own fastfiles.
+// The campaign's are LEVEL_n (a mission completed) and LEVEL_nA / LEVEL_nB (its challenges), plus EXTRA2 (Veteran); Extinction's come from
+// maps/mp/alien/_achievement, Safeguard's is EXTRA1. Co-op ones count: in co-op only the console's own
+// player's calls are taken. "gameIndex" is the trophy's place in the PS3 list.
+//
+// Left out: the Extinction episodes (Nightfall, Mayday, Awakening, Exodus): the Wii U game has none of
+// their scripts.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "LEVEL_1", "gameIndex": 1, "tier": "bronze", "name": {"en": "Ghost Stories"}, "description": {"en": "Escape. (Complete \"Ghost Stories\" on any difficulty.)"}},
+        {"id": "LEVEL_1A", "gameIndex": 2, "tier": "bronze", "name": {"en": "Spatial Awareness"}, "description": {"en": "Kill your first enemy in the Call of Duty® Ghosts campaign."}},
+        {"id": "LEVEL_2", "gameIndex": 3, "tier": "bronze", "name": {"en": "Brave New World"}, "description": {"en": "Rendez-vous in Fort Santa Monica. (Complete \"Brave New World\" on any difficulty.)"}},
+        {"id": "LEVEL_2A", "gameIndex": 4, "tier": "bronze", "name": {"en": "Liberty Wall"}, "description": {"en": "Take down both attack helicopters."}},
+        {"id": "LEVEL_3", "gameIndex": 5, "tier": "bronze", "name": {"en": "No Man's Land"}, "description": {"en": "Make it to San Diego. (Complete \"No Man's Land\" on any difficulty.)"}},
+        {"id": "LEVEL_3A", "gameIndex": 6, "tier": "bronze", "name": {"en": "Blimey O'Riley"}, "description": {"en": "Pounce on 10 enemies whilst controlling Riley"}},
+        {"id": "LEVEL_4", "gameIndex": 7, "tier": "bronze", "name": {"en": "Struck Down"}, "description": {"en": "Find Ajax. (Complete \"Struck Down\" on any difficulty.)"}},
+        {"id": "LEVEL_4A", "gameIndex": 8, "tier": "bronze", "name": {"en": "Waste not"}, "description": {"en": "Every shot with the remote sniper hits a person or vehicle."}},
+        {"id": "LEVEL_5", "gameIndex": 9, "tier": "bronze", "name": {"en": "Homecoming"}, "description": {"en": "Defend LA. (Complete \"Homecoming\" on any difficulty.)"}},
+        {"id": "LEVEL_5A", "gameIndex": 10, "tier": "bronze", "name": {"en": "Go Ugly Early"}, "description": {"en": "A-10 strafe 50 enemies"}},
+        {"id": "LEVEL_6", "gameIndex": 11, "tier": "bronze", "name": {"en": "Legends Never Die"}, "description": {"en": "Hunt down Almagro. (Complete \"Legends Never Die\" on any difficulty.)"}},
+        {"id": "LEVEL_6A", "gameIndex": 12, "tier": "bronze", "name": {"en": "It Came from Below!"}, "description": {"en": "Kill 6 enemies with the knife while underwater in \"Legends Never Die\"."}},
+        {"id": "LEVEL_7", "gameIndex": 13, "tier": "bronze", "name": {"en": "Federation Day"}, "description": {"en": "Gather intel on Rorke. (Complete \"Federation Day\" on any difficulty.)"}},
+        {"id": "LEVEL_7A", "gameIndex": 14, "tier": "bronze", "name": {"en": "Sleeping Beauty"}, "description": {"en": "Kill the sleeping guy in face down rappel section"}},
+        {"id": "LEVEL_7B", "gameIndex": 15, "tier": "bronze", "name": {"en": "Carbon Faceprint"}, "description": {"en": "Catch Photocopier with your face"}},
+        {"id": "LEVEL_8", "gameIndex": 16, "tier": "bronze", "name": {"en": "Birds of Prey"}, "description": {"en": "Capture Rorke (Complete \"Birds of Prey\" on any difficulty.)"}},
+        {"id": "LEVEL_8A", "gameIndex": 17, "tier": "bronze", "name": {"en": "Burn Baby Burn"}, "description": {"en": "Destroy 80 Fuel containers."}},
+        {"id": "LEVEL_9", "gameIndex": 18, "tier": "bronze", "name": {"en": "The Hunted"}, "description": {"en": "Make it out alive (Complete \"The Hunted\" on any difficulty.)"}},
+        {"id": "LEVEL_9A", "gameIndex": 19, "tier": "bronze", "name": {"en": "Jungle Ghosts"}, "description": {"en": "Finish the mission without breaking stealth."}},
+        {"id": "LEVEL_10", "gameIndex": 20, "tier": "bronze", "name": {"en": "Clockwork"}, "description": {"en": "Hack the system (Complete \"Clockwork\" on any difficulty.)"}},
+        {"id": "LEVEL_10A", "gameIndex": 21, "tier": "bronze", "name": {"en": "Deep Freeze"}, "description": {"en": "Drop 8 vehicles into ice holes."}},
+        {"id": "LEVEL_11", "gameIndex": 22, "tier": "bronze", "name": {"en": "Atlas Falls"}, "description": {"en": "Distract the Federation Fleet. (Complete \"Atlas Falls\" on any difficulty.)"}},
+        {"id": "LEVEL_11A", "gameIndex": 23, "tier": "bronze", "name": {"en": "Grindin'"}, "description": {"en": "Completing the console section on first attempt."}},
+        {"id": "LEVEL_11B", "gameIndex": 24, "tier": "gold", "name": {"en": "Piece of cake"}, "description": {"en": "Storm the common room and kill everyone without taking damage on veteran."}},
+        {"id": "LEVEL_12", "gameIndex": 25, "tier": "bronze", "name": {"en": "Into The Deep"}, "description": {"en": "Destroy the enemy ship (Complete \"Into The Deep\" on any difficulty.)"}},
+        {"id": "LEVEL_12A", "gameIndex": 26, "tier": "bronze", "name": {"en": "David & Goliath"}, "description": {"en": "Take down the LCS on the first go."}},
+        {"id": "LEVEL_13", "gameIndex": 27, "tier": "bronze", "name": {"en": "End of the Line"}, "description": {"en": "Storm the factory (Complete \"End of the Line\" on any difficulty.)"}},
+        {"id": "LEVEL_13A", "gameIndex": 28, "tier": "bronze", "name": {"en": "Cog in the machine"}, "description": {"en": "Kill 5 enemies without being detected before infiltrating Black Zone."}},
+        {"id": "LEVEL_14", "gameIndex": 29, "tier": "bronze", "name": {"en": "Sin City"}, "description": {"en": "Plan your next move (Complete \"Sin City\" on any difficulty.)"}},
+        {"id": "LEVEL_14A", "gameIndex": 30, "tier": "bronze", "name": {"en": "Jack-pot"}, "description": {"en": "Destroy 21 slot machines."}},
+        {"id": "LEVEL_15", "gameIndex": 31, "tier": "bronze", "name": {"en": "All or Nothing"}, "description": {"en": "Gather the troops (Complete \"All or Nothing\" on any difficulty.)"}},
+        {"id": "LEVEL_15A", "gameIndex": 32, "tier": "bronze", "name": {"en": "End of your rope"}, "description": {"en": "Cut a grappling hook rope with enemy on it."}},
+        {"id": "LEVEL_16", "gameIndex": 33, "tier": "bronze", "name": {"en": "Severed Ties"}, "description": {"en": "Destroy the Federation's satellite array (Complete \"Severed Ties\" on any difficulty.)"}},
+        {"id": "LEVEL_16A", "gameIndex": 34, "tier": "bronze", "name": {"en": "Fly-by-wire"}, "description": {"en": "Take out helicopters with remote missile 3/3."}},
+        {"id": "LEVEL_17", "gameIndex": 35, "tier": "bronze", "name": {"en": "LOKI"}, "description": {"en": "Commandeer the enemy space station. (Complete \"Loki\" on any difficulty.)"}},
+        {"id": "LEVEL_17A", "gameIndex": 36, "tier": "bronze", "name": {"en": "They look like ants"}, "description": {"en": "Destroy all enemy ground targets and kill no allies with the rods."}},
+        {"id": "LEVEL_18", "gameIndex": 37, "tier": "gold", "name": {"en": "The Ghost Killer"}, "description": {"en": "Confront Rorke (Complete \"The Ghost Killer\" on any difficulty.)"}},
+        {"id": "LEVEL_18A", "gameIndex": 38, "tier": "bronze", "name": {"en": "Tickets please"}, "description": {"en": "Shoot the grapple guys off the side of the train."}},
+        {"id": "EXT_1", "gameIndex": 39, "tier": "bronze", "name": {"en": "Audiophile"}, "description": {"en": "Collect all 18 Rorke files."}},
+        {"id": "ESCAPE_ALL_PLAYERS", "gameIndex": 40, "tier": "bronze", "name": {"en": "No Man Left"}, "description": {"en": "Escape with all four players in Regular or Hardcore difficulty."}},
+        {"id": "ESCAPE_IN_TIME", "gameIndex": 41, "tier": "bronze", "name": {"en": "Sprinter"}, "description": {"en": "Reach the exfil chopper with 1:30 remaining on the clock in Regular or Hardcore difficulty."}},
+        {"id": "ESCAPE_1ST_TIME", "gameIndex": 42, "tier": "bronze", "name": {"en": "Made it Out Alive"}, "description": {"en": "Escape 1st time in Regular or Hardcore difficulty."}},
+        {"id": "ESCAPE_ALL_CHALLENGE", "gameIndex": 43, "tier": "bronze", "name": {"en": "Completionist"}, "description": {"en": "Complete all Extinction challenges and escape in Regular or Hardcore difficulty."}},
+        {"id": "REACH_CABIN", "gameIndex": 44, "tier": "bronze", "name": {"en": "Cabin Fever"}, "description": {"en": "Make it to the cabin in Regular or Hardcore difficulty."}},
+        {"id": "REACH_CITY", "gameIndex": 45, "tier": "bronze", "name": {"en": "City Dweller"}, "description": {"en": "Made it to the city in Regular or Hardcore difficulty."}},
+        {"id": "KILL_WITH_TRAP", "gameIndex": 46, "tier": "bronze", "name": {"en": "Any Means necessary"}, "description": {"en": "Get 50 kills with the electric fence and fire traps in one game in Regular or Hardcore difficulty."}},
+        {"id": "SCAVENGE_ITEM", "gameIndex": 47, "tier": "bronze", "name": {"en": "Trash Picker"}, "description": {"en": "Scavenge 40 items in a single game in Regular or Hardcore difficulty."}},
+        {"id": "ESCAPE_WITH_NERF_ON", "gameIndex": 48, "tier": "gold", "name": {"en": "Throttled Escape"}, "description": {"en": "Escape using a relic in Regular or Hardcore difficulty."}},
+        {"id": "EXTRA1", "gameIndex": 49, "tier": "bronze", "name": {"en": "Safeguard"}, "description": {"en": "Complete round 20 in safeguard."}},
+        {"id": "EXTRA2", "gameIndex": 50, "tier": "gold", "name": {"en": "You've earned it"}, "description": {"en": "Earn the mask. Finish the campaign on Veteran."}}
+    ]
+}

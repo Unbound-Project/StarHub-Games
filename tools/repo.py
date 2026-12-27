@@ -16,8 +16,15 @@ PICTURE = {'wiiu': (128, 128), '3ds': (48, 48)}
 
 CONDITIONS = 'conditions_3ds.txt'
 
+LONGEST_3DS_ID = 31     # what fits in the 3DS app's icons.bin
+
 # Optional, and only the 3DS app has them: shown for an achievement that has no picture of its own.
 TROPHY, TROPHY_LOCKED = 'trophy_3ds.png', 'trophy_locked_3ds.png'
+
+
+# Optional parts of achievements.jsonc that only StarPad reads: how its coins show the pictures, and the picture in the
+# installed game's own files to show for achievements that have none.
+STARPAD_ONLY = ('engrave', 'iconFromGame')
 
 
 class BadGame(Exception):

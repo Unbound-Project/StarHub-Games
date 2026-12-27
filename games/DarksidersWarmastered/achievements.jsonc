@@ -1,0 +1,58 @@
+// Darksiders Warmastered Edition achievements.
+//
+// The game keeps its achievement code: its scripts unlock achievements by name, and the game turns each name
+// into the PlayStation trophy's number and calls its platform layer, which is empty on Wii U; the plugin catches
+// that call (progress achievements count once they reach the game's own unlock values). "id" is DS1_<n> and
+// "gameIndex" n, n being the PlayStation 3 trophy number (1-42; 0, the platinum, is left out).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/213-darksiders), scaled to
+// 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "DS1_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Prison Break"}, "description": {"en": "Free Samael from his prison."}},
+        {"id": "DS1_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Death Dealer"}, "description": {"en": "Meet Vulgrim."}},
+        {"id": "DS1_03", "gameIndex": 3, "tier": "silver", "name": {"en": "Like A Bat Outta Hell"}, "description": {"en": "Defeat Tiamat."}},
+        {"id": "DS1_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "One Tough Cookie"}, "description": {"en": "Meet Ulthane."}},
+        {"id": "DS1_05", "gameIndex": 5, "tier": "silver", "name": {"en": "Rocked Your Face Off"}, "description": {"en": "Defeat The Griever."}},
+        {"id": "DS1_06", "gameIndex": 6, "tier": "silver", "name": {"en": "Ashes to Ashes"}, "description": {"en": "Defeat The Stygian."}},
+        {"id": "DS1_07", "gameIndex": 7, "tier": "silver", "name": {"en": "One Mean Mother"}, "description": {"en": "Defeat Silitha."}},
+        {"id": "DS1_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Payback's A B****"}, "description": {"en": "Defeat Straga."}},
+        {"id": "DS1_09", "gameIndex": 9, "tier": "silver", "name": {"en": "The Final Challenger?"}, "description": {"en": "Defeat The Destroyer."}},
+        {"id": "DS1_10", "gameIndex": 10, "tier": "gold", "name": {"en": "Balance Restored"}, "description": {"en": "Finish the game on Normal difficulty."}},
+        {"id": "DS1_11", "gameIndex": 11, "tier": "gold", "name": {"en": "The True Horseman"}, "description": {"en": "Finish the game on Apocalyptic difficulty."}},
+        {"id": "DS1_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "To Move A Mountain"}, "description": {"en": "Get the Earthcaller."}},
+        {"id": "DS1_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Who's Counting?"}, "description": {"en": "Defeat more angels than Ulthane."}},
+        {"id": "DS1_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Reach Out And Touch Somebody"}, "description": {"en": "Get the Abyssal Chain."}},
+        {"id": "DS1_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Into the Void"}, "description": {"en": "Get the Voidwalker."}},
+        {"id": "DS1_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Elemental Thief"}, "description": {"en": "Get the Crossblade."}},
+        {"id": "DS1_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Sight Beyond Sight"}, "description": {"en": "Get the Mask of Shadows."}},
+        {"id": "DS1_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Devastator"}, "description": {"en": "Kill 10 enemies with one Blade Geyser wrath attack."}},
+        {"id": "DS1_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Treasure Hunter"}, "description": {"en": "Open 150 caskets."}},
+        {"id": "DS1_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Tremor Bringer"}, "description": {"en": "Get the Tremor Gauntlet."}},
+        {"id": "DS1_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "An Old Friend"}, "description": {"en": "Get Mercy."}},
+        {"id": "DS1_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Reaper"}, "description": {"en": "Get the Scythe."}},
+        {"id": "DS1_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Aerial Predator"}, "description": {"en": "Kill 160 enemies while riding the angelic beast."}},
+        {"id": "DS1_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Full Power"}, "description": {"en": "Collect every Lifestone."}},
+        {"id": "DS1_25", "gameIndex": 25, "tier": "silver", "name": {"en": "Wrath of War"}, "description": {"en": "Collect every Wrath Core."}},
+        {"id": "DS1_26", "gameIndex": 26, "tier": "silver", "name": {"en": "Ultimate Blade"}, "description": {"en": "Forge the Armageddon Blade."}},
+        {"id": "DS1_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Wrath Machine"}, "description": {"en": "Get every Wrath Power."}},
+        {"id": "DS1_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Reunited"}, "description": {"en": "Get Ruin back."}},
+        {"id": "DS1_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Slayer"}, "description": {"en": "Kill 666 demons."}},
+        {"id": "DS1_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Don't Make Me Angry"}, "description": {"en": "Get the Chaos Form ability."}},
+        {"id": "DS1_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Chasm Jumper"}, "description": {"en": "Get the Shadowflight ability."}},
+        {"id": "DS1_32", "gameIndex": 32, "tier": "silver", "name": {"en": "World Raider"}, "description": {"en": "Collect all 27 Artifacts."}},
+        {"id": "DS1_33", "gameIndex": 33, "tier": "silver", "name": {"en": "Legendary Form"}, "description": {"en": "Collect the whole Abyssal Armor set."}},
+        {"id": "DS1_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "River of Blood"}, "description": {"en": "Shed 3000 gallons of demon blood."}},
+        {"id": "DS1_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Dark Rider"}, "description": {"en": "Ride 100 miles on horseback."}},
+        {"id": "DS1_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Horseman"}, "description": {"en": "Kill 150 demons on horseback."}},
+        {"id": "DS1_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Time Lapse"}, "description": {"en": "Get the Chronomancer ability."}},
+        {"id": "DS1_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Battle Hardened"}, "description": {"en": "Max out every weapon and unlock every combat move."}},
+        {"id": "DS1_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "High Flier"}, "description": {"en": "Kill 5 Duskbats without touching the ground."}},
+        {"id": "DS1_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Improvised Kills"}, "description": {"en": "Kill 150 enemies with things from the surroundings."}},
+        {"id": "DS1_41", "gameIndex": 41, "tier": "gold", "name": {"en": "You Call This Easy?"}, "description": {"en": "Finish the game on Easy difficulty."}},
+        {"id": "DS1_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Open Air Parking"}, "description": {"en": "Destroy a helicopter with a vehicle during the apocalypse."}}
+    ]
+}

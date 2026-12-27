@@ -1,0 +1,10 @@
+{
+    "name": "Ocarina of Time 3D",
+    "3ds": {
+        "releases": [
+            {"titleId": "0004000000033500", "region": "USA", "productCode": "CTR-P-AQEE"},
+            {"titleId": "0004000000033400", "region": "JPN", "shifts": ["0x0871E840 0x08724753 +0x1CB30"]},
+            {"titleId": "0004000000033600", "region": "EUR", "shifts": ["0x0871E840 0x08724753 +0x92FD0"]}
+        ]
+    }
+}

@@ -1,0 +1,101 @@
+// Nintendo Land achievements: the game's own 80 stamps, five for each
+// attraction mode. From the game itself (EUR, 0005000010102100, update v32):
+//   id         NLAND_<n>: n = gameIndex
+//   gameIndex  5 * sheet + stamp + 1, sheets in the order of the game's stamp table
+//              (CmnStampInfoRawData.exbin): the stamp's byte in the player's save record (see the
+//              plugin's NintendoLandStamps)
+//   name       Stamp/StampName<sheet>.msbt
+//   description  the game has none: ours is the stamp's rule, then the attraction (and mode,
+//              GameModeName.msbt); the rules are in our own words, from the Nintendo Land Wiki's Stamps page
+//   image      the attraction's own emblem (GetStamp_00.szs, Te_StampWdGameIcon_NN) on a dark disc, one
+//              file shared by the attraction's stamps
+// Tiers aren't in the game: they're ours, spread like a PlayStation trophy list. Each sheet runs from
+// easiest to hardest, so stamps 1-4 are bronze and 5 silver; the four hardest 5th stamps are gold.
+// Stamps are kept per Mii: the plugin reads the record of the signed-in account's Mii.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "NLAND_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Centurion"}, "description": {"en": "Defeat 100 enemies in total. (Metroid Blast, Assault Mission)"}},
+        {"id": "NLAND_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "In the Belly of the Beast"}, "description": {"en": "Get inside Kraid. (Metroid Blast, Assault Mission)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Final Victory"}, "description": {"en": "Defeat Ridley. (Metroid Blast, Assault Mission)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Mission Accomplished"}, "description": {"en": "Clear all the extra missions. (Metroid Blast, Assault Mission)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_05", "gameIndex": 5, "tier": "gold", "name": {"en": "Master Bounty Hunter"}, "description": {"en": "Earn Master rank on every mission. (Metroid Blast, Assault Mission)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Down to the Last Second"}, "description": {"en": "Land the winning shot with 1 second left on the clock. (Metroid Blast, Land vs Air)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Free-Fall Finisher"}, "description": {"en": "Land the winning shot on the Gunship while in free fall. (Metroid Blast, Land vs Air)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Bomb the Gunship"}, "description": {"en": "Damage the Gunship with a Charge Bomb. (Metroid Blast, Land vs Air)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Missile Strike"}, "description": {"en": "Hit a Samus player directly with a Charge Missile. (Metroid Blast, Land vs Air)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Dead-Aim Gunship"}, "description": {"en": "Win as the Gunship with a 100% hit rate. (Metroid Blast, Land vs Air)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Land 10 Hits"}, "description": {"en": "Land 10 hits in one match. (Metroid Blast, Ground Battle)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Token Hoarder"}, "description": {"en": "Win while holding 99 tokens. (Metroid Blast, Ground Battle)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Token Spiller"}, "description": {"en": "Make players drop 100 tokens in one match. (Metroid Blast, Ground Battle)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Thanks for the Tanks"}, "description": {"en": "Collect 3 Token Tanks in one match. (Metroid Blast, Ground Battle)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_15", "gameIndex": 15, "tier": "silver", "name": {"en": "Perfect Aim"}, "description": {"en": "Win with a 100% hit rate. (Metroid Blast, Ground Battle)"}, "picture": "NLAND_01"},
+        {"id": "NLAND_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Eyes of the Bulblord"}, "description": {"en": "Defeat a Bulblord after breaking its eyes. (Pikmin Adventure, Challenge)"}},
+        {"id": "NLAND_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Support the Support"}, "description": {"en": "Win a stage alone without your computer partner taking any damage. (Pikmin Adventure, Challenge)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "First Step to Mastery"}, "description": {"en": "Master any one stage. (Pikmin Adventure, Challenge)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Great Explorer"}, "description": {"en": "Clear every stage, extra stages included. (Pikmin Adventure, Challenge)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_20", "gameIndex": 20, "tier": "gold", "name": {"en": "Master Explorer"}, "description": {"en": "Master every stage, extra stages included. (Pikmin Adventure, Challenge)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Pilfer from the Pikmin"}, "description": {"en": "As Olimar, make a Mii Pikmin drop 10 candies within 15 attacks. (Pikmin Adventure, Versus)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Clobber Olimar"}, "description": {"en": "Hit Olimar 10 times in one round. (Pikmin Adventure, Versus)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "A Stone's Throw x5"}, "description": {"en": "Hit opponents with a rock 5 times in one match. (Pikmin Adventure, Versus)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Incredible Comeback"}, "description": {"en": "Win after being 25 candies behind. (Pikmin Adventure, Versus)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_25", "gameIndex": 25, "tier": "silver", "name": {"en": "Pacifist Victory"}, "description": {"en": "Win without attacking anyone. (Pikmin Adventure, Versus)"}, "picture": "NLAND_16"},
+        {"id": "NLAND_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "100 Rupees"}, "description": {"en": "Collect 100 rupees in total. (The Legend of Zelda: Battle Quest)"}},
+        {"id": "NLAND_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "1,000 Rupees"}, "description": {"en": "Collect 1,000 rupees in total. (The Legend of Zelda: Battle Quest)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Triforce Retriever"}, "description": {"en": "Clear every standard stage (1-9). (The Legend of Zelda: Battle Quest)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Seasoned Adventurer"}, "description": {"en": "Clear every extra stage (10-14). (The Legend of Zelda: Battle Quest)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_30", "gameIndex": 30, "tier": "gold", "name": {"en": "Legendary Hero"}, "description": {"en": "Master every stage, extras included, as the swordfighter or the archer. (The Legend of Zelda: Battle Quest)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Finish Beginner in 50 Seconds"}, "description": {"en": "Finish the Beginner time attack stage within 50 seconds. (The Legend of Zelda: Battle Quest, Time Attack)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Finish Intermediate in 50 Seconds"}, "description": {"en": "Finish the Intermediate time attack stage within 50 seconds. (The Legend of Zelda: Battle Quest, Time Attack)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Finish Advanced in 50 Seconds"}, "description": {"en": "Finish the Advanced time attack stage within 50 seconds. (The Legend of Zelda: Battle Quest, Time Attack)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Finish All Stages in 45 Seconds"}, "description": {"en": "Finish every time attack stage within 45 seconds. (The Legend of Zelda: Battle Quest, Time Attack)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_35", "gameIndex": 35, "tier": "silver", "name": {"en": "Hero of Time"}, "description": {"en": "Master every time attack stage (within 40 seconds). (The Legend of Zelda: Battle Quest, Time Attack)"}, "picture": "NLAND_26"},
+        {"id": "NLAND_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Starless Getaway"}, "description": {"en": "Win as Mario without picking up the Star. (Mario Chase)"}},
+        {"id": "NLAND_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "20-Second Catch"}, "description": {"en": "Catch Mario as a Toad within 20 seconds. (Mario Chase)"}, "picture": "NLAND_36"},
+        {"id": "NLAND_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Back Where it All Started"}, "description": {"en": "Win as Mario standing on the starting ? Block. (Mario Chase)"}, "picture": "NLAND_36"},
+        {"id": "NLAND_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "In the Nick of Time"}, "description": {"en": "Catch Mario with 1 second left on the clock. (Mario Chase)"}, "picture": "NLAND_36"},
+        {"id": "NLAND_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Escape Artist x10"}, "description": {"en": "Win as Mario 10 times in total. (Mario Chase)"}, "picture": "NLAND_36"},
+        {"id": "NLAND_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Bursting with Victory"}, "description": {"en": "Win with a head full of candy. (Animal Crossing: Sweet Day)"}},
+        {"id": "NLAND_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Smooth Tackle"}, "description": {"en": "As a gatekeeper, catch an animal with a tackle. (Animal Crossing: Sweet Day)"}, "picture": "NLAND_41"},
+        {"id": "NLAND_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Sneaky Snatcher"}, "description": {"en": "Win as the animals without getting caught. (Animal Crossing: Sweet Day)"}, "picture": "NLAND_41"},
+        {"id": "NLAND_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Double Takedown"}, "description": {"en": "Catch two animals at once. (Animal Crossing: Sweet Day)"}, "picture": "NLAND_41"},
+        {"id": "NLAND_45", "gameIndex": 45, "tier": "silver", "name": {"en": "Preserve the Reserves x10"}, "description": {"en": "Win as the gatekeepers 10 times in total. (Animal Crossing: Sweet Day)"}, "picture": "NLAND_41"},
+        {"id": "NLAND_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Ghostly Good Night x10"}, "description": {"en": "Win as the ghost 10 times in total. (Luigi's Ghost Mansion)"}},
+        {"id": "NLAND_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Battery Free"}, "description": {"en": "Win as the ghost hunters without picking up a battery. (Luigi's Ghost Mansion)"}, "picture": "NLAND_46"},
+        {"id": "NLAND_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "A Shocking Comeback"}, "description": {"en": "Win as the ghost with less than 10 health left. (Luigi's Ghost Mansion)"}, "picture": "NLAND_46"},
+        {"id": "NLAND_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Phantasmic Finish"}, "description": {"en": "Win as the ghost by catching the last hunter with the ghost's special attack. (Luigi's Ghost Mansion)"}, "picture": "NLAND_46"},
+        {"id": "NLAND_50", "gameIndex": 50, "tier": "silver", "name": {"en": "Sneaky Roof Spook"}, "description": {"en": "Win as the ghost on the roof without taking any damage. (Luigi's Ghost Mansion)"}, "picture": "NLAND_46"},
+        {"id": "NLAND_51", "gameIndex": 51, "tier": "bronze", "name": {"en": "Crash Free to Three"}, "description": {"en": "Get through Area 2 without crashing. (Donkey Kong's Crash Course)"}},
+        {"id": "NLAND_52", "gameIndex": 52, "tier": "bronze", "name": {"en": "Cutting Corners"}, "description": {"en": "Skip a checkpoint flag. (Donkey Kong's Crash Course)"}, "picture": "NLAND_51"},
+        {"id": "NLAND_53", "gameIndex": 53, "tier": "bronze", "name": {"en": "Skip 30 Bananas"}, "description": {"en": "Leave 30 bananas behind. (Donkey Kong's Crash Course)"}, "picture": "NLAND_51"},
+        {"id": "NLAND_54", "gameIndex": 54, "tier": "bronze", "name": {"en": "Double Damsel Rescue"}, "description": {"en": "Clear courses 1 to 4. (Donkey Kong's Crash Course)"}, "picture": "NLAND_51"},
+        {"id": "NLAND_55", "gameIndex": 55, "tier": "gold", "name": {"en": "Perfect Run"}, "description": {"en": "Collect every banana in courses 1 and 2 without crashing or Assist Play. (Donkey Kong's Crash Course)"}, "picture": "NLAND_51"},
+        {"id": "NLAND_56", "gameIndex": 56, "tier": "bronze", "name": {"en": "A Near Fish"}, "description": {"en": "Escape the fish. (Balloon Trip Breeze)"}},
+        {"id": "NLAND_57", "gameIndex": 57, "tier": "bronze", "name": {"en": "Two-Parcel Postie"}, "description": {"en": "Deliver 2 different parcels. (Balloon Trip Breeze)"}, "picture": "NLAND_56"},
+        {"id": "NLAND_58", "gameIndex": 58, "tier": "bronze", "name": {"en": "Deflate 30 Balloon Birds"}, "description": {"en": "Pop 30 balloon birds in total. (Balloon Trip Breeze)"}, "picture": "NLAND_56"},
+        {"id": "NLAND_59", "gameIndex": 59, "tier": "bronze", "name": {"en": "Island Hopper"}, "description": {"en": "Visit every island, the extra days' included. (Balloon Trip Breeze)"}, "picture": "NLAND_56"},
+        {"id": "NLAND_60", "gameIndex": 60, "tier": "silver", "name": {"en": "Flawless Flight"}, "description": {"en": "Collect every balloon without Assist Play. (Balloon Trip Breeze)"}, "picture": "NLAND_56"},
+        {"id": "NLAND_61", "gameIndex": 61, "tier": "bronze", "name": {"en": "My First Jump"}, "description": {"en": "Jump off a rainbow ramp without crashing. (Captain Falcon's Twister Race)"}},
+        {"id": "NLAND_62", "gameIndex": 62, "tier": "bronze", "name": {"en": "Four-Star Show"}, "description": {"en": "Earn all 4 stars in areas 5 to 8. (Captain Falcon's Twister Race)"}, "picture": "NLAND_61"},
+        {"id": "NLAND_63", "gameIndex": 63, "tier": "bronze", "name": {"en": "Five-Bump Limit"}, "description": {"en": "Clear an area with fewer than 5 bumps. (Captain Falcon's Twister Race)"}, "picture": "NLAND_61"},
+        {"id": "NLAND_64", "gameIndex": 64, "tier": "bronze", "name": {"en": "Chequered Flag"}, "description": {"en": "Clear every normal area. (Captain Falcon's Twister Race)"}, "picture": "NLAND_61"},
+        {"id": "NLAND_65", "gameIndex": 65, "tier": "silver", "name": {"en": "Perfect Race"}, "description": {"en": "Clear every area, extras included, without crashing or Assist Play. (Captain Falcon's Twister Race)"}, "picture": "NLAND_61"},
+        {"id": "NLAND_66", "gameIndex": 66, "tier": "bronze", "name": {"en": "10-Hit Combo"}, "description": {"en": "Hit 10 ninjas in a row. (Takamaru's Ninja Castle)"}},
+        {"id": "NLAND_67", "gameIndex": 67, "tier": "bronze", "name": {"en": "10-Star Defence"}, "description": {"en": "Deflect 10 throwing stars in one game. (Takamaru's Ninja Castle)"}, "picture": "NLAND_66"},
+        {"id": "NLAND_68", "gameIndex": 68, "tier": "bronze", "name": {"en": "100 Up, 100 Down"}, "description": {"en": "Defeat the first 100 ninjas without missing one. (Takamaru's Ninja Castle)"}, "picture": "NLAND_66"},
+        {"id": "NLAND_69", "gameIndex": 69, "tier": "bronze", "name": {"en": "Save the Princess"}, "description": {"en": "Rescue the real Princess Monita. (Takamaru's Ninja Castle)"}, "picture": "NLAND_66"},
+        {"id": "NLAND_70", "gameIndex": 70, "tier": "silver", "name": {"en": "Unstoppable"}, "description": {"en": "Defeat every ninja. (Takamaru's Ninja Castle)"}, "picture": "NLAND_66"},
+        {"id": "NLAND_71", "gameIndex": 71, "tier": "bronze", "name": {"en": "Five of Your Best Eggs, Please"}, "description": {"en": "Clear a stage while carrying 5 eggs. (Yoshi's Fruit Cart)"}},
+        {"id": "NLAND_72", "gameIndex": 72, "tier": "bronze", "name": {"en": "Three Narrow Escapes"}, "description": {"en": "Narrowly dodge 3 hazards. (Yoshi's Fruit Cart)"}, "picture": "NLAND_71"},
+        {"id": "NLAND_73", "gameIndex": 73, "tier": "bronze", "name": {"en": "Three Bees in your Bonnet"}, "description": {"en": "Eat 3 bees with chilli power in one run. (Yoshi's Fruit Cart)"}, "picture": "NLAND_71"},
+        {"id": "NLAND_74", "gameIndex": 74, "tier": "bronze", "name": {"en": "Gate Glory"}, "description": {"en": "Clear the night stages. (Yoshi's Fruit Cart)"}, "picture": "NLAND_71"},
+        {"id": "NLAND_75", "gameIndex": 75, "tier": "silver", "name": {"en": "Gate Master"}, "description": {"en": "Clear the first 50 day gates without Assist Play or warp gates. (Yoshi's Fruit Cart)"}, "picture": "NLAND_71"},
+        {"id": "NLAND_76", "gameIndex": 76, "tier": "bronze", "name": {"en": "Perfect Streak"}, "description": {"en": "Get two Perfects in a row. (Octopus Dance)"}},
+        {"id": "NLAND_77", "gameIndex": 77, "tier": "bronze", "name": {"en": "10x Combo"}, "description": {"en": "Get 10 Perfects in a row. (Octopus Dance)"}, "picture": "NLAND_76"},
+        {"id": "NLAND_78", "gameIndex": 78, "tier": "bronze", "name": {"en": "Three Inky Moves"}, "description": {"en": "Hit 3 beats in a row after being inked. (Octopus Dance)"}, "picture": "NLAND_76"},
+        {"id": "NLAND_79", "gameIndex": 79, "tier": "bronze", "name": {"en": "Exit Stage Up"}, "description": {"en": "Clear the extra stage. (Octopus Dance)"}, "picture": "NLAND_76"},
+        {"id": "NLAND_80", "gameIndex": 80, "tier": "silver", "name": {"en": "Flawless Fifty"}, "description": {"en": "Get 50 Perfects or Goods in a row without losing a life. (Octopus Dance)"}, "picture": "NLAND_76"}
+    ]
+}

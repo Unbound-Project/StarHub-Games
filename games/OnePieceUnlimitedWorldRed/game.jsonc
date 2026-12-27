@@ -1,0 +1,10 @@
+{
+    "name": "ONE PIECE Unlimited World Red",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010175C00", "region": "USA", "productCode": "WUP-P-AUNE"},
+            {"titleId": "0005000010175D00", "region": "EUR", "productCode": "WUP-P-AUNP"},
+            {"titleId": "0005000010148000", "region": "JPN", "productCode": "WUP-P-AUNJ"}
+        ]
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "Skylanders SWAP Force",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010139200", "region": "USA", "productCode": "WUP-P-ASFE"},
+            {"titleId": "0005000010140400", "region": "EUR", "productCode": "WUP-P-ASFP"}
+        ]
+    }
+}

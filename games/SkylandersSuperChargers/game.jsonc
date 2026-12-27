@@ -1,0 +1,9 @@
+{
+    "name": "Skylanders SuperChargers",
+    "wiiu": {
+        "releases": [
+            {"titleId": "00050000101B8500", "region": "USA", "productCode": "WUP-P-BS5E"},
+            {"titleId": "00050000101BFC00", "region": "EUR", "productCode": "WUP-P-BS5P"}
+        ]
+    }
+}

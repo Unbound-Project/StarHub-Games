@@ -1,0 +1,10 @@
+{
+    "name": "Sniper Elite V2",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010134E00", "region": "USA", "productCode": "WUP-P-AS8E"},
+            {"titleId": "0005000010133B00", "region": "EUR", "productCode": "WUP-P-AS8P"},
+            {"titleId": "0005000010145300", "region": "JPN", "productCode": "WUP-P-AS8J"}
+        ]
+    }
+}

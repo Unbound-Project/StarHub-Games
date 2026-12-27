@@ -1,0 +1,72 @@
+// ONE PIECE Unlimited World Red achievements.
+//
+// The game keeps its own trophy list on Wii U, as its War Records: each record sets a flag in the save when it is
+// earned, and the plugin reads those flags. "id" is OPW_<n> and "gameIndex" n, n being the game's record number
+// (1-59). Record 0, the platinum, is left out, and so are the Wii U records the game switches off (53, 55, 56).
+//
+// Names and tiers: the game's own records (the same as the PlayStation trophies); images: PSNProfiles' trophies
+// (https://psnprofiles.com/trophies/2660-one-piece-unlimited-world-red), scaled to 128x128; descriptions are the
+// records' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "OPW_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Prologue Complete"}, "description": {"en": "Complete the prologue."}},
+        {"id": "OPW_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Episode 1 Complete"}, "description": {"en": "Complete Episode 1 of the story."}},
+        {"id": "OPW_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Episode 2 Complete"}, "description": {"en": "Complete Episode 2 of the story."}},
+        {"id": "OPW_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Episode 3 Complete"}, "description": {"en": "Complete Episode 3 of the story."}},
+        {"id": "OPW_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Episode 4 Complete"}, "description": {"en": "Complete Episode 4 of the story."}},
+        {"id": "OPW_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Episode 5 Complete"}, "description": {"en": "Complete Episode 5 of the story."}},
+        {"id": "OPW_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Episode 6 Complete"}, "description": {"en": "Complete Episode 6 of the story."}},
+        {"id": "OPW_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Episode 7 Complete"}, "description": {"en": "Complete Episode 7 of the story."}},
+        {"id": "OPW_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Episode 8 Complete"}, "description": {"en": "Complete Episode 8 of the story."}},
+        {"id": "OPW_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Final Episode Complete"}, "description": {"en": "Complete the story's final episode."}},
+        {"id": "OPW_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Good Timing"}, "description": {"en": "Pull off a timed action at the right moment."}},
+        {"id": "OPW_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Made of Rubber"}, "description": {"en": "Use Luffy's Deflect 100 times."}},
+        {"id": "OPW_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "The Sword Master"}, "description": {"en": "Use Zoro's Cut Down 100 times."}},
+        {"id": "OPW_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "The Cat Burglar"}, "description": {"en": "Steal items or Beli 100 times with Nami's Steal skill."}},
+        {"id": "OPW_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "The King of Snipers"}, "description": {"en": "Hit enemies 200 times with Usopp in Sniper Mode."}},
+        {"id": "OPW_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "The Master Chef"}, "description": {"en": "Use Sanji's Cookstrike 50 times."}},
+        {"id": "OPW_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Panacea Maker"}, "description": {"en": "Use Chopper's Create Remedy 50 times."}},
+        {"id": "OPW_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "The Archaeologist"}, "description": {"en": "Find 30 items with Robin's Read Tablet skill."}},
+        {"id": "OPW_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "The Shipwright"}, "description": {"en": "Place 50 cannons with Franky's Place Cannon skill."}},
+        {"id": "OPW_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "The Soul King"}, "description": {"en": "Use Brook's New World skill 50 times."}},
+        {"id": "OPW_21", "gameIndex": 21, "tier": "silver", "name": {"en": "Helpful Neighbor"}, "description": {"en": "Complete 60 quests."}},
+        {"id": "OPW_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Speedster"}, "description": {"en": "Clear the \"Beyond the Strongest\" quest within 3 minutes."}},
+        {"id": "OPW_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Speed Queen"}, "description": {"en": "Clear the \"Strongest in the World\" quest within 6 minutes."}},
+        {"id": "OPW_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Speed King"}, "description": {"en": "Clear the \"Proud Pirate Crew\" quest within 6 minutes."}},
+        {"id": "OPW_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "I'll Take You All On!"}, "description": {"en": "Defeat 5,000 enemies in total."}},
+        {"id": "OPW_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Miracle Comeback"}, "description": {"en": "Use your characters' special skills 100 times in total."}},
+        {"id": "OPW_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Communicator"}, "description": {"en": "Finish a strong voice sequence."}},
+        {"id": "OPW_28", "gameIndex": 28, "tier": "silver", "name": {"en": "Chatterbox"}, "description": {"en": "Finish 300 strong voice sequences."}},
+        {"id": "OPW_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Rambler"}, "description": {"en": "Travel 50,000 m in total."}},
+        {"id": "OPW_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Insect-Catching Phenom"}, "description": {"en": "Catch 13 different kinds of insect."}},
+        {"id": "OPW_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Fishing Master"}, "description": {"en": "Catch 14 different kinds of fish."}},
+        {"id": "OPW_32", "gameIndex": 32, "tier": "silver", "name": {"en": "Nature Lover"}, "description": {"en": "Collect every insect and every fish."}},
+        {"id": "OPW_33", "gameIndex": 33, "tier": "silver", "name": {"en": "Rogues Gallery"}, "description": {"en": "Fill the whole Character Gallery."}},
+        {"id": "OPW_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Quote Keeper"}, "description": {"en": "Fill the whole Word Gallery."}},
+        {"id": "OPW_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "You Heard Me!!"}, "description": {"en": "Build one town expansion."}},
+        {"id": "OPW_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Budding Development"}, "description": {"en": "Build 15 town expansions."}},
+        {"id": "OPW_37", "gameIndex": 37, "tier": "silver", "name": {"en": "Build Master"}, "description": {"en": "Build every town expansion."}},
+        {"id": "OPW_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Yummmmmm"}, "description": {"en": "Eat 100 dishes at the restaurant."}},
+        {"id": "OPW_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Self-Sufficient"}, "description": {"en": "Harvest the garden 30 times."}},
+        {"id": "OPW_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Apothecary"}, "description": {"en": "Make 100 items at the pharmacy."}},
+        {"id": "OPW_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Artisan"}, "description": {"en": "Make 100 items at the factory."}},
+        {"id": "OPW_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Money Maker"}, "description": {"en": "Collect 50,000 Beli from the museum."}},
+        {"id": "OPW_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Power of Words"}, "description": {"en": "Power up strong words 100 times."}},
+        {"id": "OPW_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Mornin'!"}, "description": {"en": "Greet the townspeople 300 times."}},
+        {"id": "OPW_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "High Flyer"}, "description": {"en": "Use Gum Gum Rocket 500 times."}},
+        {"id": "OPW_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Jackpot!"}, "description": {"en": "Finish 10 scratch cards."}},
+        {"id": "OPW_47", "gameIndex": 47, "tier": "silver", "name": {"en": "Fruits of Training"}, "description": {"en": "Raise any character to level 50."}},
+        {"id": "OPW_48", "gameIndex": 48, "tier": "gold", "name": {"en": "Latent Ability"}, "description": {"en": "Raise every character to level 40."}},
+        {"id": "OPW_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Well-Off"}, "description": {"en": "Hold 100,000 Beli at once."}},
+        {"id": "OPW_50", "gameIndex": 50, "tier": "bronze", "name": {"en": "Rookie No More"}, "description": {"en": "Hold 5,000 pirate points at once."}},
+        {"id": "OPW_51", "gameIndex": 51, "tier": "bronze", "name": {"en": "Eagle Eye for Items"}, "description": {"en": "Smash 300 crates."}},
+        {"id": "OPW_52", "gameIndex": 52, "tier": "bronze", "name": {"en": "Friends on My Side"}, "description": {"en": "Clear a quest with a second player."}},
+        {"id": "OPW_54", "gameIndex": 54, "tier": "bronze", "name": {"en": "Declaration of War"}, "description": {"en": "Hit the World Government flag at Enies Lobby with Fire Bird Star."}},
+        {"id": "OPW_57", "gameIndex": 57, "tier": "bronze", "name": {"en": "Height of Piracy"}, "description": {"en": "Complete the main story on Difficult."}},
+        {"id": "OPW_58", "gameIndex": 58, "tier": "silver", "name": {"en": "Champion"}, "description": {"en": "Complete the Battle Coliseum."}},
+        {"id": "OPW_59", "gameIndex": 59, "tier": "bronze", "name": {"en": "Rivals"}, "description": {"en": "Clear every boss quest."}}
+    ]
+}

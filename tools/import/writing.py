@@ -22,9 +22,9 @@ def write_game(folder, name, releases):
     write_text(os.path.join(folder, 'game.jsonc'), text + '\n}\n')
 
 
-def write_achievements(folder, comments, achievements, engrave=None):
+def write_achievements(folder, comments, achievements, options=None):
+    """options: what goes above the achievements, such as {"engrave": "always"}."""
     text = ''.join(('// ' + line).rstrip() + '\n' for line in comments) + '{\n'
-    if engrave:
-        text += '    "engrave": %s,\n' % dumps(engrave)
+    text += ''.join('    %s: %s,\n' % (dumps(k), dumps(v)) for k, v in (options or {}).items())
     text += '    "achievements": [\n' + ',\n'.join('        ' + dumps(a) for a in achievements) + '\n    ]\n}\n'
     write_text(os.path.join(folder, 'achievements.jsonc'), text)

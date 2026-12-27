@@ -1,0 +1,58 @@
+// Just Dance 2018 achievements.
+//
+// The Wii U game (wiiu_ua_engine_f.rpx, EUR v0) keeps UbiArt's reward system: JD_RewardManager loads
+// enginedata/gameconfig/rewardlist.isg.ckd (reward_1 to reward_61 with their conditions) and checks them as you play.
+// Wii U never creates the platform adapter that would turn a met reward into a console achievement, but the manager
+// still calls its "reward met" function, which the plugin catches. "id" is JD18_<n> and "gameIndex" n, n being both
+// the game's REWARD_<n> and the PlayStation 4 trophy number (the lists match name for name; reward_42-61 are
+// Uplay-only and the platinum is left out).
+//
+// Left out: 27-29 (beat a Boss, enter a Tournament and win a Team Battle in World Dance Floor: online matchmaking).
+//
+// Names, tiers and images: PSNProfiles' PS4 trophies (https://psnprofiles.com/trophies/6836-just-dance-2018), scaled
+// to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "JD18_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Welcome to Just Dance® 2018!"}, "description": {"en": "Finish your first song."}},
+        {"id": "JD18_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Finding your feet"}, "description": {"en": "Get 3 stars on a song."}},
+        {"id": "JD18_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Just Dance Warm-up"}, "description": {"en": "Get 3 stars on 5 different songs."}},
+        {"id": "JD18_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "NAILED it!"}, "description": {"en": "Get 5 stars on a song."}},
+        {"id": "JD18_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Born to Perform"}, "description": {"en": "Get 5 stars on 10 different songs."}},
+        {"id": "JD18_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Solid Gold Performance"}, "description": {"en": "Hit every Gold Move in a song."}},
+        {"id": "JD18_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "You're GOLD, Gold!"}, "description": {"en": "Hit every Gold Move in 5 songs."}},
+        {"id": "JD18_08", "gameIndex": 8, "tier": "silver", "name": {"en": "It's all Good!"}, "description": {"en": "Finish a song scoring only Good moves or better."}},
+        {"id": "JD18_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "You've got a friend in me..."}, "description": {"en": "Finish 5 songs with 2 or more players dancing."}},
+        {"id": "JD18_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Perfect Finish!"}, "description": {"en": "Score a Perfect on a song's last move."}},
+        {"id": "JD18_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Chain Reaction"}, "description": {"en": "Score 20 Super moves or better in a row in any song."}},
+        {"id": "JD18_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "The perfect combo"}, "description": {"en": "Score 10 Perfect moves in a row in any song."}},
+        {"id": "JD18_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Out of this world!"}, "description": {"en": "Get 3 stars on every song (no Alternates or Kids songs)."}},
+        {"id": "JD18_14", "gameIndex": 14, "tier": "silver", "name": {"en": "The ULTIMATE Just Dance fan"}, "description": {"en": "Get 5 stars on every song (no Alternates or Kids songs)."}},
+        {"id": "JD18_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Can you keep a secret?"}, "description": {"en": "Unlock the gift machine's exclusive song."}},
+        {"id": "JD18_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Bronze Age"}, "description": {"en": "Reach Bronze rank on every Dancer Profile stat."}},
+        {"id": "JD18_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Silver Lining"}, "description": {"en": "Reach Silver rank on every Dancer Profile stat."}},
+        {"id": "JD18_18", "gameIndex": 18, "tier": "gold", "name": {"en": "Striking Gold"}, "description": {"en": "Reach Gold rank on every Dancer Profile stat."}},
+        {"id": "JD18_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "A long road ahead"}, "description": {"en": "Reach level 5."}},
+        {"id": "JD18_20", "gameIndex": 20, "tier": "silver", "name": {"en": "What? Already???"}, "description": {"en": "Reach level 100."}},
+        {"id": "JD18_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Variety Act"}, "description": {"en": "Dance a solo, a duet, a trio and a 4-dancer song."}},
+        {"id": "JD18_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Ka-ching!"}, "description": {"en": "Spend 1,000 Mojo in the gift machine."}},
+        {"id": "JD18_23", "gameIndex": 23, "tier": "silver", "name": {"en": "We spared no expense…"}, "description": {"en": "Spend 10,000 Mojo in the gift machine."}},
+        {"id": "JD18_24", "gameIndex": 24, "tier": "gold", "name": {"en": "Gotta Gacha'm all"}, "description": {"en": "Win every gift machine reward."}},
+        {"id": "JD18_25", "gameIndex": 25, "tier": "silver", "name": {"en": "Child's Play"}, "description": {"en": "Earn rainbow stars 10 times in Kids mode."}},
+        {"id": "JD18_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "I got the power"}, "description": {"en": "Create a playlist of your own."}},
+        {"id": "JD18_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Like a rollercoaster!"}, "description": {"en": "Dance a Dance Lab episode."}},
+        {"id": "JD18_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "The ride of my life"}, "description": {"en": "Dance every Dance Lab episode."}},
+        {"id": "JD18_32", "gameIndex": 32, "tier": "silver", "name": {"en": "I'm so excited…"}, "description": {"en": "Reach the Superstar rank on every Dance Lab episode."}},
+        {"id": "JD18_33", "gameIndex": 33, "tier": "gold", "name": {"en": "…And I just can't hide it!"}, "description": {"en": "Reach the Megastar rank on every Dance Lab episode."}},
+        {"id": "JD18_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Ready to roll!"}, "description": {"en": "Unlock the Challenges in Just Dance mode."}},
+        {"id": "JD18_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Risin' up to the Challenge"}, "description": {"en": "Complete 5 Challenges."}},
+        {"id": "JD18_36", "gameIndex": 36, "tier": "silver", "name": {"en": "In the major league"}, "description": {"en": "Complete 50 Challenges."}},
+        {"id": "JD18_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "The Comeback"}, "description": {"en": "Complete at least one Challenge a day for 7 days."}},
+        {"id": "JD18_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "That's a start!"}, "description": {"en": "Reach the Superstar rank on a song."}},
+        {"id": "JD18_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "I woke up like this"}, "description": {"en": "Reach the Megastar rank on a song."}},
+        {"id": "JD18_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Dance Master"}, "description": {"en": "Reach the Superstar rank on every song (no Alternates)."}},
+        {"id": "JD18_41", "gameIndex": 41, "tier": "gold", "name": {"en": "Dance Legend"}, "description": {"en": "Reach the Megastar rank on every song (no Alternates)."}}
+    ]
+}

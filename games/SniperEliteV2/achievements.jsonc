@@ -1,0 +1,57 @@
+// Sniper Elite V2 achievements.
+//
+// The game keeps Rebellion's rewards system: wherever a trophy is earned it calls its platform layer's
+// UnlockReward, which is empty on Wii U; the plugin catches that call. "id" is SEV2_<n> and "gameIndex" n, n being
+// the PlayStation 3 trophy number (1-41, the game's reward number + 1; 0, the platinum, is left out). The co-op
+// trophies are listed: co-op with friends counts.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1438-sniper-elite-v2), scaled to
+// 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "SEV2_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Front and Center"}, "description": {"en": "Land a scoped headshot from over 150 m."}},
+        {"id": "SEV2_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Mousetrap Fuse"}, "description": {"en": "Kill an enemy rushing your position with a trip mine."}},
+        {"id": "SEV2_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Ear Plugs"}, "description": {"en": "Snipe an enemy while a loud noise covers your shot."}},
+        {"id": "SEV2_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Fuel Tank"}, "description": {"en": "Destroy a tank by shooting its fuel supply."}},
+        {"id": "SEV2_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Silent but deadly"}, "description": {"en": "Kill 25 enemies covertly before they know you're there."}},
+        {"id": "SEV2_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Deadeye"}, "description": {"en": "Snipe an enemy through the eye."}},
+        {"id": "SEV2_07", "gameIndex": 7, "tier": "silver", "name": {"en": "Go the Distance"}, "description": {"en": "Snipe kills that add up to a marathon's distance."}},
+        {"id": "SEV2_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Iron Lung"}, "description": {"en": "Hold your breath for half an hour in total."}},
+        {"id": "SEV2_09", "gameIndex": 9, "tier": "silver", "name": {"en": "Potato Masher"}, "description": {"en": "Kill 100 enemies with explosives."}},
+        {"id": "SEV2_10", "gameIndex": 10, "tier": "silver", "name": {"en": "World Record"}, "description": {"en": "Make 506 sniper kills in total."}},
+        {"id": "SEV2_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Gung Ho"}, "description": {"en": "Snipe 100 moving targets."}},
+        {"id": "SEV2_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Head Honcho"}, "description": {"en": "Snipe 100 headshots."}},
+        {"id": "SEV2_13", "gameIndex": 13, "tier": "gold", "name": {"en": "Jungle Juice"}, "description": {"en": "Find and shoot every hidden bottle in the game."}},
+        {"id": "SEV2_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Gold Rush"}, "description": {"en": "Find and recover every stolen gold bar."}},
+        {"id": "SEV2_15", "gameIndex": 15, "tier": "silver", "name": {"en": "Pass the Buck"}, "description": {"en": "Land a sniped headshot off a ricochet."}},
+        {"id": "SEV2_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Double Dose"}, "description": {"en": "Snipe 2 enemies with one bullet."}},
+        {"id": "SEV2_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Cooking Off"}, "description": {"en": "From 100 m, shoot a grenade on an enemy's belt."}},
+        {"id": "SEV2_18", "gameIndex": 18, "tier": "silver", "name": {"en": "Make Every Bullet Count"}, "description": {"en": "Finish a level using only rifles, without missing a shot."}},
+        {"id": "SEV2_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Hide and Hope"}, "description": {"en": "Finish a level without being shot once."}},
+        {"id": "SEV2_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Trainee Sniper"}, "description": {"en": "Escape the German assault."}},
+        {"id": "SEV2_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Novice Sniper"}, "description": {"en": "Stop the convoy."}},
+        {"id": "SEV2_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Apprentice Sniper"}, "description": {"en": "Destroy the V2 facility and get away."}},
+        {"id": "SEV2_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Journeyman Sniper"}, "description": {"en": "Hold back the Russian advance."}},
+        {"id": "SEV2_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Skilled Sniper"}, "description": {"en": "Stop the execution."}},
+        {"id": "SEV2_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Pro Sniper"}, "description": {"en": "Get the intel from the church and escape alive."}},
+        {"id": "SEV2_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Expert Sniper"}, "description": {"en": "Take out Müller."}},
+        {"id": "SEV2_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Master Sniper"}, "description": {"en": "Uncover Wolff's plan."}},
+        {"id": "SEV2_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Veteran Sniper"}, "description": {"en": "Find the V2 launch site."}},
+        {"id": "SEV2_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Feared Sniper"}, "description": {"en": "Destroy the V2 rocket."}},
+        {"id": "SEV2_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Legendary Sniper"}, "description": {"en": "Stop Wolff from escaping."}},
+        {"id": "SEV2_31", "gameIndex": 31, "tier": "gold", "name": {"en": "Sniper Elite"}, "description": {"en": "Finish every mission on the highest difficulty."}},
+        {"id": "SEV2_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Get Off the ground"}, "description": {"en": "Kill everyone in the convoy except Kreidl, all from ground level."}},
+        {"id": "SEV2_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "High and Mighty"}, "description": {"en": "Wipe out the elite Russian sniper team from the rooftops."}},
+        {"id": "SEV2_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Fish Tank"}, "description": {"en": "Blow up the bridge to drop the tank into the river."}},
+        {"id": "SEV2_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Kilroy was Here"}, "description": {"en": "Reach the winch room through the tower without being spotted."}},
+        {"id": "SEV2_36", "gameIndex": 36, "tier": "silver", "name": {"en": "Target Spotted!"}, "description": {"en": "As the spotter in Overwatch, tag 50 enemies."}},
+        {"id": "SEV2_37", "gameIndex": 37, "tier": "silver", "name": {"en": "Target Eliminated!"}, "description": {"en": "As the sniper in Overwatch, snipe 50 enemies your partner tagged."}},
+        {"id": "SEV2_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Bedpan Commando"}, "description": {"en": "Revive your co-op partner 10 times."}},
+        {"id": "SEV2_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Bomb Happy"}, "description": {"en": "Survive 10 games of Bombing Run."}},
+        {"id": "SEV2_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Detonator"}, "description": {"en": "Shoot explosives 50 times in total."}},
+        {"id": "SEV2_41", "gameIndex": 41, "tier": "silver", "name": {"en": "Can Do!"}, "description": {"en": "Finish every co-op Overwatch mission."}}
+    ]
+}

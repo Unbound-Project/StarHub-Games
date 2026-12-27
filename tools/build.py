@@ -49,8 +49,7 @@ def tga(image):
 
 def build_wiiu(game, folder):
     top = {'version': 1}
-    if 'engrave' in game.list:
-        top['engrave'] = game.list['engrave']
+    top.update((k, game.list[k]) for k in repo.STARPAD_ONLY if k in game.list)
     top['game'] = game.name
     rows = []
     for a in game.achievements:
@@ -100,8 +99,10 @@ def tiled565(image, transparent=True):
 
 
 def icons_bin(game):
-    """The format is in the 3DS app's sysmodule/tracker/source/icons.h. Pictures used twice are stored once."""
-    entries = [a for a in game.achievements if os.path.exists(game.picture(a, '3ds'))]
+    """The format is in the 3DS app's sysmodule/tracker/source/icons.h. Pictures used twice are stored once. A Wii U
+    achievement whose ID is too long for it is left out, so the app shows that one without its picture."""
+    entries = [a for a in game.achievements
+               if len(a['id']) <= repo.LONGEST_3DS_ID and os.path.exists(game.picture(a, '3ds'))]
     index = bytearray(b'A3IC' + struct.pack('<HH', 1, len(entries)))
     body, places = bytearray(), {}
     for a in entries:

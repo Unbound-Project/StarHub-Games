@@ -13,7 +13,7 @@ from PIL import Image
 import repo
 
 FOLDER = re.compile(r'[A-Za-z0-9]{1,63}\Z')
-ID = re.compile(r'[A-Za-z0-9_-]{1,31}\Z')           # 31 characters is the 3DS app's limit
+ID = re.compile(r'[A-Za-z0-9_-]{1,63}\Z')           # 63 characters is StarHub's limit
 TITLE_ID = {'wiiu': re.compile(r'00050000[0-9A-F]{8}\Z'), '3ds': re.compile(r'00040000[0-9A-F]{8}\Z')}
 SHIFT = re.compile(r'0x[0-9A-F]{8} 0x[0-9A-F]{8} [+-]0x[0-9A-F]+\Z')
 MOST_ACHIEVEMENTS = 256                             # the 3DS app's icons.bin
@@ -71,7 +71,7 @@ def check_achievements(game, errors):
     for number, a in enumerate(game.achievements, 1):
         id_ = a.get('id')
         if not isinstance(id_, str) or not ID.match(id_):
-            errors.append('achievement %d: the ID %r must be 1-31 letters, digits, _ or -' % (number, id_))
+            errors.append('achievement %d: the ID %r must be 1-63 letters, digits, _ or -' % (number, id_))
             continue
         if id_.lower() in seen:
             errors.append('%s is used twice' % id_)
@@ -89,6 +89,8 @@ def check_achievements(game, errors):
         if not isinstance(platforms, list) or not platforms or set(platforms) - set(game.platforms()):
             errors.append('%s: "platforms" must list consoles that game.jsonc has' % id_)
             a['platforms'] = []
+        elif '3ds' in platforms and len(id_) > repo.LONGEST_3DS_ID:
+            errors.append('%s: an ID earned on 3DS can have up to %d characters' % (id_, repo.LONGEST_3DS_ID))
     for a in game.achievements:
         if game.picture_id(a) not in seen.values():
             errors.append('%s: "picture" must be the ID of an achievement here' % a.get('id'))

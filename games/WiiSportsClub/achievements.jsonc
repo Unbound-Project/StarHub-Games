@@ -1,0 +1,69 @@
+// Wii Sports Club achievements: the game's own 50 stamps, 10 per
+// sport. From the game itself (EUR, 0005000010144E00, update v112):
+//   id         WSC_<n>: n = gameIndex
+//   gameIndex  10 * sport + stamp (bowling 0, tennis 1, golf 2, baseball 3, boxing 4): the stamp's word
+//              in the player's save record, non-zero once earned (see the plugin's WiiSportsClubStamps)
+//   name, description  Message/EN/S-PLUS_Main.msbt, messages 30500 + 50 * sport + stamp (the stamp's
+//              rule, after the sport's name)
+//   image      the sport's own badge (SPL_gameCommon.larc, <sport>_icon_00), one file shared by the
+//              sport's ten stamps: the game shows one stamp picture for every stamp
+// Tiers aren't in the game: they're ours, by how hard each stamp is, spread like a PlayStation trophy
+// list: gold for a perfect game, 18 under par and beating each sport's champion; 12 silver.
+// Each sport is bought separately; a sport's stamps can only be earned once it's unlocked.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "WSC_00", "gameIndex": 0, "tier": "bronze", "name": {"en": "Gobble Gobble"}, "description": {"en": "Bowling: Get three strikes in a row to get a turkey."}},
+        {"id": "WSC_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Split-Frame Spare"}, "description": {"en": "Bowling: Pick up a spare after getting a split on your first throw. A split is when you knock down the 1 pin, leaving the remaining pins with an opening, or split, between them."}, "picture": "WSC_00"},
+        {"id": "WSC_02", "gameIndex": 2, "tier": "silver", "name": {"en": "No Pin Standing"}, "description": {"en": "Bowling: Get a strike or spare in every frame!"}, "picture": "WSC_00"},
+        {"id": "WSC_03", "gameIndex": 3, "tier": "gold", "name": {"en": "Perfect Game"}, "description": {"en": "Bowling: Get a strike with every throw."}, "picture": "WSC_00"},
+        {"id": "WSC_04", "gameIndex": 4, "tier": "silver", "name": {"en": "Pro Bowler"}, "description": {"en": "Bowling: Score 200 points or more in a 10-Pin Game."}, "picture": "WSC_00"},
+        {"id": "WSC_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Standstill Shooter"}, "description": {"en": "Bowling: Score 180 or more in a 10-Pin Game."}, "picture": "WSC_00"},
+        {"id": "WSC_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "100-Pin Strike"}, "description": {"en": "Bowling: Knock down all the pins with one ball during a 100-Pin Game."}, "picture": "WSC_00"},
+        {"id": "WSC_07", "gameIndex": 7, "tier": "silver", "name": {"en": "The Secret Strike"}, "description": {"en": "Bowling: Rumours tell of a special technique for scoring a secret, unique kind of strike in a 100-pin game."}, "picture": "WSC_00"},
+        {"id": "WSC_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "The Bare Minimum"}, "description": {"en": "Bowling: Knock down at least one pin in every frame during a game of Spin Control."}, "picture": "WSC_00"},
+        {"id": "WSC_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Hitting the Wall"}, "description": {"en": "Bowling: Score 150 points or more by knocking down pins while clipping the barriers on the lane in each frame of Spin Control."}, "picture": "WSC_00"},
+        {"id": "WSC_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Smash Point"}, "description": {"en": "Tennis: Score a point with a smash shot to earn this stamp!"}},
+        {"id": "WSC_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Forehand Master"}, "description": {"en": "Tennis: Win a match using only forehand shots to earn this stamp."}, "picture": "WSC_10"},
+        {"id": "WSC_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Back-and-Forth Battler"}, "description": {"en": "Tennis: Will you win? Will you lose?! Experience a seesaw game where the score returns to deuce ten or more times to earn this stamp."}, "picture": "WSC_10"},
+        {"id": "WSC_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "30-Shot Rally"}, "description": {"en": "Tennis: Keep a rally going for 30 or more shots to get this stamp! If you can keep a rally going that long, you and your opponent must be perfectly matched!"}, "picture": "WSC_10"},
+        {"id": "WSC_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Tennis Pro"}, "description": {"en": "Tennis: Demolish your opponent without giving up a single point to them."}, "picture": "WSC_10"},
+        {"id": "WSC_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Smash Return"}, "description": {"en": "Tennis: Return your opponent's smash shot to earn this stamp!"}, "picture": "WSC_10"},
+        {"id": "WSC_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Run Them Ragged"}, "description": {"en": "Tennis: To earn this stamp, make the opposition run 3,000 metres or more during a match!"}, "picture": "WSC_10"},
+        {"id": "WSC_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Smash Shot Slammer"}, "description": {"en": "Tennis: Pull off ten or more smashes during a single match to earn this stamp!"}, "picture": "WSC_10"},
+        {"id": "WSC_18", "gameIndex": 18, "tier": "gold", "name": {"en": "Beat the Best"}, "description": {"en": "Tennis: Have you got what it takes to defeat Wii Sports Club's reigning tennis champions?"}, "picture": "WSC_10"},
+        {"id": "WSC_19", "gameIndex": 19, "tier": "silver", "name": {"en": "Rattlesnake Reflexes"}, "description": {"en": "Tennis: Only those fast enough to return a smash shot while playing at the net will earn this stamp."}, "picture": "WSC_10"},
+        {"id": "WSC_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Under Par"}, "description": {"en": "Golf: Finish any course under par to get this stamp."}},
+        {"id": "WSC_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Chip It In"}, "description": {"en": "Golf: A \"chip in\" is when a ball hit from outside the green goes directly into the hole. No need to even take out your putter!"}, "picture": "WSC_20"},
+        {"id": "WSC_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Fairway to Go!"}, "description": {"en": "Golf: To add this stamp to your collection, get the ball in every hole of any course without straying from the fairway (the striped lawn areas of the course)."}, "picture": "WSC_20"},
+        {"id": "WSC_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Long-Range Putter"}, "description": {"en": "Golf: Sink a putt from 25 or more metres away, on any hole on any course."}, "picture": "WSC_20"},
+        {"id": "WSC_24", "gameIndex": 24, "tier": "silver", "name": {"en": "King of Clubs"}, "description": {"en": "Golf: Get your hands on this stamp by finishing a course nine or more under par."}, "picture": "WSC_20"},
+        {"id": "WSC_25", "gameIndex": 25, "tier": "gold", "name": {"en": "Ace of Clubs"}, "description": {"en": "Golf: Finish a course 18 or more under par to earn this stamp."}, "picture": "WSC_20"},
+        {"id": "WSC_26", "gameIndex": 26, "tier": "silver", "name": {"en": "The Albatross!"}, "description": {"en": "Golf: Get an albatross on any hole."}, "picture": "WSC_20"},
+        {"id": "WSC_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Flag It Down"}, "description": {"en": "Golf: It's possible to stop the ball almost dead by hitting the flag at the top of the pole. Done correctly, this cheeky little manoeuvre will drop the ball right next to the hole!"}, "picture": "WSC_20"},
+        {"id": "WSC_28", "gameIndex": 28, "tier": "silver", "name": {"en": "Hole-in-One"}, "description": {"en": "Golf: A hole-in-one is when the ball goes straight into the hole on the first stroke."}, "picture": "WSC_20"},
+        {"id": "WSC_29", "gameIndex": 29, "tier": "silver", "name": {"en": "The Secret Shot"}, "description": {"en": "Golf: There is a special place somewhere on one of the holes in Wii Sports Club. Land your ball there to get this stamp!"}, "picture": "WSC_20"},
+        {"id": "WSC_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Home Run"}, "description": {"en": "Baseball: Hit a home run to earn this stamp. You just have to hit the ball so far that you can make it all the way back to home plate in one play."}},
+        {"id": "WSC_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Pitch Perfect"}, "description": {"en": "Baseball: Earn this stamp by getting three strikes with three consecutive pitches."}, "picture": "WSC_30"},
+        {"id": "WSC_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Three and Out"}, "description": {"en": "Baseball: Retire the other side within three pitches. To do so, you'll have to get three consecutive batters out on the first pitch."}, "picture": "WSC_30"},
+        {"id": "WSC_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Safe Hands"}, "description": {"en": "Baseball: Catch at least ten fly balls without missing a single one!"}, "picture": "WSC_30"},
+        {"id": "WSC_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "The Hat Trick"}, "description": {"en": "Baseball: Strike out three batters in a row during a single inning."}, "picture": "WSC_30"},
+        {"id": "WSC_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Victory Lap"}, "description": {"en": "Baseball: All nine batters must take their turn at bat and the first batter must return to the plate in order for you to earn this stamp."}, "picture": "WSC_30"},
+        {"id": "WSC_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Shutout Game"}, "description": {"en": "Baseball: \"Shut out\" the other team by winning the game while preventing them from scoring any points. It's OK if they have some runners, just don't let any of them make it to home plate!"}, "picture": "WSC_30"},
+        {"id": "WSC_37", "gameIndex": 37, "tier": "silver", "name": {"en": "Hit for the Cycle"}, "description": {"en": "Baseball: Hit a single, a double, a triple and a home run in a single game. It might sound straightforward, but it's pretty tricky - especially nailing the triple."}, "picture": "WSC_30"},
+        {"id": "WSC_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Centurion"}, "description": {"en": "Baseball: Get a total of 100 home runs. There's no shortcut you can take here - you've just got to get hitting those dingers!"}, "picture": "WSC_30"},
+        {"id": "WSC_39", "gameIndex": 39, "tier": "gold", "name": {"en": "Giant Slayer"}, "description": {"en": "Baseball: Stories tell of an all-powerful team led by a legendary ace pitcher. The hopes and dreams of many a promising young slugger have been crushed by this unstoppable baseball behemoth!"}, "picture": "WSC_30"},
+        {"id": "WSC_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Lightning Round"}, "description": {"en": "Boxing: Beat your opponent with a KO before the end of the first round!"}},
+        {"id": "WSC_41", "gameIndex": 41, "tier": "silver", "name": {"en": "Comeback Kid"}, "description": {"en": "Boxing: Get knocked down twice or more without knocking down your opponent, then go on to win the match!"}, "picture": "WSC_40"},
+        {"id": "WSC_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Upper Deck"}, "description": {"en": "Boxing: KO your opponent with an uppercut. It's as simple as that!"}, "picture": "WSC_40"},
+        {"id": "WSC_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Totally Hooked"}, "description": {"en": "Boxing: Land at least ten high-power hooks in one match."}, "picture": "WSC_40"},
+        {"id": "WSC_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Counter Puncher"}, "description": {"en": "Boxing: Knock your opponent down with a counter. To perform a counter, dodge your opponent's blow and strike back immediately."}, "picture": "WSC_40"},
+        {"id": "WSC_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Closely Guarded"}, "description": {"en": "Boxing: Block 20 of your opponent's punches in a single match."}, "picture": "WSC_40"},
+        {"id": "WSC_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Dazed and Contused"}, "description": {"en": "Boxing: When your opponent is seeing stars, seize your chance and punch them while they're reeling."}, "picture": "WSC_40"},
+        {"id": "WSC_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "On the Ropes"}, "description": {"en": "Boxing: If you're on the receiving end of a few too many punches, stars will appear around your head as you go into a daze."}, "picture": "WSC_40"},
+        {"id": "WSC_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "A Straight Fight"}, "description": {"en": "Boxing: Beat your opponent with a KO using only straight punches."}, "picture": "WSC_40"},
+        {"id": "WSC_49", "gameIndex": 49, "tier": "gold", "name": {"en": "Take the Title"}, "description": {"en": "Boxing: Beat the champion to achieve everlasting fame, eternal glory, and this cool stamp."}, "picture": "WSC_40"}
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Sonic & All-Stars Racing Transformed",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010B300", "region": "USA", "productCode": "WUP-P-AS2E"},
+            {"titleId": "0005000010111F00", "region": "EUR", "productCode": "WUP-P-AS2P"},
+            {"titleId": "000500001015B400", "region": "JPN", "productCode": "WUP-P-AS2J"}
+        ]
+    }
+}

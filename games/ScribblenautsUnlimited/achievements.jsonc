@@ -1,0 +1,42 @@
+// Scribblenauts Unlimited achievements.
+//
+// "id" is the game's own achievement name: the Wii U game keeps the PC version's 25 Steam achievements
+// (ACH_ALL_STARITES_IN_A_LEVEL = 0 ... ACH_DOWNLOAD_CUSTOM_OBJ = 24) and still passes the number
+// ("gameIndex") to its achievement setter, an empty function on Wii U, which the plugin hooks.
+//
+// Names, descriptions and tiers: the PS3 trophies of the Scribblenauts Mega Pack (PSNProfiles,
+// https://psnprofiles.com/trophies/8187-scribblenauts-mega-pack); the Wii U game has 106 Starites, not 112.
+// "Try This Instead" and "Window Shopping" are Steam-only: their text is Steam's. Icons: the Steam
+// achievements' (via Exophase), scaled to 128x128; the Mega Pack's are only one cup per tier.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "ACH_ALL_STARITES_IN_A_LEVEL", "gameIndex": 0, "tier": "bronze", "name": {"en": "Helping Hand"}, "description": {"en": "Get all the Starites in any level."}},
+        {"id": "ACH_3_STARITES_TO_LILY", "gameIndex": 1, "tier": "bronze", "name": {"en": "Magical Globe for Rent"}, "description": {"en": "Bring 3 Starites to Lily and unlock the world map."}},
+        {"id": "ACH_8_STARITES_TO_LILY", "gameIndex": 2, "tier": "bronze", "name": {"en": "Patches and his Kite"}, "description": {"en": "Bring 8 Starites to Lily."}},
+        {"id": "ACH_12_STARITES_TO_LILY", "gameIndex": 3, "tier": "bronze", "name": {"en": "Rex the Dinosaur Hunter"}, "description": {"en": "Bring 12 Starites to Lily."}},
+        {"id": "ACH_16_STARITES_TO_LILY", "gameIndex": 4, "tier": "bronze", "name": {"en": "Yarrr, matey!"}, "description": {"en": "Bring 16 Starites to Lily."}},
+        {"id": "ACH_24_STARITES_TO_LILY", "gameIndex": 5, "tier": "bronze", "name": {"en": "Chillin’ with Chilly"}, "description": {"en": "Bring 24 Starites to Lily."}},
+        {"id": "ACH_30_STARITES_TO_LILY", "gameIndex": 6, "tier": "bronze", "name": {"en": "Tony and the Outlaw"}, "description": {"en": "Bring 30 Starites to Lily."}},
+        {"id": "ACH_40_STARITES_TO_LILY", "gameIndex": 7, "tier": "bronze", "name": {"en": "Bubbles’ Magical Aquatic Adventure"}, "description": {"en": "Bring 40 Starites to Lily."}},
+        {"id": "ACH_50_STARITES_TO_LILY", "gameIndex": 8, "tier": "bronze", "name": {"en": "Buzzing to the Stars"}, "description": {"en": "Bring 50 Starites to Lily."}},
+        {"id": "ACH_60_STARITES_TO_LILY", "gameIndex": 9, "tier": "bronze", "name": {"en": "Sister Savior"}, "description": {"en": "Bring 60 Starites to Lily."}},
+        {"id": "ACH_106_STARITES", "gameIndex": 10, "tier": "gold", "name": {"en": "Starite Get!"}, "description": {"en": "Get all 106 Starites!"}},
+        {"id": "ACH_40_MAXWELL_BROTHERS", "gameIndex": 11, "tier": "silver", "name": {"en": "Brotherly Love"}, "description": {"en": "Help all 40 of Maxwell’s brothers."}},
+        {"id": "ACH_ALL_SHARDS_LIVING", "gameIndex": 12, "tier": "bronze", "name": {"en": "Living Large"}, "description": {"en": "Get all object Shards in the Living category."}},
+        {"id": "ACH_ALL_SHARDS_FOOD", "gameIndex": 13, "tier": "bronze", "name": {"en": "Food Fight"}, "description": {"en": "Get all object Shards in the Food category."}},
+        {"id": "ACH_ALL_SHARDS_VEHICLES", "gameIndex": 14, "tier": "bronze", "name": {"en": "Cars, Trains, and Planes"}, "description": {"en": "Get all object Shards in the Vehicle category."}},
+        {"id": "ACH_ALL_SHARDS_MUSIC", "gameIndex": 15, "tier": "bronze", "name": {"en": "Jamming Out"}, "description": {"en": "Get all object Shards in the Music category."}},
+        {"id": "ACH_ALL_SHARDS_TECH", "gameIndex": 16, "tier": "bronze", "name": {"en": "Playing with Gadgets"}, "description": {"en": "Get all object Shards in the Tech category."}},
+        {"id": "ACH_ALL_SHARDS_WEAPONS", "gameIndex": 17, "tier": "bronze", "name": {"en": "Fun with Weapons"}, "description": {"en": "Get all object Shards in the Weapon category."}},
+        {"id": "ACH_ALL_SHARDS_CLOTHES", "gameIndex": 18, "tier": "bronze", "name": {"en": "Fashion Statement"}, "description": {"en": "Get all object Shards in the Clothes category."}},
+        {"id": "ACH_ALL_SHARDS_MISC", "gameIndex": 19, "tier": "bronze", "name": {"en": "The Kitchen Sink"}, "description": {"en": "Get all object Shards in the Misc category."}},
+        {"id": "ACH_217_OBJ_SHARDS", "gameIndex": 20, "tier": "gold", "name": {"en": "Notepad Explorer"}, "description": {"en": "Get all 217 object Shards!"}},
+        {"id": "ACH_CHANGE_AVATAR", "gameIndex": 21, "tier": "bronze", "name": {"en": "Maxwell in Disguise"}, "description": {"en": "Change your Avatar."}},
+        {"id": "ACH_USE_OBJECT_SUGGESTOR", "gameIndex": 22, "tier": "bronze", "name": {"en": "Try This Instead"}, "description": {"en": "Create an object using the Object Suggestor."}},
+        {"id": "ACH_USE_OBJECT_EDITOR", "gameIndex": 23, "tier": "bronze", "name": {"en": "Make it Yours"}, "description": {"en": "Make a new object using the Object Editor."}},
+        {"id": "ACH_DOWNLOAD_CUSTOM_OBJ", "gameIndex": 24, "tier": "bronze", "name": {"en": "Window Shopping"}, "description": {"en": "Download a custom object from another player."}}
+    ]
+}

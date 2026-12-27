@@ -1,0 +1,60 @@
+// Monster Hunter 3 Ultimate achievements: the game's own 44 Guild Card
+// Awards, in the game's order. From the game itself (EUR, 0005000010117200, update v32):
+//   id         MH3U_<n>: n = gameIndex
+//   gameIndex  the award's number + 1, its place in the game's list (see the plugin's MonsterHunter3Awards)
+//   name       GUI\font\lobby\CardView_eng (arc/ID/ID_lb_eng.arc)
+//   description  what earns the award, in our own words from the Monster Hunter Wiki's MH3U: Awards page
+//              (the game's own text is mostly flavour)
+//   image      the award's icon on the game's common icon sheet (GUI\Texture\common\td_icon_ID_eng)
+// Tiers aren't in the game: they're ours, spread like a PlayStation trophy list (4 gold, 13 silver).
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "MH3U_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Chief's Garb"}, "description": {"en": "Clear every Low Rank village quest (1 to 5 stars)."}},
+        {"id": "MH3U_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Chief's Pipe"}, "description": {"en": "Clear every High Rank village quest (6 to 9 stars)."}},
+        {"id": "MH3U_03", "gameIndex": 3, "tier": "silver", "name": {"en": "Aisha's Pendant"}, "description": {"en": "Clear the final village Urgent Quest against Alatreon."}},
+        {"id": "MH3U_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Copper Medal"}, "description": {"en": "Clear every 1 and 2 star quest in Port Tanzia."}},
+        {"id": "MH3U_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Silver Medal"}, "description": {"en": "Clear every 3 to 5 star quest in Port Tanzia."}},
+        {"id": "MH3U_06", "gameIndex": 6, "tier": "silver", "name": {"en": "Gold Medal"}, "description": {"en": "Clear every 6 to 8 star (G Rank) quest in Port Tanzia."}},
+        {"id": "MH3U_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Champion's Badge"}, "description": {"en": "Clear every Arena quest with at least one weapon."}},
+        {"id": "MH3U_08", "gameIndex": 8, "tier": "gold", "name": {"en": "Arena Trophy"}, "description": {"en": "Earn an A or S time on every Arena quest with at least one weapon."}},
+        {"id": "MH3U_09", "gameIndex": 9, "tier": "silver", "name": {"en": "Mark of Strength"}, "description": {"en": "Clear every Advanced quest in Port Tanzia."}},
+        {"id": "MH3U_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Mark of Skill"}, "description": {"en": "Clear every Endurance quest."}},
+        {"id": "MH3U_11", "gameIndex": 11, "tier": "gold", "name": {"en": "Master Hunter's Crest"}, "description": {"en": "Clear every village and port quest in the game."}},
+        {"id": "MH3U_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Tidal Necklace"}, "description": {"en": "Hunt a Lagiacrus."}},
+        {"id": "MH3U_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Hunter's Mark"}, "description": {"en": "Clear the Dire Miralis Urgent Quest, then speak to the Guildmaster."}},
+        {"id": "MH3U_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Gem of the Depths"}, "description": {"en": "Slay a Ceadeus."}},
+        {"id": "MH3U_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Platinum Blade"}, "description": {"en": "Hunt an Ivory Lagiacrus."}},
+        {"id": "MH3U_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Golden Mirror"}, "description": {"en": "Slay a Goldbeard Ceadeus."}},
+        {"id": "MH3U_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Jhen Crystal"}, "description": {"en": "Slay a Jhen Mohran."}},
+        {"id": "MH3U_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Hallowed Shard"}, "description": {"en": "Slay a Hallowed Jhen Mohran."}},
+        {"id": "MH3U_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Obsidian Brooch"}, "description": {"en": "Hunt a Brachydios."}},
+        {"id": "MH3U_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Miralis Ring"}, "description": {"en": "Slay a Dire Miralis."}},
+        {"id": "MH3U_21", "gameIndex": 21, "tier": "silver", "name": {"en": "Alatreon's Ring"}, "description": {"en": "Slay an Alatreon."}},
+        {"id": "MH3U_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Lucent Haori"}, "description": {"en": "Hunt a Lucent Nargacuga."}},
+        {"id": "MH3U_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Malnourished Blood"}, "description": {"en": "Hunt a Savage Deviljho."}},
+        {"id": "MH3U_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Abyssal Necklace"}, "description": {"en": "Slay an Abyssal Lagiacrus."}},
+        {"id": "MH3U_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Old Childhood Mask"}, "description": {"en": "Collect every mask and dance for Cha-Cha and Kayamba."}},
+        {"id": "MH3U_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Lackey Testimonial"}, "description": {"en": "Raise Cha-Cha to level 50."}},
+        {"id": "MH3U_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Minion Certificate"}, "description": {"en": "Raise Kayamba to level 50."}},
+        {"id": "MH3U_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Chum Charm"}, "description": {"en": "Raise Cha-Cha and Kayamba's Chum-Chum level to 5."}},
+        {"id": "MH3U_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Scroll of the Sage"}, "description": {"en": "Fill every page of the Combo Book."}},
+        {"id": "MH3U_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Bionomical Report"}, "description": {"en": "Capture every monster that can be captured."}},
+        {"id": "MH3U_31", "gameIndex": 31, "tier": "silver", "name": {"en": "Charmsman's Charm"}, "description": {"en": "Find 100 charms."}},
+        {"id": "MH3U_32", "gameIndex": 32, "tier": "silver", "name": {"en": "Hunter's Progress"}, "description": {"en": "Clear 20 quests in every area, plus 20 across the Tainted Sea, Sacred Land and Tower."}},
+        {"id": "MH3U_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Farm Certificate"}, "description": {"en": "Upgrade every part of the Farm to level 3."}},
+        {"id": "MH3U_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Argosy License"}, "description": {"en": "Trade for every rare Argosy commodity at least once."}},
+        {"id": "MH3U_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Vow of Brotherhood"}, "description": {"en": "Upgrade every ship of the Hunting Fleet to level 3."}},
+        {"id": "MH3U_36", "gameIndex": 36, "tier": "gold", "name": {"en": "Artisan's Hammer"}, "description": {"en": "Own 10 fully upgraded weapons of every type and 5 G Rank pieces of every armour part."}},
+        {"id": "MH3U_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Decorative Shield"}, "description": {"en": "Collect 20 different furnishings for your house."}},
+        {"id": "MH3U_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Chef's Cauldron"}, "description": {"en": "Upgrade every food ingredient to level 3."}},
+        {"id": "MH3U_39", "gameIndex": 39, "tier": "silver", "name": {"en": "Atlantis Crabstone"}, "description": {"en": "Earn 1,000,000 Resource Points for Moga Village."}},
+        {"id": "MH3U_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Guild Bouquet"}, "description": {"en": "Earn 1,000,000 Hunter Rank Points."}},
+        {"id": "MH3U_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Poogie Ball"}, "description": {"en": "Collect every Poogie costume."}},
+        {"id": "MH3U_42", "gameIndex": 42, "tier": "silver", "name": {"en": "Large Crown"}, "description": {"en": "Hunt a largest-size (silver crown) monster of every kind."}},
+        {"id": "MH3U_43", "gameIndex": 43, "tier": "gold", "name": {"en": "King's Crown"}, "description": {"en": "Hunt a largest-size (gold crown) monster of every kind."}},
+        {"id": "MH3U_44", "gameIndex": 44, "tier": "silver", "name": {"en": "Miniature Crown"}, "description": {"en": "Hunt a smallest-size (gold crown) monster of every kind."}}
+    ]
+}

@@ -1,0 +1,90 @@
+// Batman: Arkham City (Armoured Edition) achievements.
+//
+// "id" is BAC_<n>, n being the game's own achievement number (RGameInfo.EAchievementID in BmGame; 61-70 are
+// Harley Quinn's Revenge, passed as plain numbers). The Wii U game still awards every one, from script and
+// from the levels' Kismet (RSeqAct_UnlockAchievement / RSeqAct_UnlockAchievementByNumber), through
+// OnlineSubsystem.PlayerInterface.UnlockAchievement, which does nothing on Wii U; the plugin catches the call.
+// The numbers follow the PlayStation list ("gameIndex").
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1081-batman-arkham-city),
+// scaled to 128x128; the platinum is left out. The trophies' text is mostly flavour ("Become the Bat"), so the
+// descriptions say what to do, from the game's own names for them (EACID_Saved_Catwoman and so on).
+//
+// The Armoured Edition has all of the DLC: Catwoman, Robin, Nightwing and Harley Quinn's Revenge.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "BAC_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "I'm Batman"}, "description": {"en": "Put on the Batsuit in Arkham City."}},
+        {"id": "BAC_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Acid Bath"}, "description": {"en": "Save Catwoman from Two-Face in the courthouse."}},
+        {"id": "BAC_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Savior"}, "description": {"en": "Save the medical volunteers held hostage in the church."}},
+        {"id": "BAC_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Chimney Sweep"}, "description": {"en": "Get inside the Steel Mill."}},
+        {"id": "BAC_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "One-Armed Bandit"}, "description": {"en": "Defeat Mr. Hammer, the Joker's lieutenant, in the Steel Mill."}},
+        {"id": "BAC_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Communication Breakdown"}, "description": {"en": "Shut down the TYGER communication jammers."}},
+        {"id": "BAC_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Gladiator"}, "description": {"en": "Win the fight in the Museum's gladiator pit."}},
+        {"id": "BAC_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Wrecking Ball"}, "description": {"en": "Defeat Solomon Grundy."}},
+        {"id": "BAC_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Lost And Found"}, "description": {"en": "Find the lost Wonder City under Arkham City."}},
+        {"id": "BAC_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Sandstorm"}, "description": {"en": "Defeat Ra's al Ghul."}},
+        {"id": "BAC_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Hide And Seek"}, "description": {"en": "Defeat Mr. Freeze."}},
+        {"id": "BAC_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Ghost Train"}, "description": {"en": "Survive the Joker's ambush in the Steel Mill."}},
+        {"id": "BAC_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Freefall"}, "description": {"en": "Reach Hugo Strange in Wonder Tower."}},
+        {"id": "BAC_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Exit Stage Right"}, "description": {"en": "Defeat Clayface."}},
+        {"id": "BAC_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Forensic Expert"}, "description": {"en": "Collect enough evidence to find Deadshot."}},
+        {"id": "BAC_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Contract Terminated"}, "description": {"en": "Stop Deadshot."}},
+        {"id": "BAC_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Serial Killer"}, "description": {"en": "Track down and stop Hush."}},
+        {"id": "BAC_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Mystery Stalker"}, "description": {"en": "Complete Azrael's side mission."}},
+        {"id": "BAC_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Distress Flare"}, "description": {"en": "Answer Bane's distress flare."}},
+        {"id": "BAC_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Broken Toys"}, "description": {"en": "Destroy all of the TITAN containers for Bane."}},
+        {"id": "BAC_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Ring Ring"}, "description": {"en": "Answer one of Zsasz's ringing phones."}},
+        {"id": "BAC_22", "gameIndex": 22, "tier": "silver", "name": {"en": "Dial Z For Murder"}, "description": {"en": "Stop Victor Zsasz, the phone booth killer."}},
+        {"id": "BAC_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Stop the Clock"}, "description": {"en": "Defeat the Mad Hatter."}},
+        {"id": "BAC_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Bargaining Chip"}, "description": {"en": "Reunite Mr. Freeze with Nora."}},
+        {"id": "BAC_25", "gameIndex": 25, "tier": "silver", "name": {"en": "AR Knight"}, "description": {"en": "Complete all augmented reality training exercises."}},
+        {"id": "BAC_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Fully Loaded"}, "description": {"en": "Collect all of Batman's gadgets and upgrades."}},
+        {"id": "BAC_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Aggravated Assault"}, "description": {"en": "Stop all assaults in Arkham City."}},
+        {"id": "BAC_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "IQ Test"}, "description": {"en": "Solve the first riddle."}},
+        {"id": "BAC_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Conundrum"}, "description": {"en": "Rescue the first hostage from the Riddler."}},
+        {"id": "BAC_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Mastermind"}, "description": {"en": "Rescue the second hostage from the Riddler."}},
+        {"id": "BAC_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Puzzler"}, "description": {"en": "Rescue the third hostage from the Riddler."}},
+        {"id": "BAC_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Intellectual"}, "description": {"en": "Rescue the fourth hostage from the Riddler."}},
+        {"id": "BAC_33", "gameIndex": 33, "tier": "silver", "name": {"en": "Brainteaser"}, "description": {"en": "Rescue the fifth hostage from the Riddler."}},
+        {"id": "BAC_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Genius"}, "description": {"en": "Rescue all of the Riddler's hostages and defeat him."}},
+        {"id": "BAC_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Bronze Revenge"}, "description": {"en": "Get 24 medals on the original ranked challenge maps as Batman."}},
+        {"id": "BAC_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Silver Revenge"}, "description": {"en": "Get 48 medals on the original ranked challenge maps as Batman."}},
+        {"id": "BAC_37", "gameIndex": 37, "tier": "silver", "name": {"en": "Gold Revenge"}, "description": {"en": "Get all 72 medals on the original ranked challenge maps as Batman."}},
+        {"id": "BAC_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Campaign Bronze"}, "description": {"en": "Get 36 medals on the original challenge campaigns as Batman."}},
+        {"id": "BAC_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Campaign Silver"}, "description": {"en": "Get 72 medals on the original challenge campaigns as Batman."}},
+        {"id": "BAC_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Campaign Gold"}, "description": {"en": "Get all 108 medals on the original challenge campaigns as Batman."}},
+        {"id": "BAC_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Flawless Freeflow Fighter 2.0"}, "description": {"en": "Complete a combat challenge without taking damage (any character)."}},
+        {"id": "BAC_42", "gameIndex": 42, "tier": "silver", "name": {"en": "Twice Nightly"}, "description": {"en": "Complete New Game Plus."}},
+        {"id": "BAC_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Gotham Base Jumper"}, "description": {"en": "Jump off the tallest building in Arkham City and glide for a minute without touching the ground."}},
+        {"id": "BAC_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Pay Your Respects"}, "description": {"en": "Visit the spot in Crime Alley where Bruce's parents died."}},
+        {"id": "BAC_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Storyteller"}, "description": {"en": "Hear all 12 of Calendar Man's stories."}},
+        {"id": "BAC_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Catch"}, "description": {"en": "Play remote-controlled Batarang catch."}},
+        {"id": "BAC_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "50x Combo"}, "description": {"en": "Complete a 50-hit combo (any mode, any character)."}},
+        {"id": "BAC_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Perfect Freeflow 2.0"}, "description": {"en": "Perform a perfect combo using all of Batman's combat moves (any mode)."}},
+        {"id": "BAC_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Gadget Attack"}, "description": {"en": "Use 5 different Quickfire gadgets in one fight (any mode)."}},
+        {"id": "BAC_50", "gameIndex": 50, "tier": "gold", "name": {"en": "Perfect Knight - Day 2"}, "description": {"en": "Complete everything in Arkham City as Batman: story, side missions, upgrades, collectables, New Game Plus and Riddler's Revenge."}},
+        {"id": "BAC_51", "gameIndex": 51, "tier": "bronze", "name": {"en": "Sphinx' Riddle"}, "description": {"en": "Complete all 40 of Catwoman's Riddler items."}},
+        {"id": "BAC_52", "gameIndex": 52, "tier": "silver", "name": {"en": "Arkham City Sirens"}, "description": {"en": "As Catwoman, pay Poison Ivy a visit."}},
+        {"id": "BAC_53", "gameIndex": 53, "tier": "silver", "name": {"en": "Pick Pocket"}, "description": {"en": "As Catwoman, break into Hugo Strange's TYGER vault."}},
+        {"id": "BAC_54", "gameIndex": 54, "tier": "silver", "name": {"en": "Family Jewels"}, "description": {"en": "As Catwoman, get back the loot Two-Face stole."}},
+        {"id": "BAC_55", "gameIndex": 55, "tier": "bronze", "name": {"en": "Feline Revenge"}, "description": {"en": "Get all 72 medals on the original ranked challenge maps as Catwoman."}},
+        {"id": "BAC_56", "gameIndex": 56, "tier": "bronze", "name": {"en": "Campaign Kitty"}, "description": {"en": "Get all 108 medals on the original challenge campaigns as Catwoman."}},
+        {"id": "BAC_57", "gameIndex": 57, "tier": "bronze", "name": {"en": "Robin Revenge"}, "description": {"en": "Get 78 medals on the original and Robin pack ranked challenge maps as Robin."}},
+        {"id": "BAC_58", "gameIndex": 58, "tier": "bronze", "name": {"en": "Campaign Wonder"}, "description": {"en": "Get 114 medals on the original and Robin pack challenge campaigns as Robin."}},
+        {"id": "BAC_59", "gameIndex": 59, "tier": "bronze", "name": {"en": "Nightwing Revenge"}, "description": {"en": "Get 78 medals on the original and Nightwing pack ranked challenge maps as Nightwing."}},
+        {"id": "BAC_60", "gameIndex": 60, "tier": "bronze", "name": {"en": "Campaign Nightwing"}, "description": {"en": "Get 114 medals on the original and Nightwing pack challenge campaigns as Nightwing."}},
+        {"id": "BAC_61", "gameIndex": 61, "tier": "bronze", "name": {"en": "Lost Property"}, "description": {"en": "In Harley Quinn's Revenge, recover Batman's utility belt."}},
+        {"id": "BAC_62", "gameIndex": 62, "tier": "bronze", "name": {"en": "Breaking and Entering"}, "description": {"en": "In Harley Quinn's Revenge, find a way into Harley's secret base."}},
+        {"id": "BAC_63", "gameIndex": 63, "tier": "silver", "name": {"en": "How's It Hanging?"}, "description": {"en": "In Harley Quinn's Revenge, clear Harley's gang out of the Dry Docks."}},
+        {"id": "BAC_64", "gameIndex": 64, "tier": "silver", "name": {"en": "The Last Laugh"}, "description": {"en": "Finish Harley Quinn's Revenge."}},
+        {"id": "BAC_65", "gameIndex": 65, "tier": "bronze", "name": {"en": "Frequent Flyer"}, "description": {"en": "Zip Kick 5 different thugs."}},
+        {"id": "BAC_66", "gameIndex": 66, "tier": "bronze", "name": {"en": "Battering Ram"}, "description": {"en": "Shield Bash 5 different thugs."}},
+        {"id": "BAC_67", "gameIndex": 67, "tier": "bronze", "name": {"en": "Snap To It"}, "description": {"en": "Snap Flash an unarmed thug, an armed thug, an object in the scenery and a Titan."}},
+        {"id": "BAC_68", "gameIndex": 68, "tier": "bronze", "name": {"en": "Bomb Squad"}, "description": {"en": "Defuse all of the bombs in 3 minutes or less."}},
+        {"id": "BAC_69", "gameIndex": 69, "tier": "bronze", "name": {"en": "A Few New Tricks"}, "description": {"en": "As Robin in Harley Quinn's Revenge, use 5 different Quickfire gadgets in one fight."}},
+        {"id": "BAC_70", "gameIndex": 70, "tier": "silver", "name": {"en": "Party's Over"}, "description": {"en": "Destroy all of Harley's balloons."}}
+    ]
+}

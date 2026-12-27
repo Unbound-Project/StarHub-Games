@@ -1,0 +1,10 @@
+{
+    "name": "Super Smash Bros. for Wii U",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010144F00", "region": "USA", "productCode": "WUP-P-AXFE"},
+            {"titleId": "0005000010145000", "region": "EUR", "productCode": "WUP-P-AXFP"},
+            {"titleId": "0005000010110E00", "region": "JPN", "productCode": "WUP-P-AXFJ"}
+        ]
+    }
+}

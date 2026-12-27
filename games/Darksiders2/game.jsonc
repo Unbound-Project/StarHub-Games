@@ -1,0 +1,9 @@
+{
+    "name": "Darksiders II",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010AD00", "region": "USA", "productCode": "WUP-P-AD2E"},
+            {"titleId": "0005000010110F00", "region": "EUR", "productCode": "WUP-P-AD2P"}
+        ]
+    }
+}

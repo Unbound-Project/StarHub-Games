@@ -1,0 +1,58 @@
+// Skylanders Imaginators achievements.
+//
+// The game keeps its own Accolades, and each accolade's data still names its PlayStation trophy (_trophyId),
+// though the Wii U build never reads it. The plugin reports the trophy of each accolade the console's
+// primary user completes. "id" is SKI_<n> and "gameIndex" n, n being that trophy number (1-42; 0, the
+// platinum, is left out), taken to be the PlayStation list's order.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/5417-skylanders-imaginators),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "SKI_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Off and Running!"}, "description": {"en": "Finish Cradle of Creation on any difficulty."}},
+        {"id": "SKI_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Two Down!"}, "description": {"en": "Finish Mushroom River on any difficulty."}},
+        {"id": "SKI_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Road Scholar"}, "description": {"en": "Finish Scholarville on any difficulty."}},
+        {"id": "SKI_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Storm Stopper"}, "description": {"en": "Finish Shellmont Shores on any difficulty."}},
+        {"id": "SKI_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Battleship Borrower"}, "description": {"en": "Finish Sky Fortress on any difficulty."}},
+        {"id": "SKI_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Fizz Fixer"}, "description": {"en": "Finish Fizzland on any difficulty."}},
+        {"id": "SKI_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Hardcore Gamer"}, "description": {"en": "Finish Golden Arcade on any difficulty."}},
+        {"id": "SKI_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Brainwash Buster"}, "description": {"en": "Finish Dragon Temple on any difficulty."}},
+        {"id": "SKI_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Cake Maker"}, "description": {"en": "Finish Abandoned Amusement Park on any difficulty."}},
+        {"id": "SKI_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Foiled Again"}, "description": {"en": "Finish The Lair of Kaos on any difficulty."}},
+        {"id": "SKI_11", "gameIndex": 11, "tier": "silver", "name": {"en": "No Madness For You!"}, "description": {"en": "Finish 3 adventures in Mausoleum of Madness or Danger Dungeon."}},
+        {"id": "SKI_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Great Gladiator"}, "description": {"en": "Finish 3 adventures in Battlefield Blitz, the Battleship or Operation: More War."}},
+        {"id": "SKI_13", "gameIndex": 13, "tier": "silver", "name": {"en": "Local Liberator"}, "description": {"en": "Finish 3 adventures in Calamity City or Trouble Town."}},
+        {"id": "SKI_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Just Getting Started"}, "description": {"en": "Open your first Sensei Elemental Realm."}},
+        {"id": "SKI_15", "gameIndex": 15, "tier": "silver", "name": {"en": "What? No Damage???"}, "description": {"en": "Clear the Gong Challenge in Cradle of Creation without taking damage."}},
+        {"id": "SKI_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "I'll Take the Next One"}, "description": {"en": "In Mushroom River, send Eruptor down the river alone on a raft."}},
+        {"id": "SKI_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Demolitionist"}, "description": {"en": "Blow up 15 exploding barrels and crates in Scholarville."}},
+        {"id": "SKI_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Banananas!"}, "description": {"en": "Eat 5 bunches of bananas in Shellmont Shores."}},
+        {"id": "SKI_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Wrecking Baller"}, "description": {"en": "In Sky Fortress, smash every crate on the Vulture Cargo Ship with the wrecking ball."}},
+        {"id": "SKI_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Fizzy Landscaping"}, "description": {"en": "Clear 9 trees with fizzy bottles in Fizzland."}},
+        {"id": "SKI_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "King of Cake"}, "description": {"en": "Score over 4,000 in the Candy Cake Gumdrop Land game in Golden Arcade."}},
+        {"id": "SKI_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "The Ultimate Tourist"}, "description": {"en": "Visit every island on the way down from the Dragon Temple."}},
+        {"id": "SKI_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "No Hill Too Steep!"}, "description": {"en": "Smash 25 falling boulders in Abandoned Amusement Park."}},
+        {"id": "SKI_24", "gameIndex": 24, "tier": "silver", "name": {"en": "Big Winner!"}, "description": {"en": "In The Lair of Kaos, break Kaos' gameshow scoreboard by scoring too many points."}},
+        {"id": "SKI_25", "gameIndex": 25, "tier": "gold", "name": {"en": "Savior of Skylands VI"}, "description": {"en": "Finish Story Mode on any difficulty."}},
+        {"id": "SKI_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Self Reflection"}, "description": {"en": "Take a selfie in the Hall of Selfies."}},
+        {"id": "SKI_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Star Voyager"}, "description": {"en": "Earn all three star objectives in any chapter."}},
+        {"id": "SKI_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "K-TROLL King"}, "description": {"en": "Beat 10 Troll Radio challenges."}},
+        {"id": "SKI_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Lock YES!"}, "description": {"en": "Solve 10 lock puzzles."}},
+        {"id": "SKI_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Clash Titan"}, "description": {"en": "Win 10 Creation Clash matches."}},
+        {"id": "SKI_31", "gameIndex": 31, "tier": "silver", "name": {"en": "Gong Bonger"}, "description": {"en": "Clear 3 Battle Gong challenges."}},
+        {"id": "SKI_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Secret Spelunker"}, "description": {"en": "Go down a rabbit hole on the map."}},
+        {"id": "SKI_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "No Longer a Noob!"}, "description": {"en": "Earn 5 objective stars."}},
+        {"id": "SKI_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Getting Serious Here"}, "description": {"en": "Earn 10 objective stars."}},
+        {"id": "SKI_35", "gameIndex": 35, "tier": "gold", "name": {"en": "Whoa! That's High!"}, "description": {"en": "Earn 20 objective stars."}},
+        {"id": "SKI_36", "gameIndex": 36, "tier": "silver", "name": {"en": "Black Belt"}, "description": {"en": "Raise any Sensei to level 20."}},
+        {"id": "SKI_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Sky-Chi for Ye"}, "description": {"en": "Open a Sensei Shrine."}},
+        {"id": "SKI_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Imagine All That Imaginite!"}, "description": {"en": "Open 50 Imaginite chests."}},
+        {"id": "SKI_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Ooh - rare!"}, "description": {"en": "Get a Rare weapon and give it to an Imaginator."}},
+        {"id": "SKI_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Really is Epic"}, "description": {"en": "Get an Epic weapon and give it to an Imaginator."}},
+        {"id": "SKI_41", "gameIndex": 41, "tier": "silver", "name": {"en": "Not a Myth Anymore!"}, "description": {"en": "Get an Ultimate weapon and give it to an Imaginator."}},
+        {"id": "SKI_42", "gameIndex": 42, "tier": "gold", "name": {"en": "Fear the Gear!"}, "description": {"en": "Kit out an Imaginator with every piece of Ultimate gear."}}
+    ]
+}

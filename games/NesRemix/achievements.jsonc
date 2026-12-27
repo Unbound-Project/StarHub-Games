@@ -1,0 +1,47 @@
+// NES Remix achievements. The game has no achievement list, so these are
+// ours: for each of its 12 NES games and Remix I-III, every stage cleared and every stage with 3 stars (a
+// rainbow star counts). From the game itself (EUR, 0005000010146100, update v16):
+//   id         NESR_<n>: n = gameIndex
+//   gameIndex  2g + 1 (every stage cleared) and 2g + 2 (3 stars on every stage) for the game's game g, read
+//              from its stage records (see the plugin's NesRemixStages)
+//   name, description  ours, with the stage counts from the game's own stage list
+//   image      the game's own title screen (sys/layout/Parts.arc), one file shared by its two goals
+// Tiers are ours, spread like a PlayStation trophy list: every game cleared bronze, 3 stars silver, and 3
+// stars on Remix I-III gold.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "NESR_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Donkey Kong Cleared"}, "description": {"en": "Clear all 7 stages of Donkey Kong."}},
+        {"id": "NESR_02", "gameIndex": 2, "tier": "silver", "name": {"en": "Donkey Kong All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 7 stages of Donkey Kong."}, "picture": "NESR_01"},
+        {"id": "NESR_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Donkey Kong Jr. Cleared"}, "description": {"en": "Clear all 7 stages of Donkey Kong Jr.."}},
+        {"id": "NESR_04", "gameIndex": 4, "tier": "silver", "name": {"en": "Donkey Kong Jr. All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 7 stages of Donkey Kong Jr.."}, "picture": "NESR_03"},
+        {"id": "NESR_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Mario Bros. Cleared"}, "description": {"en": "Clear all 10 stages of Mario Bros.."}},
+        {"id": "NESR_06", "gameIndex": 6, "tier": "silver", "name": {"en": "Mario Bros. All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 10 stages of Mario Bros.."}, "picture": "NESR_05"},
+        {"id": "NESR_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Pinball Cleared"}, "description": {"en": "Clear all 6 stages of Pinball."}},
+        {"id": "NESR_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Pinball All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 6 stages of Pinball."}, "picture": "NESR_07"},
+        {"id": "NESR_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Golf Cleared"}, "description": {"en": "Clear all 7 stages of Golf."}},
+        {"id": "NESR_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Golf All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 7 stages of Golf."}, "picture": "NESR_09"},
+        {"id": "NESR_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Clu Clu Land Cleared"}, "description": {"en": "Clear all 8 stages of Clu Clu Land."}},
+        {"id": "NESR_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Clu Clu Land All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 8 stages of Clu Clu Land."}, "picture": "NESR_11"},
+        {"id": "NESR_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Excitebike Cleared"}, "description": {"en": "Clear all 10 stages of Excitebike."}},
+        {"id": "NESR_14", "gameIndex": 14, "tier": "silver", "name": {"en": "Excitebike All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 10 stages of Excitebike."}, "picture": "NESR_13"},
+        {"id": "NESR_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Balloon Fight Cleared"}, "description": {"en": "Clear all 13 stages of Balloon Fight."}},
+        {"id": "NESR_16", "gameIndex": 16, "tier": "silver", "name": {"en": "Balloon Fight All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 13 stages of Balloon Fight."}, "picture": "NESR_15"},
+        {"id": "NESR_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Ice Climber Cleared"}, "description": {"en": "Clear all 10 stages of Ice Climber."}},
+        {"id": "NESR_18", "gameIndex": 18, "tier": "silver", "name": {"en": "Ice Climber All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 10 stages of Ice Climber."}, "picture": "NESR_17"},
+        {"id": "NESR_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Wrecking Crew Cleared"}, "description": {"en": "Clear all 11 stages of Wrecking Crew."}},
+        {"id": "NESR_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Wrecking Crew All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 11 stages of Wrecking Crew."}, "picture": "NESR_19"},
+        {"id": "NESR_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Super Mario Bros. Cleared"}, "description": {"en": "Clear all 23 stages of Super Mario Bros.."}},
+        {"id": "NESR_22", "gameIndex": 22, "tier": "silver", "name": {"en": "Super Mario Bros. All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 23 stages of Super Mario Bros.."}, "picture": "NESR_21"},
+        {"id": "NESR_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "The Legend of Zelda Cleared"}, "description": {"en": "Clear all 17 stages of The Legend of Zelda."}},
+        {"id": "NESR_24", "gameIndex": 24, "tier": "silver", "name": {"en": "The Legend of Zelda All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 17 stages of The Legend of Zelda."}, "picture": "NESR_23"},
+        {"id": "NESR_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Remix I Cleared"}, "description": {"en": "Clear all 25 stages of Remix I."}},
+        {"id": "NESR_26", "gameIndex": 26, "tier": "gold", "name": {"en": "Remix I All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 25 stages of Remix I."}, "picture": "NESR_25"},
+        {"id": "NESR_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Remix II Cleared"}, "description": {"en": "Clear all 25 stages of Remix II."}},
+        {"id": "NESR_28", "gameIndex": 28, "tier": "gold", "name": {"en": "Remix II All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 25 stages of Remix II."}, "picture": "NESR_27"},
+        {"id": "NESR_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Remix III Cleared"}, "description": {"en": "Clear all 25 stages of Remix III."}},
+        {"id": "NESR_30", "gameIndex": 30, "tier": "gold", "name": {"en": "Remix III All Stars"}, "description": {"en": "Earn 3 stars (or a rainbow star) on all 25 stages of Remix III."}, "picture": "NESR_29"}
+    ]
+}

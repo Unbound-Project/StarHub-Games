@@ -1,0 +1,9 @@
+{
+    "name": "Just Dance 2019",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010217300", "region": "USA", "productCode": "WUP-P-HJDE"},
+            {"titleId": "0005000010217000", "region": "EUR", "productCode": "WUP-P-HJDP"}
+        ]
+    }
+}

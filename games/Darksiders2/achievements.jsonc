@@ -1,0 +1,64 @@
+// Darksiders II achievements.
+//
+// The game unlocks achievements by name, and its Wii U achievement code only keeps a list of them; the plugin
+// catches each name and matches it to the PlayStation trophy of the same name. "id" is DS2_<n> and "gameIndex" n,
+// n being the PlayStation 3 trophy number (1-49; 0, the platinum, is left out).
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1566-darksiders-ii), scaled to
+// 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "DS2_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Crow Carrion"}, "description": {"en": "Defeat the Crowfather."}},
+        {"id": "DS2_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Dust to Dust"}, "description": {"en": "Defeat the Guardian."}},
+        {"id": "DS2_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Clipped Wings"}, "description": {"en": "Defeat Archon."}},
+        {"id": "DS2_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "It's Not Over"}, "description": {"en": "Defeat Samael."}},
+        {"id": "DS2_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Soul Crushing"}, "description": {"en": "Defeat the Wailing Host."}},
+        {"id": "DS2_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "The Big Boss"}, "description": {"en": "Defeat Absalom."}},
+        {"id": "DS2_07", "gameIndex": 7, "tier": "silver", "name": {"en": "A Stroll In The Demonic Park"}, "description": {"en": "Finish the game on any difficulty."}},
+        {"id": "DS2_08", "gameIndex": 8, "tier": "gold", "name": {"en": "Four My Brother"}, "description": {"en": "Finish the game on Normal."}},
+        {"id": "DS2_09", "gameIndex": 9, "tier": "gold", "name": {"en": "A True Horseman"}, "description": {"en": "Finish the game on Apocalyptic."}},
+        {"id": "DS2_10", "gameIndex": 10, "tier": "silver", "name": {"en": "Pathfinder"}, "description": {"en": "Use Fast Travel for the first time."}},
+        {"id": "DS2_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "The Spectral Touch"}, "description": {"en": "Get Deathgrip."}},
+        {"id": "DS2_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "I Can Has Cake?"}, "description": {"en": "Get the Voidwalker."}},
+        {"id": "DS2_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Tearing Time A New One"}, "description": {"en": "Get the Phasewalker."}},
+        {"id": "DS2_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Looks Familiar"}, "description": {"en": "Get Redemption."}},
+        {"id": "DS2_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Death Will Tear Us Apart"}, "description": {"en": "Get the Soul Splitter."}},
+        {"id": "DS2_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "By Your Command"}, "description": {"en": "Get the Interdiction Stone."}},
+        {"id": "DS2_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "The Triple Lindy"}, "description": {"en": "Do 3 different high dives in the Foundry."}},
+        {"id": "DS2_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Fire of the Mountain"}, "description": {"en": "Complete Fire of the Mountain."}},
+        {"id": "DS2_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Tears of the Mountain"}, "description": {"en": "Complete Tears of the Mountain."}},
+        {"id": "DS2_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Gnomad"}, "description": {"en": "Complete GnoMAD."}},
+        {"id": "DS2_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "To Move a Mountain"}, "description": {"en": "Complete To Move a Mountain."}},
+        {"id": "DS2_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Heart of the Mountain"}, "description": {"en": "Complete Heart of the Mountain."}},
+        {"id": "DS2_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Tree of Life"}, "description": {"en": "Complete Tree of Life."}},
+        {"id": "DS2_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "The Lord of Bones"}, "description": {"en": "Complete The Lord of Bones."}},
+        {"id": "DS2_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "The Toll of Kings"}, "description": {"en": "Complete The Toll of Kings."}},
+        {"id": "DS2_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "The Court of Bones"}, "description": {"en": "Defeat Basileus."}},
+        {"id": "DS2_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "The Book of the Dead"}, "description": {"en": "Complete The Book of the Dead."}},
+        {"id": "DS2_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "City of the Dead"}, "description": {"en": "Complete City of the Dead."}},
+        {"id": "DS2_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "The Root Of Corruption"}, "description": {"en": "Open the Well of Souls."}},
+        {"id": "DS2_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "The Rod of Arafel"}, "description": {"en": "Complete The Rod of Arafel."}},
+        {"id": "DS2_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Diamond Geezertron"}, "description": {"en": "Unlock the last skill of either skill tree."}},
+        {"id": "DS2_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Mass Ruckus"}, "description": {"en": "Equip elite items in every slot."}},
+        {"id": "DS2_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Stains of Heresy"}, "description": {"en": "Complete Stains of Heresy."}},
+        {"id": "DS2_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "The Mad Queen"}, "description": {"en": "Complete The Mad Queen."}},
+        {"id": "DS2_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Lord of the Black Stone"}, "description": {"en": "Complete Lord of the Black Stone."}},
+        {"id": "DS2_36", "gameIndex": 36, "tier": "silver", "name": {"en": "The Secondary Adventure"}, "description": {"en": "Complete every secondary quest."}},
+        {"id": "DS2_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Grim Reaping"}, "description": {"en": "Unlock Reaper Form."}},
+        {"id": "DS2_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Bravo Old Chap"}, "description": {"en": "Defeat Wicked K."}},
+        {"id": "DS2_39", "gameIndex": 39, "tier": "silver", "name": {"en": "Respec Yourself"}, "description": {"en": "Respec your skills for the first time."}},
+        {"id": "DS2_40", "gameIndex": 40, "tier": "silver", "name": {"en": "Is There Anyone Else?"}, "description": {"en": "Complete The Crucible."}},
+        {"id": "DS2_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Like a Noss"}, "description": {"en": "Defeat the four creatures Thane names."}},
+        {"id": "DS2_42", "gameIndex": 42, "tier": "silver", "name": {"en": "Abracadabra"}, "description": {"en": "Open every Death Tomb."}},
+        {"id": "DS2_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Antiquing"}, "description": {"en": "Complete Lost Relics."}},
+        {"id": "DS2_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "I've Brought You A Gift"}, "description": {"en": "Defeat the Soul Arbiter."}},
+        {"id": "DS2_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Epic!"}, "description": {"en": "Get Death to level 30."}},
+        {"id": "DS2_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Feeding Time"}, "description": {"en": "Level up a possessed weapon for the first time."}},
+        {"id": "DS2_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Pay It Forward"}, "description": {"en": "Give an item to a friend."}},
+        {"id": "DS2_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "All You Can Eat Buffet"}, "description": {"en": "Complete Sticks and Stones."}},
+        {"id": "DS2_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Full Potential"}, "description": {"en": "Unlock every combat move and upgrade."}}
+    ]
+}

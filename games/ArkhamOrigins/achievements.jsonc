@@ -1,0 +1,59 @@
+// Batman: Arkham Origins achievements.
+//
+// "id" is BAO_<n>, n being the game's own achievement number (RGameInfo.EAchievementID in BmGame): the Wii U
+// game still passes it to OnlineSubsystem.PlayerInterface.UnlockAchievement, which the plugin hooks. The
+// numbers follow the PlayStation list ("gameIndex").
+//
+// Names, descriptions, tiers and images: PSNProfiles' trophies
+// (https://psnprofiles.com/trophies/2187-batman-arkham-origins), scaled to 128x128.
+//
+// Left out: the platinum, the multiplayer trophies (the Wii U game has no multiplayer) and Cold, Cold Heart
+// (never released on Wii U). The Initiation pair and the Deathstroke / Shiva trophies stay: the Wii U got both.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "BAO_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "City of Assassins"}, "description": {"en": "Identify Black Mask's assassins"}},
+        {"id": "BAO_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "One eye open"}, "description": {"en": "Defeat Deathstroke"}},
+        {"id": "BAO_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Nobody that matters"}, "description": {"en": "Who is the Joker?"}},
+        {"id": "BAO_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Everyone wears masks"}, "description": {"en": "Find the Black Mask"}},
+        {"id": "BAO_05", "gameIndex": 5, "tier": "silver", "name": {"en": "One Rule"}, "description": {"en": "Save a life"}},
+        {"id": "BAO_06", "gameIndex": 6, "tier": "gold", "name": {"en": "Perhaps sooner, Perhaps later"}, "description": {"en": "Defeat the Joker"}},
+        {"id": "BAO_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Shut Down"}, "description": {"en": "Shut down an entire Tower Network"}},
+        {"id": "BAO_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Counter-intelligence"}, "description": {"en": "Decipher one Extortion File"}},
+        {"id": "BAO_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Enigma Unravelled"}, "description": {"en": "Collect all Enigma items"}},
+        {"id": "BAO_10", "gameIndex": 10, "tier": "silver", "name": {"en": "First Riddler Trophy"}, "description": {"en": "Collect every collectible"}},
+        {"id": "BAO_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "One down, several to go"}, "description": {"en": "Complete a Most Wanted entry"}},
+        {"id": "BAO_12", "gameIndex": 12, "tier": "silver", "name": {"en": "The Innocent and the Predatory"}, "description": {"en": "Capture all of Black Mask's Assassins"}},
+        {"id": "BAO_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Shadow Vigilante"}, "description": {"en": "Master the Shadow Vigilante Dark Knight track"}},
+        {"id": "BAO_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Gotham Protector"}, "description": {"en": "Master the Gotham Protector Dark Knight track"}},
+        {"id": "BAO_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Worst Nightmare"}, "description": {"en": "Master the Worst Nightmare Dark Knight track"}},
+        {"id": "BAO_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "World's Greatest Detective"}, "description": {"en": "Master the World's Greatest Detective Dark Knight track"}},
+        {"id": "BAO_17", "gameIndex": 17, "tier": "silver", "name": {"en": "Legend of the Dark Knight"}, "description": {"en": "Complete all Dark Knight challenges"}},
+        {"id": "BAO_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Crime Scene Investigator"}, "description": {"en": "Complete all Casefiles"}},
+        {"id": "BAO_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Crime Fighter"}, "description": {"en": "Stop 20 Crime in Progress"}},
+        {"id": "BAO_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "Thanks, old friend"}, "description": {"en": "Hear everything Alfred has to say"}},
+        {"id": "BAO_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Personal Trainer"}, "description": {"en": "Obtain all the medals on Combat Training maps"}},
+        {"id": "BAO_22", "gameIndex": 22, "tier": "silver", "name": {"en": "Perfectionist"}, "description": {"en": "Obtain all the medals on Custom maps in Challenge mode"}},
+        {"id": "BAO_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "I've Got This"}, "description": {"en": "Acquire all upgrades"}},
+        {"id": "BAO_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Free Flow Fifty"}, "description": {"en": "Reach x50 Combo in the Main Story"}},
+        {"id": "BAO_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Anyone see that?"}, "description": {"en": "Complete a predator encounter without ever being spotted in the Main Story"}},
+        {"id": "BAO_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "What hit me?"}, "description": {"en": "Take down 100 enemies who didn't know you were there in the Main Story"}},
+        {"id": "BAO_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Silent Knight"}, "description": {"en": "Complete a predator encounter using only silent takedowns in the Main Story"}},
+        {"id": "BAO_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Point to Point"}, "description": {"en": "Glide across Bridge without touching ground"}},
+        {"id": "BAO_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Around the World"}, "description": {"en": "Use the Batwing to travel to all Fast Travel points"}},
+        {"id": "BAO_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Flawless Display"}, "description": {"en": "Successfully battle Shiva without taking any damage"}},
+        {"id": "BAO_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Point Counter-Point"}, "description": {"en": "Complete Deathstroke without failing a single counter"}},
+        {"id": "BAO_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "One of Each"}, "description": {"en": "Use every Freeflow Focus gadget in one combo"}},
+        {"id": "BAO_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Air Marathon"}, "description": {"en": "Glide 26 miles total in the Main Story"}},
+        {"id": "BAO_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Medalist"}, "description": {"en": "Obtain all medals on the original Ranked Maps in Challenge mode (as Batman)"}},
+        {"id": "BAO_35", "gameIndex": 35, "tier": "silver", "name": {"en": "Olympian"}, "description": {"en": "Obtain all medals on the original Campaign maps in Challenge mode (as Batman)"}},
+        {"id": "BAO_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Voice of the People"}, "description": {"en": "Scan 20 Anarky Tags in the Main Story"}},
+        {"id": "BAO_37", "gameIndex": 37, "tier": "silver", "name": {"en": "Clean Streets"}, "description": {"en": "Complete all Most Wanted missions"}},
+        {"id": "BAO_38", "gameIndex": 38, "tier": "silver", "name": {"en": "Give Them Something to Believe"}, "description": {"en": "Complete New Game Plus"}},
+        {"id": "BAO_39", "gameIndex": 39, "tier": "gold", "name": {"en": "I Am The Night"}, "description": {"en": "Finish I Am The Night Mode"}},
+        {"id": "BAO_53", "gameIndex": 53, "tier": "bronze", "name": {"en": "Bruce's Revenge"}, "description": {"en": "Obtain all 72 medals on the original Arkham Origins ranked maps (as Bruce Wayne)"}},
+        {"id": "BAO_54", "gameIndex": 54, "tier": "bronze", "name": {"en": "Campaign Ninja"}, "description": {"en": "Obtain all 108 medals on the original Arkham Origins campaigns (as Bruce Wayne)"}}
+    ]
+}

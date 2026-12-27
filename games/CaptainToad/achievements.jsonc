@@ -1,0 +1,38 @@
+// Captain Toad: Treasure Tracker achievements. The game has none of its
+// own, so these are our 23 goals, worked out from the game's per-course save records (EUR,
+// 0005000010180700, update v16):
+//   id         CTOAD_<n>: n = gameIndex
+//   gameIndex  the goal's number (see the plugin's CaptainToadProgress, which lists each goal's courses)
+//   name, description  ours; stage names from the game (StageName.msbt)
+//   image      the game's own layout textures (LayoutData/*.szs); white emblems on a dark disc
+// Tiers aren't in the game: they're ours, spread like a PlayStation trophy list (4 gold, 8 silver).
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "CTOAD_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Episode 1 Complete"}, "description": {"en": "Clear Wingo's Watchtower to finish Episode 1."}},
+        {"id": "CTOAD_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Episode 2 Complete"}, "description": {"en": "Clear Battle Tower Blitz to finish Episode 2."}, "picture": "CTOAD_01"},
+        {"id": "CTOAD_03", "gameIndex": 3, "tier": "gold", "name": {"en": "Episode 3 Complete"}, "description": {"en": "Clear Wingo's Whackdown to finish Episode 3."}, "picture": "CTOAD_01"},
+        {"id": "CTOAD_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "The King of Pyropuff Peak"}, "description": {"en": "Defeat Draggadon in The King of Pyropuff Peak."}},
+        {"id": "CTOAD_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Draggadon's Revenge"}, "description": {"en": "Defeat Draggadon again in Draggadon's Revenge."}, "picture": "CTOAD_04"},
+        {"id": "CTOAD_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Secret of the Golden Realm"}, "description": {"en": "Clear Secret of the Golden Realm."}, "picture": "CTOAD_04"},
+        {"id": "CTOAD_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Episode 1 Gems"}, "description": {"en": "Collect all 54 Super Gems in Episode 1."}},
+        {"id": "CTOAD_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Episode 2 Gems"}, "description": {"en": "Collect all 54 Super Gems in Episode 2."}, "picture": "CTOAD_07"},
+        {"id": "CTOAD_09", "gameIndex": 9, "tier": "silver", "name": {"en": "Episode 3 Gems"}, "description": {"en": "Collect all 84 Super Gems in Episode 3."}, "picture": "CTOAD_07"},
+        {"id": "CTOAD_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Episode 1 Challenges"}, "description": {"en": "Complete the bonus objective on all 18 Episode 1 courses."}},
+        {"id": "CTOAD_11", "gameIndex": 11, "tier": "silver", "name": {"en": "Episode 2 Challenges"}, "description": {"en": "Complete the bonus objective on all 18 Episode 2 courses."}, "picture": "CTOAD_10"},
+        {"id": "CTOAD_12", "gameIndex": 12, "tier": "silver", "name": {"en": "Episode 3 Challenges"}, "description": {"en": "Complete the bonus objective on all 28 Episode 3 courses."}, "picture": "CTOAD_10"},
+        {"id": "CTOAD_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Coins Galore"}, "description": {"en": "Clear Coins Galore, More Coins Galore and Even More Coins Galore."}},
+        {"id": "CTOAD_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Mummy-Me Maze"}, "description": {"en": "Clear Mummy-Me Maze."}},
+        {"id": "CTOAD_15", "gameIndex": 15, "tier": "silver", "name": {"en": "Mummy-Me Maze Returns"}, "description": {"en": "Clear Mummy-Me Maze Returns."}, "picture": "CTOAD_14"},
+        {"id": "CTOAD_16", "gameIndex": 16, "tier": "gold", "name": {"en": "Mummy-Me Maze Forever"}, "description": {"en": "Clear Mummy-Me Maze Forever in the Bonus episode."}, "picture": "CTOAD_14"},
+        {"id": "CTOAD_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Super Toad 3D World"}, "description": {"en": "Clear all four Super Mario 3D World courses in the Bonus episode."}},
+        {"id": "CTOAD_18", "gameIndex": 18, "tier": "silver", "name": {"en": "Toad Brigade, Move Out!"}, "description": {"en": "Clear all four Toad Brigade courses in the Bonus episode."}},
+        {"id": "CTOAD_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Mummy-Me Everywhere"}, "description": {"en": "Clear all three Mummy-Me courses in the Bonus episode."}, "picture": "CTOAD_14"},
+        {"id": "CTOAD_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Bonus Challenges"}, "description": {"en": "Complete the bonus objective on all 15 Bonus episode courses."}, "picture": "CTOAD_10"},
+        {"id": "CTOAD_21", "gameIndex": 21, "tier": "silver", "name": {"en": "Bonus Episode Complete"}, "description": {"en": "Clear every course in the Bonus episode."}},
+        {"id": "CTOAD_22", "gameIndex": 22, "tier": "gold", "name": {"en": "Gem Collector"}, "description": {"en": "Collect all 192 Super Gems in Episodes 1 to 3."}, "picture": "CTOAD_07"},
+        {"id": "CTOAD_23", "gameIndex": 23, "tier": "gold", "name": {"en": "Objective Complete"}, "description": {"en": "Complete the bonus objective on all 79 courses that have one."}, "picture": "CTOAD_10"}
+    ]
+}

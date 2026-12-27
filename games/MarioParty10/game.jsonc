@@ -1,0 +1,10 @@
+{
+    "name": "Mario Party 10",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010162D00", "region": "USA", "productCode": "WUP-P-ABAE"},
+            {"titleId": "0005000010162E00", "region": "EUR", "productCode": "WUP-P-ABAP"},
+            {"titleId": "0005000010161F00", "region": "JPN", "productCode": "WUP-P-ABAJ"}
+        ]
+    }
+}

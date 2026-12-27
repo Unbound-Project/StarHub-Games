@@ -1,0 +1,58 @@
+// Injustice: Gods Among Us achievements.
+//
+// The game still awards its trophies by number to NetherRealm's trophy system, whose Wii U part is an
+// unimplemented placeholder; the plugin catches the call. "id" is INJ_<n> and "gameIndex" n, n being the
+// PlayStation 3 trophy number (1-50; 0, the platinum, is left out). The 8 trophies that need online matchmaking
+// (14-21: online, ranked, King of the Hill and Survivor matches) are left out.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1921-injustice-gods-among-us),
+// scaled to 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "never",
+    "achievements": [
+        {"id": "INJ_01", "gameIndex": 1, "tier": "silver", "name": {"en": "Top Rung"}, "description": {"en": "Complete Classic Battle with every character."}},
+        {"id": "INJ_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Rise to the Top"}, "description": {"en": "Complete Classic Battle with any character."}},
+        {"id": "INJ_03", "gameIndex": 3, "tier": "silver", "name": {"en": "Ultimate Battler"}, "description": {"en": "Complete Battle Mode."}},
+        {"id": "INJ_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "Throwdown!"}, "description": {"en": "Do 8 throws and win a multiplayer match."}},
+        {"id": "INJ_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Groundbreaking"}, "description": {"en": "Use every interactable and win a multiplayer match."}},
+        {"id": "INJ_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Go Sit in the Corner"}, "description": {"en": "Win a multiplayer match by time-out."}},
+        {"id": "INJ_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "I Conquered All"}, "description": {"en": "Beat every S.T.A.R. Lab mission (not counting DLC)."}},
+        {"id": "INJ_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Mini-Master"}, "description": {"en": "Win every Story Mode minigame."}},
+        {"id": "INJ_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Statistical Advantage"}, "description": {"en": "Look at your Hero Card."}},
+        {"id": "INJ_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Sidekick"}, "description": {"en": "Reach level 10."}},
+        {"id": "INJ_11", "gameIndex": 11, "tier": "gold", "name": {"en": "The Hero We Deserve"}, "description": {"en": "Reach level 100."}},
+        {"id": "INJ_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Almost There"}, "description": {"en": "Complete 50% of Story Mode."}},
+        {"id": "INJ_13", "gameIndex": 13, "tier": "silver", "name": {"en": "Justice for All"}, "description": {"en": "Complete 100% of Story Mode."}},
+        {"id": "INJ_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "Buddy System"}, "description": {"en": "Enter Online Practice with someone from your friends list."}},
+        {"id": "INJ_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Practice Makes Perfect"}, "description": {"en": "Enter Practice mode."}},
+        {"id": "INJ_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Learning is Fun"}, "description": {"en": "Complete the Tutorial."}},
+        {"id": "INJ_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "It Has Begun"}, "description": {"en": "Complete a S.T.A.R. Lab mission."}},
+        {"id": "INJ_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Overachiever"}, "description": {"en": "Get 3 stars on a S.T.A.R. Lab mission."}},
+        {"id": "INJ_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "All Star"}, "description": {"en": "Earn 100 stars in S.T.A.R. Lab mode."}},
+        {"id": "INJ_28", "gameIndex": 28, "tier": "gold", "name": {"en": "World's Finest"}, "description": {"en": "Get 3 stars on every S.T.A.R. Lab mission."}},
+        {"id": "INJ_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Heavy Hitter"}, "description": {"en": "Land a 10-hit combo with every character."}},
+        {"id": "INJ_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Unstoppable Force"}, "description": {"en": "Win a Clash with any character."}},
+        {"id": "INJ_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Wrecking Ball"}, "description": {"en": "Knock an opponent through a transition."}},
+        {"id": "INJ_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Around The World"}, "description": {"en": "Knock an opponent through every transition in every stage."}},
+        {"id": "INJ_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "FINISHED"}, "description": {"en": "Win a match with any character's super move."}},
+        {"id": "INJ_34", "gameIndex": 34, "tier": "silver", "name": {"en": "Superhuman!"}, "description": {"en": "Perform every character's super move."}},
+        {"id": "INJ_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Metahuman"}, "description": {"en": "Perform every special move of every character."}},
+        {"id": "INJ_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Feel the Burn!"}, "description": {"en": "Perform every Meter Burn special move of every character."}},
+        {"id": "INJ_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "True Marksman"}, "description": {"en": "Win a match as Green Arrow using only arrows."}},
+        {"id": "INJ_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "The Caped Crusader"}, "description": {"en": "Win as Batman using every special move and his super move."}},
+        {"id": "INJ_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Around and Around We Go"}, "description": {"en": "Use every stage interaction once."}},
+        {"id": "INJ_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Arkham City Lockdown"}, "description": {"en": "Defeat every villain as Batman."}},
+        {"id": "INJ_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Only a Real Master"}, "description": {"en": "Win from 10% health or less."}},
+        {"id": "INJ_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Perfect Aim"}, "description": {"en": "Win as Deathstroke without missing a shot (at least 12 shots)."}},
+        {"id": "INJ_43", "gameIndex": 43, "tier": "silver", "name": {"en": "Tourist"}, "description": {"en": "Send an opponent through all three Metropolis transitions in one fight."}},
+        {"id": "INJ_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Cosplay"}, "description": {"en": "Unlock a costume in the Archives."}},
+        {"id": "INJ_45", "gameIndex": 45, "tier": "silver", "name": {"en": "Gonna Need More Closet Space"}, "description": {"en": "Unlock every costume in the Archives."}},
+        {"id": "INJ_46", "gameIndex": 46, "tier": "silver", "name": {"en": "Hoarder"}, "description": {"en": "Unlock everything in the Archives."}},
+        {"id": "INJ_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "I Can Back it Up"}, "description": {"en": "Equip a new background image."}},
+        {"id": "INJ_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Iconic Representation"}, "description": {"en": "Equip a new icon."}},
+        {"id": "INJ_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Looking Good!"}, "description": {"en": "Equip a new character portrait."}},
+        {"id": "INJ_50", "gameIndex": 50, "tier": "silver", "name": {"en": "Bull in a China Shop"}, "description": {"en": "Cause maximum damage in every arena (not in Practice mode)."}}
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Scribblenauts Unlimited",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010B200", "region": "USA", "productCode": "WUP-P-ASCE"},
+            {"titleId": "000500001010F900", "region": "EUR", "productCode": "WUP-P-ASCP"},
+            {"titleId": "0005000010111E00", "region": "EUR", "productCode": "WUP-P-ASCX", "notes": "Australian release"}
+        ]
+    }
+}

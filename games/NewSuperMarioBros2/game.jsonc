@@ -1,0 +1,13 @@
+{
+    "name": "New Super Mario Bros. 2",
+    "3ds": {
+        "releases": [
+            {"titleId": "000400000007AE00", "region": "USA", "productCode": "CTR-P-ABEE"},
+            {"titleId": "000400000007AD00", "region": "JPN", "productCode": "CTR-P-ABEJ"},
+            {"titleId": "000400000007AF00", "region": "EUR", "productCode": "CTR-P-ABEP"},
+            {"titleId": "0004000000137D00", "region": "JPN", "productCode": "CTR-P-BMAJ", "notes": "Gold Edition", "shifts": ["0x005E1E88 0x005E1E88 +0x1000", "0x005E6130 0x005E6288 +0x1028", "0x005E8AC8 0x005E8AC8 +0x1030", "0x005EC298 0x005EE868 +0x1070"]},
+            {"titleId": "0004000000137E00", "region": "USA", "productCode": "CTR-P-BMAE", "notes": "Gold Edition", "shifts": ["0x005E1E88 0x005E1E88 +0x1000", "0x005E6130 0x005E6288 +0x1028", "0x005E8AC8 0x005E8AC8 +0x1030", "0x005EC298 0x005EE868 +0x1070"]},
+            {"titleId": "0004000000137F00", "region": "EUR", "productCode": "CTR-P-BMAP", "notes": "Special Edition", "shifts": ["0x005E1E88 0x005E1E88 +0x1000", "0x005E6130 0x005E6288 +0x1028", "0x005E8AC8 0x005E8AC8 +0x1030", "0x005EC298 0x005EE868 +0x1070"]}
+        ]
+    }
+}

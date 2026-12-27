@@ -1,0 +1,10 @@
+{
+    "name": "Need for Speed Most Wanted U",
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010128800", "region": "USA", "productCode": "WUP-P-ANSE"},
+            {"titleId": "0005000010128400", "region": "EUR", "productCode": "WUP-P-ANSP"},
+            {"titleId": "000500001012B700", "region": "JPN", "productCode": "WUP-P-ANSJ"}
+        ]
+    }
+}
