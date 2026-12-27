@@ -1,0 +1,74 @@
+# StarHub Games
+
+The games, achievement lists and artwork that StarPad (Wii U), the 3DS Achievements app and StarHub share. One folder
+per game, and nothing here is code you need to understand to add one.
+
+**This is a draft.** Neither app reads it yet.
+
+```
+games/
+  ResidentEvilRevelations/
+    game.jsonc              its name, and its title IDs on each console
+    achievements.jsonc      one list for both consoles
+    conditions_3ds.txt      3DS only: what unlocks each achievement
+    icon_wiiu.png           icon_3ds.png
+    banner_wiiu.png         banner_3ds.png
+    achievements/
+      REREV_01_wiiu.png     REREV_01_3ds.png
+template/                   copy this to add a game
+tools/                      checks the folders and makes each app's files
+```
+
+`_wiiu` and `_3ds` say which console **shows** a picture, not which one the game is for. Both apps show each other's
+games, so every picture is here at both sizes.
+
+To add or fix a game, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Games on both consoles
+
+They have one folder, one list and one progress. An achievement has the same ID on both, so unlocking it on either
+counts once. One that only exists on a single console says so with `"platforms"`.
+
+## Building
+
+```
+pip install -r requirements.txt
+python tools/check.py       every mistake, and every picture still needed
+python tools/build.py       makes out/: StarPad's, the 3DS app's and StarHub's files, and an index of them
+python -m unittest discover -s tests
+```
+
+GitHub runs the check, the build and the tests on every change, and sends the finished 3DS games to the `3ds` branch.
+
+`games/` is what people edit. `out/` is made from it, and is never edited or committed:
+
+```
+games/MarioKart7/   becomes   out/3ds/achievements/games/0004000000030800/    the game (USA)
+                              out/3ds/achievements/games/0004000000030700/    Europe, points to USA
+                              out/3ds/achievements/games/0004000000030600/    Japan, points to USA
+```
+
+## The 3DS app's folders
+
+The 3DS app opens a game's folder by its title ID, so `out/3ds` is laid out that way. The names in `games/` never reach a
+3DS.
+
+The app downloads its games from the `3ds` branch, which holds only the finished files, in
+`achievements/games/<TitleID>/`. GitHub remakes the branch after every change to `main` that passes the check, so nothing
+has to be converted on a 3DS and nobody has to run anything.
+
+- **A change merged into `main` reaches 3DS players straight away.** To undo one, revert it on `main`.
+- Never edit the `3ds` branch. The next change to `main` replaces it.
+- The branch always has a single commit, so old pictures don't make the repository bigger.
+- The app has this repository's owner and name, and the branch's name, built in. Don't change them once it is released.
+- Only games that can be earned on 3DS are sent. The others' pictures wait in `out/3ds/for_later` until the app can show
+  them.
+
+A Wii U game also needs support in the Wii U plugin before anything in it can be unlocked. A 3DS game doesn't need any
+code: its `conditions_3ds.txt` is enough.
+
+## Credits
+
+Mario Kart 7's list, conditions and pictures are from the
+[3DS Achievements app](https://github.com/LiamTrader43/3ds-Achievements) (GPL-3.0). Artwork belongs to each game's
+publisher.

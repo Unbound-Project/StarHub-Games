@@ -1,0 +1,10 @@
+{
+    "name": "Mass Effect 3 Special Edition",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001010DC00", "region": "USA", "productCode": "WUP-P-AMEE"},
+            {"titleId": "000500001010F500", "region": "EUR", "productCode": "WUP-P-AMEP"},
+            {"titleId": "0005000010113000", "region": "JPN", "productCode": "WUP-P-AMEJ"}
+        ]
+    }
+}

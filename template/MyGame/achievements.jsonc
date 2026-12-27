@@ -1,0 +1,16 @@
+// Say here where the names, descriptions and pictures came from.
+//
+//   id           yours to choose, once: up to 31 letters, digits, _ or -, starting with something short for the game so
+//                that no other game has the same. Never change it later: players' unlocks are saved under it.
+//   tier         bronze (5 points), silver (10) or gold (25)
+//   platforms    leave out if it can be earned on every console the game is on
+//   gameIndex    Wii U only, optional: the number the Wii U plugin knows it by
+//   points       optional: other points in the 3DS app
+//   picture      optional: the ID of another achievement here whose pictures it shares
+{
+    "achievements": [
+        {"id": "MYGAME_FIRST_WIN", "gameIndex": 1, "tier": "bronze", "name": {"en": "First Win"}, "description": {"en": "Win a race."}},
+        {"id": "MYGAME_TOUCH_PRO", "gameIndex": 2, "tier": "silver", "name": {"en": "Touch Pro"}, "description": {"en": "Win a race with the GamePad."}, "platforms": ["wiiu"]},
+        {"id": "MYGAME_STREETPASS", "tier": "gold", "name": {"en": "Passing By"}, "description": {"en": "Race someone met through StreetPass."}, "platforms": ["3ds"], "picture": "MYGAME_FIRST_WIN"}
+    ]
+}

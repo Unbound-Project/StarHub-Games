@@ -1,0 +1,17 @@
+{
+    "name": "Resident Evil Revelations",
+    "wiiu": {
+        "releases": [
+            {"titleId": "000500001012CF00", "region": "USA", "productCode": "WUP-P-ABHE"},
+            {"titleId": "000500001012B400", "region": "EUR", "productCode": "WUP-P-ABHP"},
+            {"titleId": "0005000010113100", "region": "JPN", "productCode": "WUP-P-ABHJ", "notes": "BIOHAZARD REVELATIONS Unveiled Edition"}
+        ]
+    },
+    "3ds": {
+        "releases": [
+            {"titleId": "0004000000060200", "region": "USA", "productCode": "CTR-P-ABRE"},
+            {"titleId": "000400000005EE00", "region": "EUR", "productCode": "CTR-P-ABRP"},
+            {"titleId": "0004000000053B00", "region": "JPN", "productCode": "CTR-P-ABRJ"}
+        ]
+    }
+}

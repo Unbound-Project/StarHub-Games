@@ -1,0 +1,216 @@
+"""Tests of the tools, on the template and on small made-up games."""
+import contextlib
+import io
+import json
+import os
+import shutil
+import struct
+import sys
+import tempfile
+import unittest
+
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import build
+import check
+import make_3ds_images
+import repo
+
+TEMPLATE = os.path.join(ROOT, 'template', 'MyGame')
+
+
+class WithGame(unittest.TestCase):
+    """Each test gets its own copy of the template, with every _wiiu picture."""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.root)
+        self.path = os.path.join(self.root, 'MyGame')
+        shutil.copytree(TEMPLATE, self.path)
+        os.makedirs(os.path.join(self.path, 'achievements'), exist_ok=True)
+        self.save('icon_wiiu.png', (128, 128), 'red')
+        self.save('banner_wiiu.png', (1280, 720), 'green')
+        self.save('achievements/MYGAME_FIRST_WIN_wiiu.png', (128, 128), 'blue')
+        self.save('achievements/MYGAME_TOUCH_PRO_wiiu.png', (128, 128), (0, 0, 0, 0))
+
+    def save(self, name, size, colour):
+        Image.new('RGBA', size, colour).save(os.path.join(self.path, name))
+
+    def edit(self, name, old, new):
+        path = os.path.join(self.path, name)
+        with open(path, encoding='utf-8') as file:
+            text = file.read()
+        self.assertIn(old, text)
+        with open(path, 'w', encoding='utf-8', newline='\n') as file:
+            file.write(text.replace(old, new))
+
+    def mistakes(self):
+        return ' / '.join(check.check_game(self.path)[1])
+
+
+class Reading(unittest.TestCase):
+    def test_comments_and_trailing_commas(self):
+        text = '{"a": "// kept, ]", /* gone */ "b": [1, 2,\n // [3], ]\n], // end\n}'
+        self.assertEqual(json.loads(repo.strip_comments(text)), {'a': '// kept, ]', 'b': [1, 2]})
+
+    def test_quotes_inside_text(self):
+        self.assertEqual(json.loads(repo.strip_comments(r'{"a": "say \"// hi\",}"}')), {'a': 'say "// hi",}'})
+
+
+class Checking(WithGame):
+    def test_the_template_passes(self):
+        self.assertEqual(self.mistakes(), '')
+
+    def test_missing_pictures_are_not_mistakes(self):
+        os.remove(os.path.join(self.path, 'icon_wiiu.png'))
+        _, errors, missing = check.check_game(self.path)
+        self.assertEqual(errors, [])
+        self.assertIn('icon_wiiu.png (128x128)', missing)
+
+    def test_wrong_size(self):
+        self.save('icon_wiiu.png', (64, 64), 'red')
+        self.assertIn('icon_wiiu.png is 64x64, not 128x128', self.mistakes())
+
+    def test_long_id(self):
+        self.edit('achievements.jsonc', '"id": "MYGAME_TOUCH_PRO"', '"id": "%s"' % ('A' * 32))
+        self.assertIn('1-31', self.mistakes())
+
+    def test_repeated_id(self):
+        self.edit('achievements.jsonc', '"id": "MYGAME_TOUCH_PRO"', '"id": "mygame_first_win"')
+        self.assertIn('used twice', self.mistakes())
+
+    def test_unknown_tier(self):
+        self.edit('achievements.jsonc', '"tier": "gold"', '"tier": "platinum"')
+        self.assertIn('"tier" must be', self.mistakes())
+
+    def test_3ds_achievement_without_a_condition(self):
+        self.edit('conditions_3ds.txt', 'MYGAME_STREETPASS rc:0xH1618fd9c=2', '')
+        self.assertIn('no 3DS condition for: MYGAME_STREETPASS', self.mistakes())
+
+    def test_condition_for_a_wii_u_achievement(self):
+        self.edit('conditions_3ds.txt', 'MYGAME_STREETPASS rc', 'MYGAME_TOUCH_PRO rc:0xH0=1\nMYGAME_STREETPASS rc')
+        self.assertIn('not earned on 3DS: MYGAME_TOUCH_PRO', self.mistakes())
+
+    def test_name_left_in_a_condition(self):
+        self.edit('conditions_3ds.txt', '0x0812AC10 4 1', '0x0812AC10 4 1 First Win | Win a race.')
+        self.assertIn('go in achievements.jsonc', self.mistakes())
+
+    def test_unused_file(self):
+        self.save('achievements/OLD_wiiu.png', (128, 128), 'red')
+        self.assertIn('achievements/OLD_wiiu.png', self.mistakes())
+
+    def test_locked_trophy_alone(self):
+        self.save(repo.TROPHY_LOCKED, (48, 48), 'red')
+        self.assertIn('needs trophy_3ds.png', self.mistakes())
+
+    def test_broken_json_names_the_file(self):
+        self.edit('game.jsonc', '"name"', 'name')
+        self.assertIn('game.jsonc is not valid JSON', self.mistakes())
+
+    def test_same_id_in_two_games(self):
+        other = os.path.join(self.root, 'Other')
+        shutil.copytree(self.path, other)
+        errors = check.check_together([repo.Game(self.path), repo.Game(other)])
+        self.assertTrue(any('MYGAME_FIRST_WIN' in e for e in errors))
+        self.assertTrue(any('0005000010000000' in e for e in errors))
+
+
+class Shrinking(WithGame):
+    def test_sizes_and_transparency(self):
+        game = repo.Game(self.path)
+        self.assertEqual(len(make_3ds_images.make(game)), 4)
+        self.assertEqual(self.mistakes(), '')
+        with Image.open(game.picture(game.achievements[1], '3ds')) as image:
+            self.assertEqual(image.getpixel((24, 24))[3], 0)
+
+    def test_hand_drawn_ones_are_kept(self):
+        self.save('icon_3ds.png', (48, 48), 'white')
+        game = repo.Game(self.path)
+        make_3ds_images.make(game)
+        with Image.open(game.icon('3ds')) as image:
+            self.assertEqual(image.convert('RGB').getpixel((0, 0)), (255, 255, 255))
+
+
+class Building(WithGame):
+    def setUp(self):
+        super().setUp()
+        self.game = repo.Game(self.path)
+        make_3ds_images.make(self.game)
+        self.out = os.path.join(self.root, 'out')
+        build.build([self.game], self.out)
+
+    def read(self, *parts):
+        with open(os.path.join(self.out, *parts), 'rb') as file:
+            return file.read()
+
+    def test_definitions(self):
+        text = self.read('3ds', 'achievements', 'games', '0004000000000000', 'definitions.txt').decode()
+        self.assertIn('@title My Game\n', text)
+        self.assertIn('MYGAME_FIRST_WIN 0x0812AC10 4 1 First Win | Win a race. | 5\n', text)
+        self.assertIn('MYGAME_STREETPASS rc:0xH1618fd9c=2 Passing By | Race someone met through StreetPass. | 25\n', text)
+        self.assertNotIn('TOUCH_PRO', text)
+
+    def test_other_region(self):
+        text = self.read('3ds', 'achievements', 'games', '0004000000000100', 'version.txt').decode()
+        self.assertIn('game 0004000000000000\nshift 0x08000000 0x08010000 +0x40\n', text)
+
+    def test_icons(self):
+        data = self.read('3ds', 'achievements', 'games', '0004000000000000', 'icons.bin')
+        self.assertEqual(struct.unpack_from('<4sHH', data), (b'A3IC', 1, 3))
+        first, touch, street = (struct.unpack_from('<I', data, 8 + 40 * i + 32)[0] for i in range(3))
+        self.assertEqual(first, street)                                 # a shared picture is stored once
+        self.assertEqual(struct.unpack_from('<H', data, first)[0], 0x001F)
+        self.assertEqual(struct.unpack_from('<H', data, touch)[0], 0)    # see-through
+        self.assertEqual(len(data), 8 + 3 * 40 + 2 * 4608)
+
+    def test_other_3ds_files(self):
+        hero = self.read('3ds', 'achievements', 'games', '0004000000000000', 'hero.bin')
+        self.assertEqual((len(hero), hero[:3]), (432 * 240 * 3, bytes((0, 128, 0))))
+        smdh = self.read('3ds', 'achievements', 'games', '0004000000000000', 'title.smdh')
+        self.assertEqual((len(smdh), smdh[:4]), (0x36C0, b'SMDH'))
+        self.assertTrue(smdh[8:].startswith('My Game\0'.encode('utf-16-le')))
+
+    def test_trophy(self):
+        folder = ('3ds', 'achievements', 'games', '0004000000000000')
+        self.assertFalse(os.path.exists(os.path.join(self.out, *folder, 'trophy.bin')))
+        self.save(repo.TROPHY, (48, 48), (0, 0, 255, 255))
+        build.build([self.game], self.out)
+        data = self.read(*folder, 'trophy.bin')
+        self.assertEqual((len(data), struct.unpack_from('<H', data)[0]), (9216, 0x001F))
+        grey = 29 * 45 // 100                                       # blue as grey, dimmed
+        self.assertEqual(struct.unpack_from('<H', data, 4608)[0], grey >> 3 << 11 | grey >> 2 << 5 | grey >> 3)
+        self.save(repo.TROPHY_LOCKED, (48, 48), (0, 0, 0, 0))
+        build.build([self.game], self.out)
+        self.assertEqual(self.read(*folder, 'trophy.bin')[4608:], bytes(4608))
+
+    def test_only_games_earned_on_3ds_go_to_its_app(self):
+        os.remove(os.path.join(self.path, repo.CONDITIONS))
+        game = repo.Game(self.path)
+        for a in game.achievements:
+            a['platforms'] = ['wiiu']
+        build.build([game], self.out)
+        self.assertEqual(sorted(os.listdir(os.path.join(self.out, '3ds'))), ['for_later'])
+        self.assertEqual(sorted(os.listdir(os.path.join(self.out, '3ds', 'for_later', 'games', '0004000000000000'))),
+                         ['hero.bin', 'icons.bin', 'title.smdh'])
+
+    def test_starpad_list(self):
+        data = json.loads(self.read('wiiu', 'games', 'MyGame', 'achievements.jsonc'))
+        self.assertEqual([a['image'] for a in data['achievements']],
+                         ['images/MYGAME_FIRST_WIN.png', 'images/MYGAME_TOUCH_PRO.png', 'images/MYGAME_FIRST_WIN.png'])
+
+    def test_tiers(self):
+        self.assertEqual(json.loads(self.read('starhub', 'tiers.json')), {
+            'version': 1, 'wiiu': {'MYGAME_FIRST_WIN': 'bronze', 'MYGAME_TOUCH_PRO': 'silver'},
+            '3ds': {'MYGAME_FIRST_WIN': 'bronze', 'MYGAME_STREETPASS': 'gold'}})
+
+    def test_leaves_other_folders_alone(self):
+        os.remove(os.path.join(self.out, 'index.json'))
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+            build.build([self.game], self.out)
+        self.assertTrue(os.path.exists(os.path.join(self.out, 'starhub', 'tiers.json')))
+
+
+if __name__ == '__main__':
+    unittest.main()

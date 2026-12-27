@@ -1,0 +1,10 @@
+{
+    "name": "Mario Kart 7",
+    "3ds": {
+        "releases": [
+            {"titleId": "0004000000030800", "region": "USA", "productCode": "CTR-P-AMKE"},
+            {"titleId": "0004000000030600", "region": "JPN", "productCode": "CTR-P-AMKJ"},
+            {"titleId": "0004000000030700", "region": "EUR", "productCode": "CTR-P-AMKP"}
+        ]
+    }
+}

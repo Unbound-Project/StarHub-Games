@@ -1,0 +1,19 @@
+// Copy the MyGame folder into games/, name it after the game (letters and digits only), then change everything here.
+{
+    "name": "My Game",
+    // Keep only the consoles the game came out on. Title IDs are 16 characters, in capitals.
+    "wiiu": {
+        "releases": [
+            {"titleId": "0005000010000000", "region": "USA", "productCode": "WUP-P-XXXE"},
+            {"titleId": "0005000010000100", "region": "EUR", "productCode": "WUP-P-XXXP"}
+        ]
+    },
+    // The first 3DS release is the one conditions_3ds.txt is written for. Another can move its addresses with
+    // "shifts": from, to, and how far, as in the 3DS app's version.txt.
+    "3ds": {
+        "releases": [
+            {"titleId": "0004000000000000", "region": "USA", "productCode": "CTR-P-XXXE"},
+            {"titleId": "0004000000000100", "region": "EUR", "productCode": "CTR-P-XXXP", "shifts": ["0x08000000 0x08010000 +0x40"]}
+        ]
+    }
+}

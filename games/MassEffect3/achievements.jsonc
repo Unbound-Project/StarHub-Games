@@ -1,0 +1,66 @@
+// Mass Effect 3 Special Edition achievements, built into the Achievement Centre.
+//
+// The game keeps BioWare's accomplishments: when one is completed it shows its own "unlocked" notice, and the
+// first 50 accomplishments carry their PlayStation trophy's number; the plugin catches the notice. "id" is ME3_<n>
+// and "gameIndex" n, n being the PlayStation 3 trophy number (1-50; 0, the platinum, is left out). The DLC
+// trophies (From Ashes, Leviathan, Omega, Citadel) aren't accomplishments in the Wii U game and aren't listed.
+//
+// Names, tiers and images: PSNProfiles' trophies (https://psnprofiles.com/trophies/1292-mass-effect-3), scaled to
+// 128x128; descriptions are the trophies' requirements in our words.
+//
+// Text is keyed by language ("en" for now), so other languages can be added beside it.
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "ME3_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "Driven"}, "description": {"en": "Return to active duty."}},
+        {"id": "ME3_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Bringer of War"}, "description": {"en": "Chase down an assassin."}},
+        {"id": "ME3_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "Mobilizer"}, "description": {"en": "Bring a veteran officer on board."}},
+        {"id": "ME3_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "World Shaker"}, "description": {"en": "Destroy an Atlas dropped from orbit."}},
+        {"id": "ME3_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "Pathfinder"}, "description": {"en": "Explore a lost city."}},
+        {"id": "ME3_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "Tunnel Rat"}, "description": {"en": "Survive the swarm."}},
+        {"id": "ME3_07", "gameIndex": 7, "tier": "bronze", "name": {"en": "Party Crasher"}, "description": {"en": "Sabotage a dreadnought."}},
+        {"id": "ME3_08", "gameIndex": 8, "tier": "bronze", "name": {"en": "Hard Target"}, "description": {"en": "Call in an orbital strike."}},
+        {"id": "ME3_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "Saboteur"}, "description": {"en": "Take out a group of fighter squadrons."}},
+        {"id": "ME3_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Arbiter"}, "description": {"en": "Settle a political stand-off."}},
+        {"id": "ME3_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Last Witness"}, "description": {"en": "Recover ancient technology."}},
+        {"id": "ME3_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Executioner"}, "description": {"en": "Beat an old enemy."}},
+        {"id": "ME3_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Well Connected"}, "description": {"en": "Send a warning across the galaxy."}},
+        {"id": "ME3_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "Fact Finder"}, "description": {"en": "Uncover the monstrous origin of an enemy."}},
+        {"id": "ME3_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Liberator"}, "description": {"en": "Stop a Cerberus kidnapping."}},
+        {"id": "ME3_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "Problem Solver"}, "description": {"en": "Evacuate a science facility."}},
+        {"id": "ME3_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Patriot"}, "description": {"en": "Launch the final assault."}},
+        {"id": "ME3_18", "gameIndex": 18, "tier": "silver", "name": {"en": "Legend"}, "description": {"en": "Finish the campaign."}},
+        {"id": "ME3_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Shopaholic"}, "description": {"en": "Visit a store in the campaign."}},
+        {"id": "ME3_20", "gameIndex": 20, "tier": "silver", "name": {"en": "Master and Commander"}, "description": {"en": "Bring most of your Galaxy at War assets to the final battle."}},
+        {"id": "ME3_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Lost and Found"}, "description": {"en": "Send 10 probes to recover people or resources in Reaper territory."}},
+        {"id": "ME3_22", "gameIndex": 22, "tier": "silver", "name": {"en": "Long Service Medal"}, "description": {"en": "Finish the game twice, or once with a Mass Effect 2 import."}},
+        {"id": "ME3_23", "gameIndex": 23, "tier": "gold", "name": {"en": "Insanity"}, "description": {"en": "Finish the game on Insanity without lowering the difficulty after leaving Earth."}},
+        {"id": "ME3_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "A Personal Touch"}, "description": {"en": "Modify a weapon."}},
+        {"id": "ME3_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "Paramour"}, "description": {"en": "Start or rekindle a romance."}},
+        {"id": "ME3_26", "gameIndex": 26, "tier": "silver", "name": {"en": "Combined Arms"}, "description": {"en": "Pull off 50 biotic combos or tech bursts in any mix."}},
+        {"id": "ME3_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Focused"}, "description": {"en": "Evolve any power to rank 6."}},
+        {"id": "ME3_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "Recruit"}, "description": {"en": "Kill 250 enemies."}},
+        {"id": "ME3_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Soldier"}, "description": {"en": "Kill 1,000 enemies."}},
+        {"id": "ME3_30", "gameIndex": 30, "tier": "silver", "name": {"en": "Veteran"}, "description": {"en": "Kill 5,000 enemies."}},
+        {"id": "ME3_31", "gameIndex": 31, "tier": "bronze", "name": {"en": "Bruiser"}, "description": {"en": "Kill 100 enemies with melee attacks."}},
+        {"id": "ME3_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "Untouchable"}, "description": {"en": "Escape a Reaper on the galaxy map."}},
+        {"id": "ME3_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Defender"}, "description": {"en": "Reach full readiness in every theatre of war."}},
+        {"id": "ME3_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Overload Specialist"}, "description": {"en": "Overload the shields of 100 enemies."}},
+        {"id": "ME3_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Sky High"}, "description": {"en": "Lift 100 enemies off the ground with powers."}},
+        {"id": "ME3_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Pyromaniac"}, "description": {"en": "Set 100 enemies on fire with powers."}},
+        {"id": "ME3_37", "gameIndex": 37, "tier": "bronze", "name": {"en": "Eye of the Hurricane"}, "description": {"en": "Kill a Brute while it charges at you."}},
+        {"id": "ME3_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "Mail Slot"}, "description": {"en": "Kill 10 Guardians with headshots from the front while their shields are up."}},
+        {"id": "ME3_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "Hijacker"}, "description": {"en": "Take over an Atlas mech."}},
+        {"id": "ME3_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Giant Killer"}, "description": {"en": "Beat a Harvester."}},
+        {"id": "ME3_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Enlisted"}, "description": {"en": "Customise your character in the campaign, or make a multiplayer character."}},
+        {"id": "ME3_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Tour of Duty"}, "description": {"en": "Finish every N7 mission, or every multiplayer map."}},
+        {"id": "ME3_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Always Prepared"}, "description": {"en": "Get two suits of armour that can't be customised."}},
+        {"id": "ME3_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "Tourist"}, "description": {"en": "Finish two N7 missions, or one multiplayer match."}},
+        {"id": "ME3_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Explorer"}, "description": {"en": "Finish five N7 missions, or three multiplayer matches."}},
+        {"id": "ME3_46", "gameIndex": 46, "tier": "silver", "name": {"en": "Gunsmith"}, "description": {"en": "Upgrade any weapon to level 10."}},
+        {"id": "ME3_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Almost There"}, "description": {"en": "Reach level 50 in the campaign, or level 15 in multiplayer."}},
+        {"id": "ME3_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Peak Condition"}, "description": {"en": "Reach level 60 in the campaign, or level 20 in multiplayer."}},
+        {"id": "ME3_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Battle-Scarred"}, "description": {"en": "Import a Mass Effect 3 character, or promote a multiplayer character to Galaxy at War."}},
+        {"id": "ME3_50", "gameIndex": 50, "tier": "gold", "name": {"en": "Unwavering"}, "description": {"en": "Finish every campaign mission on Insanity, or every multiplayer map on Gold."}}
+    ]
+}

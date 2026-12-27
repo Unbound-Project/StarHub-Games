@@ -1,0 +1,5 @@
+# Only for games on 3DS: what unlocks each achievement there, one line each: its ID, then its condition.
+# Conditions are written as in the 3DS app's guide, but without the name, description and points:
+# https://github.com/LiamTrader43/3ds-Achievements/blob/main/docs/adding-a-game.md
+MYGAME_FIRST_WIN 0x0812AC10 4 1
+MYGAME_STREETPASS rc:0xH1618fd9c=2

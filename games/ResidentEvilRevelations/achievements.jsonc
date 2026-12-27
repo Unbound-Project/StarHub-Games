@@ -1,0 +1,64 @@
+// Resident Evil Revelations achievements: the Wii U game's own 50.
+//   id         REREV_<n>
+//   gameIndex  the game's achievement number, 1-50, which the Wii U plugin reads
+//   name, description, pictures  from the Wii U game
+//   tier       the PlayStation trophies' grades of the same names
+//
+// The game is also on 3DS. Nobody has worked out yet which of these the 3DS version can tell us about, so each is
+// marked "platforms": ["wiiu"]. To make one count on both consoles, add its condition to conditions_3ds.txt and take
+// "platforms" off it. Something only the 3DS version has gets its own entry with "platforms": ["3ds"].
+{
+    "engrave": "always",
+    "achievements": [
+        {"id": "REREV_01", "gameIndex": 1, "tier": "bronze", "name": {"en": "We'll Find You, Jill"}, "description": {"en": "Campaign: Clear Episodes 1 - 3."}, "platforms": ["wiiu"]},
+        {"id": "REREV_02", "gameIndex": 2, "tier": "bronze", "name": {"en": "Get Us Out of Here!"}, "description": {"en": "Campaign: Clear Episodes 4 - 6."}, "platforms": ["wiiu"]},
+        {"id": "REREV_03", "gameIndex": 3, "tier": "bronze", "name": {"en": "The Queen Zenobia"}, "description": {"en": "Campaign: Clear Episodes 7 - 9."}, "platforms": ["wiiu"]},
+        {"id": "REREV_04", "gameIndex": 4, "tier": "bronze", "name": {"en": "The Storm is Gone"}, "description": {"en": "Campaign: Clear Episodes 10 - 12."}, "platforms": ["wiiu"]},
+        {"id": "REREV_05", "gameIndex": 5, "tier": "bronze", "name": {"en": "The Dark Forest"}, "description": {"en": "Campaign: Clear Casual difficulty or higher."}, "platforms": ["wiiu"]},
+        {"id": "REREV_06", "gameIndex": 6, "tier": "bronze", "name": {"en": "The Shores of Purgatory"}, "description": {"en": "Campaign: Clear Normal difficulty or higher."}, "platforms": ["wiiu"]},
+        {"id": "REREV_07", "gameIndex": 7, "tier": "gold", "name": {"en": "The Vestibule of Hell"}, "description": {"en": "Campaign: Clear Infernal difficulty."}, "platforms": ["wiiu"]},
+        {"id": "REREV_08", "gameIndex": 8, "tier": "silver", "name": {"en": "Surviving Deep Darkness"}, "description": {"en": "Campaign: Clear the game in Normal difficulty or above without dying once."}, "platforms": ["wiiu"]},
+        {"id": "REREV_09", "gameIndex": 9, "tier": "bronze", "name": {"en": "First Victim"}, "description": {"en": "Campaign: Scan 1 hidden hand print."}, "platforms": ["wiiu"]},
+        {"id": "REREV_10", "gameIndex": 10, "tier": "bronze", "name": {"en": "Traces of Tragedy"}, "description": {"en": "Campaign: Scan 15 hidden hand prints."}, "platforms": ["wiiu"]},
+        {"id": "REREV_11", "gameIndex": 11, "tier": "bronze", "name": {"en": "Last Victim"}, "description": {"en": "Campaign: Scan 30 hidden hand prints."}, "platforms": ["wiiu"]},
+        {"id": "REREV_12", "gameIndex": 12, "tier": "bronze", "name": {"en": "Researcher"}, "description": {"en": "Campaign: Scan an enemy for the first time."}, "platforms": ["wiiu"]},
+        {"id": "REREV_13", "gameIndex": 13, "tier": "bronze", "name": {"en": "Research Complete"}, "description": {"en": "Campaign: Scan all enemy types."}, "platforms": ["wiiu"]},
+        {"id": "REREV_14", "gameIndex": 14, "tier": "bronze", "name": {"en": "B.O.W. Hunter"}, "description": {"en": "Campaign: Defeat 150 enemies."}, "platforms": ["wiiu"]},
+        {"id": "REREV_15", "gameIndex": 15, "tier": "bronze", "name": {"en": "Living on the Edge"}, "description": {"en": "Campaign: Stop an enemy bullet with your knife."}, "platforms": ["wiiu"]},
+        {"id": "REREV_16", "gameIndex": 16, "tier": "bronze", "name": {"en": "By the Crosshairs"}, "description": {"en": "Campaign: Defeat Rachael before she gets to the cafeteria."}, "platforms": ["wiiu"]},
+        {"id": "REREV_17", "gameIndex": 17, "tier": "bronze", "name": {"en": "Bamboozle the Oozes"}, "description": {"en": "Campaign: Defeat 10 Oozes with headshots."}, "platforms": ["wiiu"]},
+        {"id": "REREV_18", "gameIndex": 18, "tier": "bronze", "name": {"en": "Die Another Day"}, "description": {"en": "Campaign: Evade a Scagdead's instant-death attack."}, "platforms": ["wiiu"]},
+        {"id": "REREV_19", "gameIndex": 19, "tier": "bronze", "name": {"en": "Triple Play"}, "description": {"en": "Campaign: Defeat 3 enemies with one shock grenade."}, "platforms": ["wiiu"]},
+        {"id": "REREV_20", "gameIndex": 20, "tier": "bronze", "name": {"en": "A Packaged Deal"}, "description": {"en": "Campaign: Defeat a Scarmiglione as a whole without killing both parts of its body separately."}, "platforms": ["wiiu"]},
+        {"id": "REREV_21", "gameIndex": 21, "tier": "bronze", "name": {"en": "Rockets are for Losers"}, "description": {"en": "Campaign: Defeat a Malacoda without using a rocket launcher."}, "platforms": ["wiiu"]},
+        {"id": "REREV_22", "gameIndex": 22, "tier": "bronze", "name": {"en": "The Pool Is Open"}, "description": {"en": "Campaign: Swim in the Solarium."}, "platforms": ["wiiu"]},
+        {"id": "REREV_23", "gameIndex": 23, "tier": "bronze", "name": {"en": "Dodge Master"}, "description": {"en": "Campaign: Dodge 20 times."}, "platforms": ["wiiu"]},
+        {"id": "REREV_24", "gameIndex": 24, "tier": "bronze", "name": {"en": "Angry Fist"}, "description": {"en": "Campaign: Land 10 fully charged physical attacks."}, "platforms": ["wiiu"]},
+        {"id": "REREV_25", "gameIndex": 25, "tier": "bronze", "name": {"en": "First Circle Traveler"}, "description": {"en": "Raid Mode: Clear all stages in Raid mode on Chasm."}, "platforms": ["wiiu"]},
+        {"id": "REREV_26", "gameIndex": 26, "tier": "bronze", "name": {"en": "Midland Traveler"}, "description": {"en": "Raid Mode: Clear all stages in Raid mode on Trench."}, "platforms": ["wiiu"]},
+        {"id": "REREV_27", "gameIndex": 27, "tier": "bronze", "name": {"en": "Seventh Circle Traveler"}, "description": {"en": "Raid Mode: Clear all stages in Raid mode on Abyss."}, "platforms": ["wiiu"]},
+        {"id": "REREV_28", "gameIndex": 28, "tier": "bronze", "name": {"en": "First Circle Overseer"}, "description": {"en": "Raid Mode: Clear all stages in Raid mode on Chasm with an S rank."}, "platforms": ["wiiu"]},
+        {"id": "REREV_29", "gameIndex": 29, "tier": "bronze", "name": {"en": "Midland Overseer"}, "description": {"en": "Raid Mode: Clear all stages in Raid mode on Trench with an S rank."}, "platforms": ["wiiu"]},
+        {"id": "REREV_30", "gameIndex": 30, "tier": "bronze", "name": {"en": "Seventh Circle Overseer"}, "description": {"en": "Raid Mode: Clear all stages in Raid mode on Abyss with an S rank."}, "platforms": ["wiiu"]},
+        {"id": "REREV_31", "gameIndex": 31, "tier": "silver", "name": {"en": "Beyond the Veil"}, "description": {"en": "Raid Mode: Clear the bonus stage, The Ghost Ship."}, "platforms": ["wiiu"]},
+        {"id": "REREV_32", "gameIndex": 32, "tier": "bronze", "name": {"en": "On Your Way"}, "description": {"en": "Raid Mode: Reach player level 5."}, "platforms": ["wiiu"]},
+        {"id": "REREV_33", "gameIndex": 33, "tier": "bronze", "name": {"en": "Moving on Up"}, "description": {"en": "Raid Mode: Reach player level 10."}, "platforms": ["wiiu"]},
+        {"id": "REREV_34", "gameIndex": 34, "tier": "bronze", "name": {"en": "Reaching Higher"}, "description": {"en": "Raid Mode: Reach player level 20."}, "platforms": ["wiiu"]},
+        {"id": "REREV_35", "gameIndex": 35, "tier": "bronze", "name": {"en": "Raising the Bar"}, "description": {"en": "Raid Mode: Reach player level 30."}, "platforms": ["wiiu"]},
+        {"id": "REREV_36", "gameIndex": 36, "tier": "bronze", "name": {"en": "Meteoric Rise"}, "description": {"en": "Raid Mode: Reach player level 40."}, "platforms": ["wiiu"]},
+        {"id": "REREV_37", "gameIndex": 37, "tier": "silver", "name": {"en": "Top of My Game"}, "description": {"en": "Raid Mode: Reach player level 50."}, "platforms": ["wiiu"]},
+        {"id": "REREV_38", "gameIndex": 38, "tier": "bronze", "name": {"en": "One for Each Minnesota Lake"}, "description": {"en": "Raid Mode: Defeat 10,000 enemies."}, "platforms": ["wiiu"]},
+        {"id": "REREV_39", "gameIndex": 39, "tier": "bronze", "name": {"en": "That'll Leave a Mark"}, "description": {"en": "Raid Mode: Inflict 100,000 points of damage to an enemy in one hit."}, "platforms": ["wiiu"]},
+        {"id": "REREV_40", "gameIndex": 40, "tier": "bronze", "name": {"en": "Dynamic Duo"}, "description": {"en": "Raid Mode: Land a fully charged physical attack on an enemy at the same time as your partner."}, "platforms": ["wiiu"]},
+        {"id": "REREV_41", "gameIndex": 41, "tier": "bronze", "name": {"en": "Legendary Find"}, "description": {"en": "Raid Mode: Obtain a super rare weapon."}, "platforms": ["wiiu"]},
+        {"id": "REREV_42", "gameIndex": 42, "tier": "bronze", "name": {"en": "Legends Are Made, Not Born"}, "description": {"en": "Raid Mode: Obtain all super rare weapons."}, "platforms": ["wiiu"]},
+        {"id": "REREV_43", "gameIndex": 43, "tier": "bronze", "name": {"en": "Shop 'til Ya Drop"}, "description": {"en": "Raid Mode: Spend 1,000,000 <BP> in the store."}, "platforms": ["wiiu"]},
+        {"id": "REREV_44", "gameIndex": 44, "tier": "bronze", "name": {"en": "The Unbroken Thread"}, "description": {"en": "Raid Mode: Acquire No Damage Bonus for the first time."}, "platforms": ["wiiu"]},
+        {"id": "REREV_45", "gameIndex": 45, "tier": "bronze", "name": {"en": "Gutsy"}, "description": {"en": "Raid Mode: Clear a stage at 5 levels lower than the recommended level."}, "platforms": ["wiiu"]},
+        {"id": "REREV_46", "gameIndex": 46, "tier": "bronze", "name": {"en": "Three is the Magic Number"}, "description": {"en": "Raid Mode: Acquire Trinity Bonus for the first time."}, "platforms": ["wiiu"]},
+        {"id": "REREV_47", "gameIndex": 47, "tier": "bronze", "name": {"en": "Bonus Enthusiast"}, "description": {"en": "Raid Mode: Acquire 10 bonuses."}, "platforms": ["wiiu"]},
+        {"id": "REREV_48", "gameIndex": 48, "tier": "bronze", "name": {"en": "Bonus Ace"}, "description": {"en": "Raid Mode: Acquire 50 bonuses."}, "platforms": ["wiiu"]},
+        {"id": "REREV_49", "gameIndex": 49, "tier": "bronze", "name": {"en": "Bonus Legend"}, "description": {"en": "Raid Mode: Acquire 100 bonuses."}, "platforms": ["wiiu"]},
+        {"id": "REREV_50", "gameIndex": 50, "tier": "silver", "name": {"en": "Bonus Demi-god"}, "description": {"en": "Raid Mode: Acquire 150 bonuses."}, "platforms": ["wiiu"]}
+    ]
+}
