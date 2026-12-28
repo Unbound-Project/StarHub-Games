@@ -81,10 +81,21 @@ code: its `conditions_3ds.txt` is enough.
 ## Credits
 
 The lists, conditions and pictures of Mario Kart 7, New Super Mario Bros. 2 and Ocarina of Time 3D are from the
-[3DS Achievements app](https://github.com/LiamTrader43/3ds-Achievements) (GPL-3.0). Ocarina of Time 3D's names,
-descriptions and points come from the community's
-[RetroAchievements set](https://retroachievements.org/game/10113) for the original game.
+[3DS Achievements app](https://github.com/LiamTrader43/3ds-Achievements). The app is GPL-3.0, but its authors share the
+lists and conditions they wrote here under MIT. Ocarina of Time 3D's names, descriptions and points come from the
+community's [RetroAchievements set](https://retroachievements.org/game/10113) for the original game.
 
 Mario Party 10's names and descriptions are from the
 [Super Mario Wiki](https://www.mariowiki.com/List_of_Mario_Party_10_challenges) (CC BY-SA 4.0). Where the others came
-from is at the top of each `achievements.jsonc`. Artwork belongs to each game's publisher.
+from is at the top of each `achievements.jsonc`.
+
+## Licence
+
+The tools, and the lists and conditions written for this repository, are under the [MIT licence](LICENSE). It doesn't
+cover:
+
+- Game artwork, names and text, which belong to each game's publisher.
+- Mario Party 10's names and descriptions, which stay under CC BY-SA 4.0.
+- Ocarina of Time 3D's names, descriptions and points, which belong to their RetroAchievements authors.
+
+Anything you contribute is shared under the same licence. Only add lists and pictures you are allowed to share.
