@@ -3,6 +3,8 @@
 1. Copy `template/MyGame` into `games/` and name it after the game, letters and digits only: `games/MarioKart7`.
 2. Fill in `game.jsonc` and `achievements.jsonc`. The comments in them explain each part. The files are JSON, with
    `//` comments allowed.
+   A new Wii U game also needs a new plugin: put the first StarPad release that has it in `"needsRelease"`, inside
+   `"wiiu"` in `game.jsonc`.
 3. For a 3DS game, write `conditions_3ds.txt`. Delete it for a Wii U one.
 4. Add the pictures below.
 5. Run `python tools/make_3ds_images.py MyGame`, then `python tools/check.py MyGame`. If you can't run them, open the

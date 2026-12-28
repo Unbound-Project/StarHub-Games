@@ -3,8 +3,6 @@
 The games, achievement lists and artwork that StarPad (Wii U), the 3DS Achievements app and StarHub share. One folder
 per game, and nothing here is code you need to understand to add one.
 
-**This is a draft.** Neither app reads it yet.
-
 ```
 games/
   ResidentEvilRevelations/
@@ -38,7 +36,8 @@ python tools/build.py       makes out/: StarPad's, the 3DS app's and StarHub's f
 python -m unittest discover -s tests
 ```
 
-GitHub runs the check, the build and the tests on every change, and sends the finished 3DS games to the `3ds` branch.
+GitHub runs the check, the build and the tests on every change, and sends the finished files to two branches: `wiiu`
+for StarPad and `3ds` for the 3DS app.
 
 `games/` is what people edit. `out/` is made from it, and is never edited or committed:
 
@@ -63,6 +62,18 @@ has to be converted on a 3DS and nobody has to run anything.
 - The app has this repository's owner and name, and the branch's name, built in. Don't change them once it is released.
 - Only games that can be earned on 3DS are sent. The others' pictures wait in `out/3ds/for_later` until the app can show
   them.
+
+## StarPad's download
+
+StarPad comes without any games. It downloads them from the `wiiu` branch the first time it starts, then checks the
+branch each time it opens and downloads only the games that changed. `index.txt` lists the files and their checksums;
+`files/` has one `.starpack` per game, holding its list, icon and pictures.
+
+- **A change merged into `main` reaches Wii U players the next time they open StarPad.**
+- Never edit the `wiiu` branch, rename it, or rename the repository: the address is built into StarPad.
+- Only games that can be earned on Wii U are sent for now. Banners aren't: StarPad doesn't show them.
+- `game.jsonc` can have two more entries in `"wiiu"`. `"needsRelease": 9` keeps a game from StarPad releases older than 9,
+  whose plugin can't unlock it yet. `"pluginName"` is the plugin's name for the game, if it differs from this one.
 
 A Wii U game also needs support in the Wii U plugin before anything in it can be unlocked. A 3DS game doesn't need any
 code: its `conditions_3ds.txt` is enough.

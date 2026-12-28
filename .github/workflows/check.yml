@@ -1,11 +1,11 @@
-# Checks and builds every change. Once a change is on main, its built 3DS games also go to the "3ds" branch, which the
-# 3DS app downloads from.
+# Checks and builds every change. Once a change is on main, the finished files also go to two branches: StarPad downloads
+# from "wiiu", and the 3DS app from "3ds".
 name: Check
 on:
   push:
     branches: [main]
   pull_request:
-# A newer change stops an older run, so the 3ds branch never goes back to older files.
+# A newer change stops an older run, so the branches never go back to older files.
 concurrency:
   group: check-${{ github.ref }}
   cancel-in-progress: true
@@ -23,48 +23,74 @@ jobs:
       - run: python tools/check.py
       - run: python -m unittest discover -s tests
       - run: python tools/build.py
-      # Only what the next job needs, for a day: everything built is over 100 MB, and storage is limited.
+      # Only what the next job needs, for a day: everything built is over 150 MB, and storage is limited.
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'push'
         with:
-          name: 3ds-games
-          path: out/3ds/achievements
+          name: built-3ds
+          path: out/3ds
+          if-no-files-found: error
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: built-wiiu
+          path: out/wiiu
           if-no-files-found: error
           retention-days: 1
 
   # Only this job can write to the repository, and it runs none of the tools.
-  publish-3ds:
+  publish:
     needs: check
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - branch: 3ds
+            app: the 3DS app
+            sent: achievements
+            must-have: achievements/games/*/definitions.txt
+          - branch: wiiu
+            app: StarPad
+            sent: index.txt files
+            must-have: files/*.starpack
     steps:
       - uses: actions/checkout@v4
         with:
           path: repository
       - uses: actions/download-artifact@v4
         with:
-          name: 3ds-games
-          path: achievements
-      - name: Update the 3ds branch
+          name: built-${{ matrix.branch }}
+          path: built
+      - name: Update the ${{ matrix.branch }} branch
         working-directory: repository
+        env:
+          BRANCH: ${{ matrix.branch }}
+          APP: ${{ matrix.app }}
+          SENT: ${{ matrix.sent }}
+          MUST_HAVE: ${{ matrix.must-have }}
         run: |
-          if ! ls ../achievements/games/*/definitions.txt > /dev/null; then
-            echo "No 3DS games were built, so the branch is left as it is."
+          if ! ls ../built/$MUST_HAVE > /dev/null; then
+            echo "No games were built, so the branch is left as it is."
             exit 1
           fi
           # The branch is always one commit, so old pictures don't pile up in the repository.
-          git switch -q --orphan built-3ds
-          cp -R ../achievements .
-          echo "Made by GitHub from the main branch, for the 3DS app to download. Don't edit it: change main instead." > README.md
+          git switch -q --orphan "built-$BRANCH"
+          for name in $SENT; do cp -R "../built/$name" .; done
+          echo "Made by GitHub from the main branch, for $APP to download. Don't edit it: change main instead." > README.md
+          # The apps check each file's SHA-256, so Git must not change any line endings.
+          echo "* -text" > .gitattributes
           git add -A
-          if git fetch -q --depth=1 origin refs/heads/3ds &&
+          if git fetch -q --depth=1 origin "refs/heads/$BRANCH" &&
              [ "$(git write-tree)" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then
             echo "Already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "3DS games built from $GITHUB_SHA"
-          git push -q --force origin HEAD:refs/heads/3ds
+          git commit -q -m "Games for $APP built from $GITHUB_SHA"
+          git push -q --force origin "HEAD:refs/heads/$BRANCH"

@@ -1,5 +1,6 @@
 """Tests of the tools, on the template and on small made-up games."""
 import contextlib
+import hashlib
 import io
 import json
 import os
@@ -104,6 +105,14 @@ class Checking(WithGame):
     def test_name_left_in_a_condition(self):
         self.edit('conditions_3ds.txt', '0x0812AC10 4 1', '0x0812AC10 4 1 First Win | Win a race.')
         self.assertIn('go in achievements.jsonc', self.mistakes())
+
+    def test_plugin_entries(self):
+        self.edit('game.jsonc', '"wiiu": {', '"wiiu": {"pluginName": "My Game", "needsRelease": 8,')
+        self.assertEqual(self.mistakes(), '')
+        self.edit('game.jsonc', '"needsRelease": 8', '"needsRelease": "8"')
+        self.assertIn('needsRelease', self.mistakes())
+        self.edit('game.jsonc', '"needsRelease"', '"needRelease"')
+        self.assertIn('unknown entries: needRelease', self.mistakes())
 
     def test_unused_file(self):
         self.save('achievements/OLD_wiiu.png', (128, 128), 'red')
@@ -220,8 +229,68 @@ class Building(WithGame):
         self.assertEqual(sorted(os.listdir(os.path.join(self.out, '3ds', 'for_later', 'games', '0004000000000000'))),
                          ['hero.bin', 'icons.bin', 'title.smdh'])
 
+    def starpad_files(self):
+        """index.txt's lines by name, after checking each file against its line."""
+        lines = self.read('wiiu', 'index.txt').decode().splitlines()
+        self.assertEqual(lines[0], '#STARPAD-GAMES|1')
+        found = {}
+        for line in lines[1:]:
+            kind, name, path, sha, size, release = line.split('|')
+            data = self.read('wiiu', *path.split('/'))
+            self.assertEqual((len(data), hashlib.sha256(data).hexdigest()), (int(size), sha))
+            self.assertIn(sha[:12], path)
+            found[name] = (kind, data, int(release))
+        return found
+
+    def starpad_pack(self):
+        data = self.starpad_files()['MyGame'][1]
+        magic, version, count, size = struct.unpack_from('>4sIII', data)
+        self.assertEqual((magic, version), (b'SPAK', 1))
+        entries, at = {}, 16
+        for _ in range(count):
+            length, = struct.unpack_from('>H', data, at)
+            name = data[at + 2:at + 2 + length].decode()
+            offset, bytes_, check_ = struct.unpack_from('>III', data, at + 2 + length)
+            entries[name], at = data[offset:offset + bytes_], at + 14 + length
+            self.assertEqual(build.fnv1a(entries[name]), check_)
+        self.assertEqual(at, 16 + size)
+        self.assertEqual(build.fnv1a(b'a'), 0xE40C292C)     # the published value for "a"
+        return entries
+
+    def test_starpad_pack(self):
+        pack = self.starpad_pack()
+        self.assertEqual(list(pack), ['achievements.jsonc', 'icon.tga', 'images/MYGAME_FIRST_WIN.png',
+                                      'images/MYGAME_TOUCH_PRO.png'])
+        with open(os.path.join(self.path, 'achievements', 'MYGAME_FIRST_WIN_wiiu.png'), 'rb') as file:
+            self.assertEqual(pack['images/MYGAME_FIRST_WIN.png'], file.read())
+        self.assertEqual(len(pack['icon.tga']), 18 + 128 * 128 * 4)
+
+    def test_starpad_index(self):
+        self.game.info['wiiu'].update(pluginName='My Game (plugin)', needsRelease=9)
+        build.build([self.game], self.out)
+        files = self.starpad_files()
+        self.assertEqual({name: (kind, release) for name, (kind, _, release) in files.items()},
+                         {'MyGame': ('PACK', 9), 'lists': ('LISTS', 0), 'titles': ('TITLES', 0)})
+        self.assertEqual(list(files)[-1], 'titles')
+        title, = json.loads(files['titles'][1])['games']
+        self.assertEqual((title['name'], title['folder'], title['pluginName'], title['needsRelease']),
+                         ('My Game', 'MyGame', 'My Game (plugin)', 9))
+        lists = json.loads(files['lists'][1])['games']
+        self.assertEqual([a['id'] for a in lists['My Game (plugin)']], ['MYGAME_FIRST_WIN', 'MYGAME_TOUCH_PRO'])
+
+    def test_starpad_build_is_repeatable(self):
+        first = self.read('wiiu', 'index.txt')
+        build.build([self.game], self.out)
+        self.assertEqual(self.read('wiiu', 'index.txt'), first)
+
+    def test_starpad_only_gets_wii_u_games(self):
+        for a in self.game.achievements:
+            a['platforms'] = ['3ds']
+        build.build([self.game], self.out)
+        self.assertEqual(list(self.starpad_files()), ['lists', 'titles'])
+
     def test_starpad_list(self):
-        data = json.loads(self.read('wiiu', 'games', 'MyGame', 'achievements.jsonc'))
+        data = json.loads(self.starpad_pack()['achievements.jsonc'])
         self.assertEqual([a['image'] for a in data['achievements']],
                          ['images/MYGAME_FIRST_WIN.png', 'images/MYGAME_TOUCH_PRO.png', 'images/MYGAME_FIRST_WIN.png'])
 
@@ -235,7 +304,7 @@ class Building(WithGame):
     def test_starpad_options(self):
         self.game.list['iconFromGame'] = 'content/a.arc|timg/b.bflim'
         build.build([self.game], self.out)
-        data = json.loads(self.read('wiiu', 'games', 'MyGame', 'achievements.jsonc'))
+        data = json.loads(self.starpad_pack()['achievements.jsonc'])
         self.assertEqual(data['iconFromGame'], 'content/a.arc|timg/b.bflim')
 
     def test_tiers(self):

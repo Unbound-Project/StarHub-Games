@@ -2,8 +2,9 @@
 
     python tools/build.py [--out folder]
 
-    out/wiiu/games/<Folder>/       StarPad: achievements.jsonc, icon.tga, banner.png, images/
-    out/wiiu/supported_titles.jsonc
+    out/wiiu/                      StarPad: index.txt lists its files, and says which have changed
+    out/wiiu/files/                one .starpack per game (its list, icon and pictures), titles.jsonc (every game and
+                                   its title IDs) and lists.json (the names the Wii U plugin's pop-ups show)
     out/3ds/achievements/games/<TitleID>/
                                    the 3DS app, laid out as its own repository is: definitions.txt, icons.bin,
                                    hero.bin, title.smdh, trophy.bin, and version.txt for the other regions
@@ -26,6 +27,7 @@ import check
 import repo
 
 SMDH_LANGUAGES = 16
+STARPACK_VERSION = 1
 MOST_DEFINITIONS = 64 * 1024        # what the 3DS app reads
 
 
@@ -47,37 +49,102 @@ def tga(image):
     return header + image.convert('RGBA').transpose(Image.FLIP_TOP_BOTTOM).tobytes('raw', 'BGRA')
 
 
-def build_wiiu(game, folder):
+def achievement_list(game):
+    """The game's achievements.jsonc as StarPad reads it."""
     top = {'version': 1}
     top.update((k, game.list[k]) for k in repo.STARPAD_ONLY if k in game.list)
     top['game'] = game.name
+    top['pluginName'] = game.plugin_name
     rows = []
     for a in game.achievements:
         row = {k: a[k] for k in ('id', 'gameIndex', 'tier', 'name', 'description') if k in a}
         if os.path.exists(game.picture(a, 'wiiu')):
             row['image'] = 'images/%s.png' % game.picture_id(a)
-            target = os.path.join(folder, 'images', game.picture_id(a) + '.png')
-            os.makedirs(os.path.dirname(target), exist_ok=True)
-            shutil.copyfile(game.picture(a, 'wiiu'), target)
         rows.append(row)
     text = '{\n' + ''.join('    %s: %s,\n' % (one_line(k), one_line(v)) for k, v in top.items())
-    text += '    "achievements": [\n' + ',\n'.join('        ' + one_line(r) for r in rows) + '\n    ]\n}\n'
-    write(os.path.join(folder, 'achievements.jsonc'), text)
+    return text + '    "achievements": [\n' + ',\n'.join('        ' + one_line(r) for r in rows) + '\n    ]\n}\n'
+
+
+def fnv1a(data):
+    value = 0x811C9DC5
+    for byte in data:
+        value = (value ^ byte) * 0x01000193 & 0xFFFFFFFF
+    return value
+
+
+def starpack(entries):
+    """One file holding several, so StarPad can read any of them without the rest. Big-endian: 'SPAK', version, count
+    and the index's size (u32 each); for each file its name's length (u16), its name, then its offset, its size and its
+    FNV-1a (u32 each); then the files."""
+    names = [name.encode('utf-8') for name in entries]
+    size = sum(2 + len(name) + 12 for name in names)
+    index, place = bytearray(), 16 + size
+    for name, data in zip(names, entries.values()):
+        index += struct.pack('>H', len(name)) + name + struct.pack('>III', place, len(data), fnv1a(data))
+        place += len(data)
+    return b'SPAK' + struct.pack('>III', STARPACK_VERSION, len(entries), size) + index + b''.join(entries.values())
+
+
+def game_pack(game):
+    entries = {'achievements.jsonc': achievement_list(game).encode('utf-8')}
     if os.path.exists(game.icon('wiiu')):
         with Image.open(game.icon('wiiu')) as image:
-            write(os.path.join(folder, 'icon.tga'), tga(image))
-    if os.path.exists(game.banner('wiiu')):
-        shutil.copyfile(game.banner('wiiu'), os.path.join(folder, 'banner.png'))
+            entries['icon.tga'] = tga(image)
+    for a in game.achievements:
+        if os.path.exists(game.picture(a, 'wiiu')):
+            with open(game.picture(a, 'wiiu'), 'rb') as file:
+                entries['images/%s.png' % game.picture_id(a)] = file.read()
+    return starpack(entries)
 
 
 def supported_title(game):
-    """The game's entry in StarPad's supported_titles.jsonc, with the consoles it can be earned on."""
+    """The game's entry in StarPad's titles.jsonc, with the consoles it can be earned on."""
     earned = [p for p in game.platforms() if game.earned_on(p)]
     releases = []
     for platform in earned:
         for release in game.releases(platform):
             releases.append({k: v for k, v in release.items() if k != 'shifts'})
-    return {'name': game.name, 'folder': game.folder, 'platforms': earned, 'releases': releases}
+    title = {'name': game.name, 'folder': game.folder, 'platforms': earned, 'releases': releases}
+    title.update((k, game.info['wiiu'][k]) for k in repo.PLUGIN_ONLY if k in game.info['wiiu'])
+    return title
+
+
+def plugin_lists(games):
+    """The plugin's lists/achievements.json: the English names and descriptions, by the plugin's name for each game."""
+    def text(value):
+        return value['en'].replace('\t', ' ').replace('\r', ' ').replace('\n', ' ')
+
+    blocks = []
+    for name, game in sorted((game.plugin_name, game) for game in games):
+        rows = [{'id': a['id'], 'name': text(a['name']), 'description': text(a['description'])}
+                for a in game.earned_on('wiiu')]
+        blocks.append(' %s: [\n%s\n ]' % (one_line(name), ',\n'.join('  ' + one_line(row) for row in rows)))
+    return '{"version": 1, "games": {\n' + ',\n'.join(blocks) + '\n}}\n'
+
+
+def build_wiiu(games, out):
+    """StarPad's download. Every file has part of its SHA-256 in its name, so a changed file never has the address of
+    the one it replaces, and a copy that a server on the way still holds is never mistaken for it. index.txt:
+
+        #STARPAD-GAMES|1
+        <kind>|<name>|<path beside index.txt>|<sha256>|<bytes>|<the StarPad release it needs, or 0>
+
+    kind is PACK (a game, named after its folder), LISTS or TITLES. TITLES is last: StarPad installs in this order, so
+    a game is only listed once its pack is there."""
+    # Only games that can be earned on Wii U, until StarPad shows the 3DS ones.
+    games = [g for g in games if g.earned_on('wiiu')]
+    titles = {'version': 1, 'games': [supported_title(g) for g in games]}
+    files = [('PACK', g.folder, '.starpack', game_pack(g), g.info['wiiu'].get('needsRelease', 0)) for g in games]
+    files.append(('LISTS', 'lists', '.json', plugin_lists(games).encode('utf-8'), 0))
+    files.append(('TITLES', 'titles', '.jsonc',
+                  (json.dumps(titles, ensure_ascii=False, indent=4) + '\n').encode('utf-8'), 0))
+    lines = ['#STARPAD-GAMES|1']
+    for kind, name, extension, data, release in files:
+        sha = hashlib.sha256(data).hexdigest()
+        path = 'files/%s-%s%s' % (name, sha[:12], extension)
+        write(os.path.join(out, path), data)
+        lines.append('|'.join((kind, name, path, sha, str(len(data)), str(release))))
+    write(os.path.join(out, 'index.txt'), '\n'.join(lines) + '\n')
 
 
 # --- 3DS -------------------------------------------------------------------------------------------------------------
@@ -221,10 +288,8 @@ def build(games, out):
             sys.exit('%s has other files in it, so it is left alone. Pick another folder.' % out)
         shutil.rmtree(out)
     for game in games:
-        build_wiiu(game, os.path.join(out, 'wiiu', 'games', game.folder))
         build_3ds(game, os.path.join(out, '3ds'))
-    write(os.path.join(out, 'wiiu', 'supported_titles.jsonc'),
-          json.dumps({'version': 1, 'games': [supported_title(g) for g in games]}, ensure_ascii=False, indent=4) + '\n')
+    build_wiiu(games, os.path.join(out, 'wiiu'))
     write(os.path.join(out, 'starhub', 'tiers.json'), json.dumps(tier_table(games), separators=(',', ':')) + '\n')
     write(os.path.join(out, 'index.json'), json.dumps(index(games, out), ensure_ascii=False, indent=1) + '\n')
 

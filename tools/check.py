@@ -58,12 +58,22 @@ def check_info(game, errors):
             errors.append('game.jsonc: "%s" needs its "releases"' % platform)
             game.info[platform] = {'releases': []}
             continue
+        entries = {'releases'} | (set(repo.PLUGIN_ONLY) if platform == 'wiiu' else set())
+        if set(game.info[platform]) - entries:
+            errors.append('game.jsonc: "%s" has unknown entries: %s'
+                          % (platform, ', '.join(sorted(set(game.info[platform]) - entries))))
         for release in releases:
             if not TITLE_ID[platform].match(str(release.get('titleId'))):
                 errors.append('game.jsonc: %r is not a %s title ID in capitals' % (release.get('titleId'), platform))
             for shift in release.get('shifts', []):
                 if not SHIFT.match(shift):
                     errors.append('game.jsonc: unreadable shift %r' % shift)
+    if 'wiiu' in game.platforms():
+        if not is_text(game.info['wiiu'].get('pluginName', 'none')):
+            errors.append('game.jsonc: "pluginName" needs text')
+        needs = game.info['wiiu'].get('needsRelease', 0)
+        if type(needs) is not int or not 0 <= needs < 10000:
+            errors.append('game.jsonc: "needsRelease" must be a StarPad release number')
 
 
 def check_achievements(game, errors):

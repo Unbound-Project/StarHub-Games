@@ -1,6 +1,7 @@
 {
     "name": "Batman: Arkham Origins Blackgate - Deluxe Edition",
     "wiiu": {
+        "pluginName": "Batman: Arkham Origins Blackgate",
         "releases": [
             {"titleId": "000500001016DF00", "region": "USA", "productCode": "WUP-P-WBME"},
             {"titleId": "000500001016D300", "region": "EUR", "productCode": "WUP-P-WBMP"}

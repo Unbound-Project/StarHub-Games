@@ -26,6 +26,10 @@ TROPHY, TROPHY_LOCKED = 'trophy_3ds.png', 'trophy_locked_3ds.png'
 # installed game's own files to show for achievements that have none.
 STARPAD_ONLY = ('engrave', 'iconFromGame')
 
+# Optional parts of game.jsonc's "wiiu": the plugin's own name for the game, if it isn't this one, and the first StarPad
+# release whose plugin knows the game (older ones don't download it).
+PLUGIN_ONLY = ('pluginName', 'needsRelease')
+
 
 class BadGame(Exception):
     """A game folder that can't be read at all."""
@@ -114,6 +118,10 @@ class Game:
     @property
     def name(self):
         return self.info.get('name')
+
+    @property
+    def plugin_name(self):
+        return self.info.get('wiiu', {}).get('pluginName', self.name)
 
     def platforms(self):
         """The consoles the game came out on."""
