@@ -28,6 +28,7 @@ import repo
 
 SMDH_LANGUAGES = 16
 STARPACK_VERSION = 1
+FIRST_3DS_RELEASE = 9               # the first StarPad release that shows 3DS games; older ones don't download them
 MOST_DEFINITIONS = 64 * 1024        # what the 3DS app reads
 
 
@@ -49,6 +50,24 @@ def tga(image):
     return header + image.convert('RGBA').transpose(Image.FLIP_TOP_BOTTOM).tobytes('raw', 'BGRA')
 
 
+def starpad_picture(game, path_of):
+    """The picture StarPad shows: its own, or for a 3DS game without one, the 3DS app's as it is. None if neither is
+    there. A Wii U game never falls back, so StarPad can still use the installed game's own icon."""
+    for platform in ('wiiu',) if game.earned_on('wiiu') else ('wiiu', '3ds'):
+        if os.path.exists(path_of(platform)):
+            return path_of(platform)
+    return None
+
+
+def achievement_picture(game, achievement):
+    return starpad_picture(game, lambda platform: game.picture(achievement, platform))
+
+
+def needs_release(game):
+    """The first StarPad release that can use the game, or 0 for any."""
+    return game.info.get('wiiu', {}).get('needsRelease', 0) if game.earned_on('wiiu') else FIRST_3DS_RELEASE
+
+
 def achievement_list(game):
     """The game's achievements.jsonc as StarPad reads it."""
     top = {'version': 1}
@@ -58,7 +77,7 @@ def achievement_list(game):
     rows = []
     for a in game.achievements:
         row = {k: a[k] for k in ('id', 'gameIndex', 'tier', 'name', 'description') if k in a}
-        if os.path.exists(game.picture(a, 'wiiu')):
+        if achievement_picture(game, a):
             row['image'] = 'images/%s.png' % game.picture_id(a)
         rows.append(row)
     text = '{\n' + ''.join('    %s: %s,\n' % (one_line(k), one_line(v)) for k, v in top.items())
@@ -87,12 +106,14 @@ def starpack(entries):
 
 def game_pack(game):
     entries = {'achievements.jsonc': achievement_list(game).encode('utf-8')}
-    if os.path.exists(game.icon('wiiu')):
-        with Image.open(game.icon('wiiu')) as image:
+    icon = starpad_picture(game, game.icon)
+    if icon:
+        with Image.open(icon) as image:
             entries['icon.tga'] = tga(image)
     for a in game.achievements:
-        if os.path.exists(game.picture(a, 'wiiu')):
-            with open(game.picture(a, 'wiiu'), 'rb') as file:
+        picture = achievement_picture(game, a)
+        if picture:
+            with open(picture, 'rb') as file:
                 entries['images/%s.png' % game.picture_id(a)] = file.read()
     return starpack(entries)
 
@@ -105,7 +126,10 @@ def supported_title(game):
         for release in game.releases(platform):
             releases.append({k: v for k, v in release.items() if k != 'shifts'})
     title = {'name': game.name, 'folder': game.folder, 'platforms': earned, 'releases': releases}
-    title.update((k, game.info['wiiu'][k]) for k in repo.PLUGIN_ONLY if k in game.info['wiiu'])
+    wiiu = game.info.get('wiiu', {})
+    title.update((k, wiiu[k]) for k in repo.PLUGIN_ONLY if k in wiiu)
+    if needs_release(game):
+        title['needsRelease'] = needs_release(game)
     return title
 
 
@@ -115,7 +139,7 @@ def plugin_lists(games):
         return value['en'].replace('\t', ' ').replace('\r', ' ').replace('\n', ' ')
 
     blocks = []
-    for name, game in sorted((game.plugin_name, game) for game in games):
+    for name, game in sorted((game.plugin_name, game) for game in games if game.earned_on('wiiu')):
         rows = [{'id': a['id'], 'name': text(a['name']), 'description': text(a['description'])}
                 for a in game.earned_on('wiiu')]
         blocks.append(' %s: [\n%s\n ]' % (one_line(name), ',\n'.join('  ' + one_line(row) for row in rows)))
@@ -131,10 +155,8 @@ def build_wiiu(games, out):
 
     kind is PACK (a game, named after its folder), LISTS or TITLES. TITLES is last: StarPad installs in this order, so
     a game is only listed once its pack is there."""
-    # Only games that can be earned on Wii U, until StarPad shows the 3DS ones.
-    games = [g for g in games if g.earned_on('wiiu')]
     titles = {'version': 1, 'games': [supported_title(g) for g in games]}
-    files = [('PACK', g.folder, '.starpack', game_pack(g), g.info['wiiu'].get('needsRelease', 0)) for g in games]
+    files = [('PACK', g.folder, '.starpack', game_pack(g), needs_release(g)) for g in games]
     files.append(('LISTS', 'lists', '.json', plugin_lists(games).encode('utf-8'), 0))
     files.append(('TITLES', 'titles', '.jsonc',
                   (json.dumps(titles, ensure_ascii=False, indent=4) + '\n').encode('utf-8'), 0))

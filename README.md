@@ -71,7 +71,9 @@ branch each time it opens and downloads only the games that changed. `index.txt`
 
 - **A change merged into `main` reaches Wii U players the next time they open StarPad.**
 - Never edit the `wiiu` branch, rename it, or rename the repository: the address is built into StarPad.
-- Only games that can be earned on Wii U are sent for now. Banners aren't: StarPad doesn't show them.
+- 3DS games are sent too, from StarPad release 9 on: older ones can't show them and never download them. One without
+  `_wiiu` pictures is shown with its `_3ds` ones.
+- Banners aren't sent: StarPad doesn't show them.
 - `game.jsonc` can have two more entries in `"wiiu"`. `"needsRelease": 9` keeps a game from StarPad releases older than 9,
   whose plugin can't unlock it yet. `"pluginName"` is the plugin's name for the game, if it differs from this one.
 

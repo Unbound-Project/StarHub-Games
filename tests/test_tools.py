@@ -283,11 +283,47 @@ class Building(WithGame):
         build.build([self.game], self.out)
         self.assertEqual(self.read('wiiu', 'index.txt'), first)
 
-    def test_starpad_only_gets_wii_u_games(self):
+    def make_3ds_only(self):
         for a in self.game.achievements:
             a['platforms'] = ['3ds']
+
+    def test_starpad_gets_3ds_games_from_the_release_that_shows_them(self):
+        self.make_3ds_only()
+        self.game.info['wiiu']['needsRelease'] = 1      # about the plugin, which has no part in a 3DS game
         build.build([self.game], self.out)
-        self.assertEqual(list(self.starpad_files()), ['lists', 'titles'])
+        files = self.starpad_files()
+        self.assertEqual({name: (kind, release) for name, (kind, _, release) in files.items()},
+                         {'MyGame': ('PACK', build.FIRST_3DS_RELEASE), 'lists': ('LISTS', 0), 'titles': ('TITLES', 0)})
+        title, = json.loads(files['titles'][1])['games']
+        self.assertEqual((title['platforms'], title['needsRelease']), (['3ds'], build.FIRST_3DS_RELEASE))
+        self.assertTrue(all(r['titleId'].startswith('00040000') for r in title['releases']))
+        self.assertEqual(json.loads(files['lists'][1])['games'], {})    # the plugin's pop-ups never show it
+
+    def test_a_game_that_only_came_out_on_3ds(self):
+        self.make_3ds_only()
+        del self.game.info['wiiu']
+        build.build([self.game], self.out)
+        self.assertEqual(list(self.starpad_files()), ['MyGame', 'lists', 'titles'])
+
+    def test_starpad_shows_the_3ds_pictures_of_a_3ds_game(self):
+        self.save('achievements/MYGAME_FIRST_WIN_3ds.png', (48, 48), 'blue')
+        self.save('icon_3ds.png', (48, 48), 'red')
+        os.remove(self.game.file('achievements', 'MYGAME_FIRST_WIN_wiiu.png'))
+        os.remove(self.game.icon('wiiu'))
+        self.make_3ds_only()
+        build.build([self.game], self.out)
+        pack = self.starpad_pack()
+        with open(self.game.file('achievements', 'MYGAME_FIRST_WIN_3ds.png'), 'rb') as file:
+            self.assertEqual(pack['images/MYGAME_FIRST_WIN.png'], file.read())
+        self.assertEqual(len(pack['icon.tga']), 18 + 48 * 48 * 4)
+        with open(self.game.file('achievements', 'MYGAME_TOUCH_PRO_wiiu.png'), 'rb') as file:
+            self.assertEqual(pack['images/MYGAME_TOUCH_PRO.png'], file.read())      # its own comes first
+
+    def test_a_wii_u_game_never_gets_3ds_pictures(self):
+        self.save('achievements/MYGAME_FIRST_WIN_3ds.png', (48, 48), 'blue')
+        os.remove(self.game.file('achievements', 'MYGAME_FIRST_WIN_wiiu.png'))
+        build.build([self.game], self.out)
+        self.assertNotIn('images/MYGAME_FIRST_WIN.png', self.starpad_pack())
 
     def test_starpad_list(self):
         data = json.loads(self.starpad_pack()['achievements.jsonc'])
