@@ -1,0 +1,10 @@
+{
+    "name": "Paper Mario: Sticker Star",
+    "3ds": {
+        "releases": [
+            {"titleId": "00040000000A5E00", "region": "USA", "productCode": "CTR-P-AG5E"},
+            {"titleId": "00040000000A5D00", "region": "JPN", "productCode": "CTR-P-AG5J", "shifts": ["0x082BCD54 0x082BEFFF -0x1904", "0x08008580 0x08008580 +0x80"]},
+            {"titleId": "00040000000A5F00", "region": "EUR", "productCode": "CTR-P-AG5P", "shifts": ["0x082BCD54 0x082BEFFF +0x1938", "0x08008580 0x08008580 +0x80"]}
+        ]
+    }
+}
