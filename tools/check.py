@@ -19,7 +19,7 @@ SHIFT = re.compile(r'0x[0-9A-F]{8} 0x[0-9A-F]{8} [+-]0x[0-9A-F]+\Z')
 MOST_ACHIEVEMENTS = 256                             # the 3DS app's icons.bin
 LONGEST_TEXT = 200                                  # StarHub's limit for a name
 GAME_FILES = {'game.jsonc', 'achievements.jsonc', repo.CONDITIONS, 'achievements',
-              repo.TROPHY, repo.TROPHY_LOCKED}
+              repo.TROPHY, repo.TROPHY_LOCKED, repo.LOCKED}
 GAME_FILES |= {'%s_%s.png' % (kind, p) for kind in ('icon', 'banner') for p in repo.PLATFORMS}
 
 
@@ -126,7 +126,7 @@ def check_files(game, errors, missing):
     for platform in repo.PLATFORMS:
         check_picture(game.icon(platform), repo.ICON[platform], 'icon_%s.png' % platform, errors, missing)
         check_picture(game.banner(platform), repo.BANNER[platform], 'banner_%s.png' % platform, errors, missing)
-    for name in (repo.TROPHY, repo.TROPHY_LOCKED):
+    for name in (repo.TROPHY, repo.TROPHY_LOCKED, repo.LOCKED):
         if os.path.exists(game.file(name)):
             check_picture(game.file(name), repo.PICTURE['3ds'], name, errors, missing)
     if os.path.exists(game.file(repo.TROPHY_LOCKED)) and not os.path.exists(game.file(repo.TROPHY)):
@@ -139,10 +139,18 @@ def check_files(game, errors, missing):
             gone = []
             check_picture(game.file('achievements', name), repo.PICTURE[platform], name, errors, gone)
             absent[platform] += len(gone)
+        # Its own picture while locked (3DS only, optional): needs the picture it stands in for.
+        locked = '%s_locked_3ds.png' % id_
+        if os.path.exists(game.file('achievements', locked)):
+            expected.add(locked)
+            check_picture(game.file('achievements', locked), repo.PICTURE['3ds'], locked, errors, [])
+            if not os.path.exists(game.file('achievements', '%s_3ds.png' % id_)):
+                errors.append('%s needs %s_3ds.png beside it' % (locked, id_))
+    pictures = len(dict.fromkeys(str(game.picture_id(a)) for a in game.achievements))
     for platform, count in absent.items():
         if count:
             missing.append('%d of %d achievement pictures for %s (%dx%d)' % (
-                (count, len(expected) // 2, platform) + repo.PICTURE[platform]))
+                (count, pictures, platform) + repo.PICTURE[platform]))
     stray = set(os.listdir(game.path)) - GAME_FILES
     folder = game.file('achievements')
     if os.path.isdir(folder):

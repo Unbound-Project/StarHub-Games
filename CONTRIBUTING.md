@@ -30,6 +30,9 @@ All PNG, at exactly these sizes:
 - Missing pictures don't stop a game from going in.
 - 3DS games can also have `trophy_3ds.png` and `trophy_locked_3ds.png` (48x48). The 3DS app shows them for an achievement
   that has no picture of its own. Without the locked one, it is made from the other.
+- A locked achievement shows its own picture in grey in the 3DS app. To show something else, add
+  `achievement_locked_3ds.png` (48x48) for every achievement in the game, or `achievements/<ID>_locked_3ds.png` for one.
+  One for a single achievement wins over the game's.
 
 ## A game on both consoles
 

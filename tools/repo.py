@@ -21,6 +21,10 @@ LONGEST_3DS_ID = 31     # what fits in the 3DS app's icons.bin
 # Optional, and only the 3DS app has them: shown for an achievement that has no picture of its own.
 TROPHY, TROPHY_LOCKED = 'trophy_3ds.png', 'trophy_locked_3ds.png'
 
+# Optional, and only the 3DS app has them: what a locked achievement shows instead of a grey copy of its own picture.
+# LOCKED is for every achievement in the game; achievements/<ID>_locked_3ds.png is for one, and wins.
+LOCKED = 'achievement_locked_3ds.png'
+
 
 # Optional parts of achievements.jsonc that only StarPad reads: how its coins show the pictures, and the picture in the
 # installed game's own files to show for achievements that have none.
@@ -154,6 +158,17 @@ class Game:
 
     def picture(self, achievement, platform):
         return self.file('achievements', '%s_%s.png' % (self.picture_id(achievement), platform))
+
+    def locked_name(self, achievement):
+        return '%s_locked_3ds.png' % self.picture_id(achievement)
+
+    def locked_picture(self, achievement):
+        """The 3DS app's picture for an achievement while it's locked: its own, else the game's, else None (then the
+        app shows its picture in grey)."""
+        for path in (self.file('achievements', self.locked_name(achievement)), self.file(LOCKED)):
+            if os.path.exists(path):
+                return path
+        return None
 
 
 def game_folders(root=GAMES):
