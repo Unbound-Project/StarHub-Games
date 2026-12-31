@@ -122,6 +122,21 @@ class Checking(WithGame):
         self.save(repo.TROPHY_LOCKED, (48, 48), 'red')
         self.assertIn('needs trophy_3ds.png', self.mistakes())
 
+    def test_locked_pictures(self):
+        self.save(repo.LOCKED, (48, 48), 'red')
+        self.save('achievements/MYGAME_FIRST_WIN_3ds.png', (48, 48), 'blue')
+        self.save('achievements/MYGAME_FIRST_WIN_locked_3ds.png', (48, 48), 'grey')
+        self.assertEqual(self.mistakes(), '')
+
+    def test_locked_picture_mistakes(self):
+        self.save(repo.LOCKED, (48, 40), 'red')
+        self.save('achievements/OLD_locked_3ds.png', (48, 48), 'red')
+        self.save('achievements/MYGAME_TOUCH_PRO_locked_3ds.png', (48, 48), 'red')
+        mistakes = self.mistakes()
+        self.assertIn('achievement_locked_3ds.png is 48x40, not 48x48', mistakes)
+        self.assertIn('achievements/OLD_locked_3ds.png', mistakes)
+        self.assertIn('MYGAME_TOUCH_PRO_locked_3ds.png needs MYGAME_TOUCH_PRO_3ds.png beside it', mistakes)
+
     def test_broken_json_names_the_file(self):
         self.edit('game.jsonc', '"name"', 'name')
         self.assertIn('game.jsonc is not valid JSON', self.mistakes())
@@ -329,6 +344,69 @@ class Building(WithGame):
         data = json.loads(self.starpad_pack()['achievements.jsonc'])
         self.assertEqual([a['image'] for a in data['achievements']],
                          ['images/MYGAME_FIRST_WIN.png', 'images/MYGAME_TOUCH_PRO.png', 'images/MYGAME_FIRST_WIN.png'])
+
+    def icons(self, out=None):
+        """icons.bin, and each entry as (ID, its picture, its picture while locked or None)."""
+        with open(os.path.join(out or self.out, '3ds', 'achievements', 'games', '0004000000000000', 'icons.bin'),
+                  'rb') as file:
+            data = file.read()
+        entries = []
+        for i in range(struct.unpack_from('<H', data, 6)[0]):
+            id_, unlocked, locked = struct.unpack_from('<32sII', data, 8 + 40 * i)
+            entries.append((id_.rstrip(b'\0').decode(), data[unlocked:unlocked + 4608],
+                            data[locked:locked + 4608] if locked else None))
+        return data, entries
+
+    def test_locked_icons(self):
+        data, entries = self.icons()
+        self.assertEqual([locked for _, _, locked in entries], [None, None, None])     # the app makes grey ones
+        self.save(repo.LOCKED, (48, 48), (255, 0, 0, 255))
+        build.build([self.game], self.out)
+        data, entries = self.icons()
+        self.assertEqual({locked[:2] for _, _, locked in entries}, {struct.pack('<H', 0xF800)})
+        self.assertEqual(len(data), 8 + 3 * 40 + 3 * 4608)                           # the game's one, stored once
+        self.save('achievements/MYGAME_FIRST_WIN_locked_3ds.png', (48, 48), (0, 255, 0, 255))
+        build.build([self.game], self.out)
+        data, entries = self.icons()
+        own, game_wide = struct.pack('<H', 0x07E0), struct.pack('<H', 0xF800)
+        self.assertEqual({id_: locked[:2] for id_, _, locked in entries},
+                         {'MYGAME_FIRST_WIN': own, 'MYGAME_TOUCH_PRO': game_wide,
+                          'MYGAME_STREETPASS': own})                    # it shares the first one's pictures
+        self.assertEqual(len(data), 8 + 3 * 40 + 4 * 4608)
+
+    def import_back(self):
+        """The 3DS app's files just built, brought back with tools/import/from_3ds.py into a new folder."""
+        games = tempfile.mkdtemp(dir=self.root)
+        self.addCleanup(setattr, repo, 'GAMES', repo.GAMES)
+        repo.GAMES = games
+        argv, sys.argv = sys.argv, ['from_3ds.py', os.path.join(self.out, '3ds', 'achievements', 'games'),
+                                    '0004000000000000', 'Back', 'USA', 'CTR-P-XXXE']
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                from_3ds.main()
+        finally:
+            sys.argv = argv
+        return os.path.join(games, 'Back')
+
+    def test_locked_pictures_come_over(self):
+        self.save(repo.LOCKED, (48, 48), (255, 0, 0, 255))
+        build.build([self.game], self.out)
+        back = self.import_back()
+        self.assertTrue(os.path.exists(os.path.join(back, repo.LOCKED)))
+        self.assertEqual([n for n in os.listdir(os.path.join(back, 'achievements')) if 'locked' in n], [])
+        _, before = self.icons()
+        again = os.path.join(self.root, 'again')
+        build.build([repo.Game(back)], again)
+        _, after = self.icons(again)
+        self.assertEqual(after, [entry for entry in before if entry[0] != 'MYGAME_TOUCH_PRO'])   # (Wii U only)
+
+    def test_own_locked_pictures_come_over_one_each(self):
+        self.save('achievements/MYGAME_FIRST_WIN_locked_3ds.png', (48, 48), (0, 255, 0, 255))
+        build.build([self.game], self.out)
+        back = self.import_back()
+        self.assertFalse(os.path.exists(os.path.join(back, repo.LOCKED)))
+        self.assertEqual(sorted(n for n in os.listdir(os.path.join(back, 'achievements')) if 'locked' in n),
+                         ['MYGAME_FIRST_WIN_locked_3ds.png', 'MYGAME_STREETPASS_locked_3ds.png'])
 
     def test_id_too_long_for_the_3ds_pictures(self):
         next(a for a in self.game.achievements if a['id'] == 'MYGAME_TOUCH_PRO').update(

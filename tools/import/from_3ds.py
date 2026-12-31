@@ -4,7 +4,9 @@ until all have moved.
     python tools/import/from_3ds.py <the app's achievements/games folder> <TitleID> <game folder name> <region> <product code>
 
 There is no tier in a definitions.txt, so points of 25 or more become gold, 10 or more silver and the rest bronze.
-The app has no picture larger than 48x48, so the _wiiu ones are still needed afterwards.
+The app has no picture larger than 48x48, so the _wiiu ones are still needed afterwards. Pictures for locked
+achievements come over too: one achievement_locked_3ds.png when every achievement has the same one, else one
+achievements/<ID>_locked_3ds.png each.
 """
 import os
 import re
@@ -107,10 +109,20 @@ def main():
                                         'https://github.com/LiamTrader43/3ds-Achievements'], achievements)
     writing.write_text(os.path.join(target, repo.CONDITIONS), conditions)
     icons = read('icons.bin')
-    for i in range(struct.unpack_from('<H', icons, 6)[0]):
-        id_, at, _ = struct.unpack_from('<32sII', icons, 8 + 40 * i)
+    count, locked = struct.unpack_from('<H', icons, 6)[0], {}
+    for i in range(count):
+        id_, at, locked_at = struct.unpack_from('<32sII', icons, 8 + 40 * i)
+        id_ = id_.rstrip(b'\0').decode()
         picture = untiled565(icons[at:at + 4608], 48, True)
-        picture.save(os.path.join(target, 'achievements', id_.rstrip(b'\0').decode() + '_3ds.png'), optimize=True)
+        picture.save(os.path.join(target, 'achievements', id_ + '_3ds.png'), optimize=True)
+        if locked_at:
+            locked[id_] = icons[locked_at:locked_at + 4608]
+    if locked and len(locked) == count and len(set(locked.values())) == 1:
+        untiled565(next(iter(locked.values())), 48, True).save(os.path.join(target, repo.LOCKED), optimize=True)
+    else:
+        for id_, data in locked.items():
+            untiled565(data, 48, True).save(os.path.join(target, 'achievements', id_ + '_locked_3ds.png'),
+                                            optimize=True)
     untiled565(read('title.smdh')[0x24C0:], 48, False).convert('RGB').save(
         os.path.join(target, 'icon_3ds.png'), optimize=True)
     b, g, r = Image.frombytes('RGB', (240, 432), read('hero.bin')).split()

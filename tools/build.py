@@ -189,18 +189,24 @@ def tiled565(image, transparent=True):
 
 def icons_bin(game):
     """The format is in the 3DS app's sysmodule/tracker/source/icons.h. Pictures used twice are stored once. A Wii U
-    achievement whose ID is too long for it is left out, so the app shows that one without its picture."""
+    achievement whose ID is too long for it is left out, so the app shows that one without its picture. Each entry has
+    its picture while locked too, if the game has one (repo.Game.locked_picture); without, the app makes a grey one."""
     entries = [a for a in game.achievements
                if len(a['id']) <= repo.LONGEST_3DS_ID and os.path.exists(game.picture(a, '3ds'))]
     index = bytearray(b'A3IC' + struct.pack('<HH', 1, len(entries)))
     body, places = bytearray(), {}
-    for a in entries:
-        source = game.picture(a, '3ds')
+
+    def place(source):
         if source not in places:
             places[source] = 8 + 40 * len(entries) + len(body)
             with Image.open(source) as image:
-                body += tiled565(image)
-        index += a['id'].encode('ascii').ljust(32, b'\0') + struct.pack('<II', places[source], 0)
+                body.extend(tiled565(image))
+        return places[source]
+
+    for a in entries:
+        unlocked = place(game.picture(a, '3ds'))
+        locked = game.locked_picture(a)
+        index += a['id'].encode('ascii').ljust(32, b'\0') + struct.pack('<II', unlocked, place(locked) if locked else 0)
     return bytes(index + body)
 
 
