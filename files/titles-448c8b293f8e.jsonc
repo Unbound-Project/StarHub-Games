@@ -1,0 +1,1206 @@
+{
+    "version": 1,
+    "games": [
+        {
+            "name": "The Amazing Spider-Man",
+            "folder": "AmazingSpiderMan",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001011C300",
+                    "region": "USA",
+                    "productCode": "WUP-P-AMZE"
+                },
+                {
+                    "titleId": "0005000010128300",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AMZP"
+                }
+            ]
+        },
+        {
+            "name": "The Amazing Spider-Man 2",
+            "folder": "AmazingSpiderMan2",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010146A00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AM9E"
+                },
+                {
+                    "titleId": "000500001016D600",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AM9P"
+                }
+            ]
+        },
+        {
+            "name": "Batman: Arkham City Armoured Edition",
+            "folder": "ArkhamCity",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010AB00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ABTE"
+                },
+                {
+                    "titleId": "0005000010111300",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ABTP"
+                },
+                {
+                    "titleId": "0005000010112900",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ABTJ"
+                }
+            ]
+        },
+        {
+            "name": "Batman: Arkham Origins",
+            "folder": "ArkhamOrigins",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010137C00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AZEE"
+                },
+                {
+                    "titleId": "0005000010136C00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AZEP"
+                },
+                {
+                    "titleId": "0005000010154600",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AZEJ"
+                }
+            ]
+        },
+        {
+            "name": "Batman: Arkham Origins Blackgate - Deluxe Edition",
+            "folder": "ArkhamOriginsBlackgate",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001016DF00",
+                    "region": "USA",
+                    "productCode": "WUP-P-WBME"
+                },
+                {
+                    "titleId": "000500001016D300",
+                    "region": "EUR",
+                    "productCode": "WUP-P-WBMP"
+                }
+            ],
+            "pluginName": "Batman: Arkham Origins Blackgate"
+        },
+        {
+            "name": "Assassin's Creed III",
+            "folder": "AssassinsCreedIII",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010106B00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ASSE"
+                },
+                {
+                    "titleId": "000500001010F600",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASSP"
+                },
+                {
+                    "titleId": "0005000010112400",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ASSJ"
+                }
+            ]
+        },
+        {
+            "name": "Assassin's Creed IV Black Flag",
+            "folder": "AssassinsCreedIV",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010138B00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ASBE"
+                },
+                {
+                    "titleId": "0005000010138800",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASBP"
+                },
+                {
+                    "titleId": "000500001014C800",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ASBJ"
+                }
+            ]
+        },
+        {
+            "name": "Bayonetta",
+            "folder": "Bayonetta",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010157E00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AAFE"
+                },
+                {
+                    "titleId": "0005000010157F00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AAFD"
+                },
+                {
+                    "titleId": "000500001014DB00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AAFJ"
+                }
+            ]
+        },
+        {
+            "name": "Bayonetta 2",
+            "folder": "Bayonetta2",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010172600",
+                    "region": "USA",
+                    "productCode": "WUP-P-AQUE"
+                },
+                {
+                    "titleId": "0005000010172700",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AQUP"
+                },
+                {
+                    "titleId": "000500001011B900",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AQUJ"
+                }
+            ]
+        },
+        {
+            "name": "Call of Duty: Black Ops II",
+            "folder": "BlackOpsII",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010CF00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AECE"
+                },
+                {
+                    "titleId": "0005000010113400",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AECP",
+                    "languages": "English, French"
+                },
+                {
+                    "titleId": "0005000010113500",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AECI",
+                    "languages": "Spanish, Italian"
+                },
+                {
+                    "titleId": "0005000010113700",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AECD",
+                    "languages": "German"
+                },
+                {
+                    "titleId": "000500001011B400",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AECJ"
+                }
+            ]
+        },
+        {
+            "name": "007 Legends",
+            "folder": "BondLegends",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010E600",
+                    "region": "USA",
+                    "productCode": "WUP-P-ASVE"
+                },
+                {
+                    "titleId": "0005000010110700",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASVP"
+                }
+            ]
+        },
+        {
+            "name": "Call of Duty: Ghosts",
+            "folder": "CallOfDutyGhosts",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010146800",
+                    "region": "USA",
+                    "productCode": "WUP-P-ACPE"
+                },
+                {
+                    "titleId": "0005000010156100",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ACPP",
+                    "languages": "English, French, German"
+                },
+                {
+                    "titleId": "0005000010157600",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ACPI",
+                    "languages": "Spanish, Italian"
+                },
+                {
+                    "titleId": "0005000010157900",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ACPJ"
+                }
+            ]
+        },
+        {
+            "name": "Captain Toad: Treasure Tracker",
+            "folder": "CaptainToad",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010180600",
+                    "region": "USA",
+                    "productCode": "WUP-P-AKBE"
+                },
+                {
+                    "titleId": "0005000010180700",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AKBP"
+                },
+                {
+                    "titleId": "0005000010180500",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AKBJ"
+                }
+            ]
+        },
+        {
+            "name": "Darksiders II",
+            "folder": "Darksiders2",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010AD00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AD2E"
+                },
+                {
+                    "titleId": "0005000010110F00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AD2P"
+                }
+            ]
+        },
+        {
+            "name": "Darksiders Warmastered Edition",
+            "folder": "DarksidersWarmastered",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101FA600",
+                    "region": "USA",
+                    "productCode": "WUP-P-BEDE"
+                },
+                {
+                    "titleId": "00050000101F9700",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BEDP"
+                }
+            ]
+        },
+        {
+            "name": "Deus Ex: Human Revolution - Director's Cut",
+            "folder": "DeusEx",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001012BA00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ADXE"
+                },
+                {
+                    "titleId": "000500001012B200",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ADXP"
+                }
+            ]
+        },
+        {
+            "name": "Donkey Kong Country: Tropical Freeze",
+            "folder": "DkcTropicalFreeze",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010137F00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ARKE"
+                },
+                {
+                    "titleId": "0005000010138300",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ARKP"
+                },
+                {
+                    "titleId": "0005000010144800",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ARKJ"
+                }
+            ]
+        },
+        {
+            "name": "Injustice: Gods Among Us",
+            "folder": "Injustice",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010111700",
+                    "region": "USA",
+                    "productCode": "WUP-P-AJSE"
+                },
+                {
+                    "titleId": "0005000010111A00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AJSP"
+                },
+                {
+                    "titleId": "0005000010140700",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AJSJ"
+                }
+            ]
+        },
+        {
+            "name": "Just Dance 2015",
+            "folder": "JustDance2015",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010179100",
+                    "region": "USA",
+                    "productCode": "WUP-P-BJDE"
+                },
+                {
+                    "titleId": "0005000010176F00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BJDP"
+                }
+            ]
+        },
+        {
+            "name": "Just Dance 2016",
+            "folder": "JustDance2016",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101B9000",
+                    "region": "USA",
+                    "productCode": "WUP-P-AJ6E"
+                },
+                {
+                    "titleId": "00050000101B9800",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AJ6P"
+                }
+            ]
+        },
+        {
+            "name": "Just Dance 2017",
+            "folder": "JustDance2017",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101EB200",
+                    "region": "USA",
+                    "productCode": "WUP-P-BJ7E"
+                },
+                {
+                    "titleId": "00050000101EAA00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BJ7P"
+                }
+            ]
+        },
+        {
+            "name": "Just Dance 2018",
+            "folder": "JustDance2018",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010211300",
+                    "region": "USA",
+                    "productCode": "WUP-P-BJ8E"
+                },
+                {
+                    "titleId": "0005000010210C00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BJ8P"
+                }
+            ]
+        },
+        {
+            "name": "Just Dance 2019",
+            "folder": "JustDance2019",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010217300",
+                    "region": "USA",
+                    "productCode": "WUP-P-HJDE"
+                },
+                {
+                    "titleId": "0005000010217000",
+                    "region": "EUR",
+                    "productCode": "WUP-P-HJDP"
+                }
+            ]
+        },
+        {
+            "name": "Just Dance Kids 2014",
+            "folder": "JustDanceKids2014",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010145200",
+                    "region": "USA",
+                    "productCode": "WUP-P-AJKE"
+                },
+                {
+                    "titleId": "0005000010145B00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AJKP"
+                }
+            ]
+        },
+        {
+            "name": "Mario Kart 7",
+            "folder": "MarioKart7",
+            "platforms": [
+                "3ds"
+            ],
+            "releases": [
+                {
+                    "titleId": "0004000000030800",
+                    "region": "USA",
+                    "productCode": "CTR-P-AMKE"
+                },
+                {
+                    "titleId": "0004000000030600",
+                    "region": "JPN",
+                    "productCode": "CTR-P-AMKJ"
+                },
+                {
+                    "titleId": "0004000000030700",
+                    "region": "EUR",
+                    "productCode": "CTR-P-AMKP"
+                }
+            ],
+            "needsRelease": 9
+        },
+        {
+            "name": "Mario Party 10",
+            "folder": "MarioParty10",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010162D00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ABAE"
+                },
+                {
+                    "titleId": "0005000010162E00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ABAP"
+                },
+                {
+                    "titleId": "0005000010161F00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ABAJ"
+                }
+            ]
+        },
+        {
+            "name": "Mass Effect 3 Special Edition",
+            "folder": "MassEffect3",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010DC00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AMEE"
+                },
+                {
+                    "titleId": "000500001010F500",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AMEP"
+                },
+                {
+                    "titleId": "0005000010113000",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AMEJ"
+                }
+            ]
+        },
+        {
+            "name": "Minecraft: Wii U Edition",
+            "folder": "Minecraft",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101D9D00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AUME"
+                },
+                {
+                    "titleId": "00050000101D7500",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AUMP"
+                },
+                {
+                    "titleId": "00050000101DBE00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AUMJ"
+                }
+            ]
+        },
+        {
+            "name": "Monster Hunter 3 Ultimate",
+            "folder": "MonsterHunter3Ultimate",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010118300",
+                    "region": "USA",
+                    "productCode": "WUP-P-AHDE"
+                },
+                {
+                    "titleId": "0005000010117200",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AHDP"
+                },
+                {
+                    "titleId": "0005000010104D00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AHDJ"
+                }
+            ]
+        },
+        {
+            "name": "NES Remix",
+            "folder": "NesRemix",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010146000",
+                    "region": "USA",
+                    "productCode": "WUP-P-WMGE"
+                },
+                {
+                    "titleId": "0005000010146100",
+                    "region": "EUR",
+                    "productCode": "WUP-P-WMGP"
+                },
+                {
+                    "titleId": "0005000010145F00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-WMGJ"
+                }
+            ]
+        },
+        {
+            "name": "NES Remix 2",
+            "folder": "NesRemix2",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010162500",
+                    "region": "USA",
+                    "productCode": "WUP-P-WF2E"
+                },
+                {
+                    "titleId": "0005000010162600",
+                    "region": "EUR",
+                    "productCode": "WUP-P-WF2P"
+                },
+                {
+                    "titleId": "0005000010162400",
+                    "region": "JPN",
+                    "productCode": "WUP-P-WF2J"
+                }
+            ]
+        },
+        {
+            "name": "New Super Mario Bros. 2",
+            "folder": "NewSuperMarioBros2",
+            "platforms": [
+                "3ds"
+            ],
+            "releases": [
+                {
+                    "titleId": "000400000007AE00",
+                    "region": "USA",
+                    "productCode": "CTR-P-ABEE"
+                },
+                {
+                    "titleId": "000400000007AD00",
+                    "region": "JPN",
+                    "productCode": "CTR-P-ABEJ"
+                },
+                {
+                    "titleId": "000400000007AF00",
+                    "region": "EUR",
+                    "productCode": "CTR-P-ABEP"
+                },
+                {
+                    "titleId": "0004000000137D00",
+                    "region": "JPN",
+                    "productCode": "CTR-P-BMAJ",
+                    "notes": "Gold Edition"
+                },
+                {
+                    "titleId": "0004000000137E00",
+                    "region": "USA",
+                    "productCode": "CTR-P-BMAE",
+                    "notes": "Gold Edition"
+                },
+                {
+                    "titleId": "0004000000137F00",
+                    "region": "EUR",
+                    "productCode": "CTR-P-BMAP",
+                    "notes": "Special Edition"
+                }
+            ],
+            "needsRelease": 9
+        },
+        {
+            "name": "Need for Speed Most Wanted U",
+            "folder": "NfsMostWanted",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010128800",
+                    "region": "USA",
+                    "productCode": "WUP-P-ANSE"
+                },
+                {
+                    "titleId": "0005000010128400",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ANSP"
+                },
+                {
+                    "titleId": "000500001012B700",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ANSJ"
+                }
+            ]
+        },
+        {
+            "name": "Nintendo Land",
+            "folder": "NintendoLand",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010102000",
+                    "region": "USA",
+                    "productCode": "WUP-P-ALCE"
+                },
+                {
+                    "titleId": "0005000010102100",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ALCP"
+                },
+                {
+                    "titleId": "0005000010101F00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ALCJ"
+                }
+            ]
+        },
+        {
+            "name": "Ocarina of Time 3D",
+            "folder": "OcarinaOfTime3D",
+            "platforms": [
+                "3ds"
+            ],
+            "releases": [
+                {
+                    "titleId": "0004000000033500",
+                    "region": "USA",
+                    "productCode": "CTR-P-AQEE"
+                },
+                {
+                    "titleId": "0004000000033400",
+                    "region": "JPN"
+                },
+                {
+                    "titleId": "0004000000033600",
+                    "region": "EUR"
+                }
+            ],
+            "needsRelease": 9
+        },
+        {
+            "name": "ONE PIECE Unlimited World Red",
+            "folder": "OnePieceUnlimitedWorldRed",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010175C00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AUNE"
+                },
+                {
+                    "titleId": "0005000010175D00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AUNP"
+                },
+                {
+                    "titleId": "0005000010148000",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AUNJ"
+                }
+            ]
+        },
+        {
+            "name": "Paper Mario: Sticker Star",
+            "folder": "PaperMarioStickerStar",
+            "platforms": [
+                "3ds"
+            ],
+            "releases": [
+                {
+                    "titleId": "00040000000A5E00",
+                    "region": "USA",
+                    "productCode": "CTR-P-AG5E"
+                },
+                {
+                    "titleId": "00040000000A5D00",
+                    "region": "JPN",
+                    "productCode": "CTR-P-AG5J"
+                },
+                {
+                    "titleId": "00040000000A5F00",
+                    "region": "EUR",
+                    "productCode": "CTR-P-AG5P"
+                }
+            ],
+            "needsRelease": 9
+        },
+        {
+            "name": "Rayman Legends",
+            "folder": "RaymanLegends",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010B100",
+                    "region": "USA",
+                    "productCode": "WUP-P-ARME"
+                },
+                {
+                    "titleId": "0005000010111400",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ARMP"
+                },
+                {
+                    "titleId": "0005000010112600",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ARMJ"
+                }
+            ]
+        },
+        {
+            "name": "Resident Evil Revelations",
+            "folder": "ResidentEvilRevelations",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001012CF00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ABHE"
+                },
+                {
+                    "titleId": "000500001012B400",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ABHP"
+                },
+                {
+                    "titleId": "0005000010113100",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ABHJ",
+                    "notes": "BIOHAZARD REVELATIONS Unveiled Edition"
+                }
+            ]
+        },
+        {
+            "name": "Scribblenauts Unlimited",
+            "folder": "ScribblenautsUnlimited",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010B200",
+                    "region": "USA",
+                    "productCode": "WUP-P-ASCE"
+                },
+                {
+                    "titleId": "000500001010F900",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASCP"
+                },
+                {
+                    "titleId": "0005000010111E00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASCX",
+                    "notes": "Australian release"
+                }
+            ]
+        },
+        {
+            "name": "Skylanders Giants",
+            "folder": "SkylandersGiants",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010D700",
+                    "region": "USA",
+                    "productCode": "WUP-P-ASLE"
+                },
+                {
+                    "titleId": "0005000010116000",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASLP"
+                }
+            ]
+        },
+        {
+            "name": "Skylanders Imaginators",
+            "folder": "SkylandersImaginators",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101F4D00",
+                    "region": "USA",
+                    "productCode": "WUP-P-BL6E"
+                },
+                {
+                    "titleId": "00050000101FB100",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BL6P"
+                }
+            ]
+        },
+        {
+            "name": "Skylanders SuperChargers",
+            "folder": "SkylandersSuperChargers",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101B8500",
+                    "region": "USA",
+                    "productCode": "WUP-P-BS5E"
+                },
+                {
+                    "titleId": "00050000101BFC00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BS5P"
+                }
+            ]
+        },
+        {
+            "name": "Skylanders SWAP Force",
+            "folder": "SkylandersSwapForce",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010139200",
+                    "region": "USA",
+                    "productCode": "WUP-P-ASFE"
+                },
+                {
+                    "titleId": "0005000010140400",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ASFP"
+                }
+            ]
+        },
+        {
+            "name": "Skylanders Trap Team",
+            "folder": "SkylandersTrapTeam",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001017C600",
+                    "region": "USA",
+                    "productCode": "WUP-P-BK7E"
+                },
+                {
+                    "titleId": "0005000010181F00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-BK7P"
+                }
+            ]
+        },
+        {
+            "name": "Sniper Elite V2",
+            "folder": "SniperEliteV2",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010134E00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AS8E"
+                },
+                {
+                    "titleId": "0005000010133B00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AS8P"
+                },
+                {
+                    "titleId": "0005000010145300",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AS8J"
+                }
+            ]
+        },
+        {
+            "name": "Sonic & All-Stars Racing Transformed",
+            "folder": "SonicAllStarsRacingTransformed",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001010B300",
+                    "region": "USA",
+                    "productCode": "WUP-P-AS2E"
+                },
+                {
+                    "titleId": "0005000010111F00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AS2P"
+                },
+                {
+                    "titleId": "000500001015B400",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AS2J"
+                }
+            ]
+        },
+        {
+            "name": "Super Smash Bros. for Wii U",
+            "folder": "SuperSmashBros",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010144F00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AXFE"
+                },
+                {
+                    "titleId": "0005000010145000",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AXFP"
+                },
+                {
+                    "titleId": "0005000010110E00",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AXFJ"
+                }
+            ]
+        },
+        {
+            "name": "Wii Party U",
+            "folder": "WiiPartyU",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010137D00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ANXE"
+                },
+                {
+                    "titleId": "0005000010137E00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ANXP"
+                },
+                {
+                    "titleId": "000500001011A800",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ANXJ"
+                }
+            ]
+        },
+        {
+            "name": "Wii Sports Club",
+            "folder": "WiiSportsClub",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "0005000010144D00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AWSE"
+                },
+                {
+                    "titleId": "0005000010144E00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AWSP"
+                },
+                {
+                    "titleId": "000500001012F100",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AWSJ"
+                }
+            ]
+        },
+        {
+            "name": "The Wonderful 101",
+            "folder": "Wonderful101",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "000500001012DC00",
+                    "region": "USA",
+                    "productCode": "WUP-P-ACME"
+                },
+                {
+                    "titleId": "0005000010135300",
+                    "region": "EUR",
+                    "productCode": "WUP-P-ACMP"
+                },
+                {
+                    "titleId": "0005000010116300",
+                    "region": "JPN",
+                    "productCode": "WUP-P-ACMJ"
+                }
+            ]
+        },
+        {
+            "name": "Xenoblade Chronicles X",
+            "folder": "XenobladeChroniclesX",
+            "platforms": [
+                "wiiu"
+            ],
+            "releases": [
+                {
+                    "titleId": "00050000101C4D00",
+                    "region": "USA",
+                    "productCode": "WUP-P-AX5E"
+                },
+                {
+                    "titleId": "00050000101C4C00",
+                    "region": "EUR",
+                    "productCode": "WUP-P-AX5D"
+                },
+                {
+                    "titleId": "0005000010116100",
+                    "region": "JPN",
+                    "productCode": "WUP-P-AX5J"
+                }
+            ]
+        }
+    ]
+}
