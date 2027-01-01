@@ -234,15 +234,44 @@ class Building(WithGame):
         build.build([self.game], self.out)
         self.assertEqual(self.read(*folder, 'trophy.bin')[4608:], bytes(4608))
 
-    def test_only_games_earned_on_3ds_go_to_its_app(self):
+    def test_a_wii_u_only_game_goes_to_the_3ds_app_as_a_wii_u_game(self):
         os.remove(os.path.join(self.path, repo.CONDITIONS))
         game = repo.Game(self.path)
         for a in game.achievements:
             a['platforms'] = ['wiiu']
         build.build([game], self.out)
-        self.assertEqual(sorted(os.listdir(os.path.join(self.out, '3ds'))), ['for_later'])
-        self.assertEqual(sorted(os.listdir(os.path.join(self.out, '3ds', 'for_later', 'games', '0004000000000000'))),
-                         ['hero.bin', 'icons.bin', 'title.smdh'])
+        games = os.path.join(self.out, '3ds', 'achievements', 'games')
+        self.assertEqual(sorted(os.listdir(os.path.join(self.out, '3ds'))), ['achievements'])
+        self.assertEqual(sorted(os.listdir(games)), ['wiiu'])
+        self.assertEqual(sorted(os.listdir(os.path.join(games, 'wiiu'))), ['0005000010000000', '0005000010000100'])
+        self.assertEqual(sorted(os.listdir(os.path.join(games, 'wiiu', '0005000010000000'))),
+                         ['hero.bin', 'icons.bin', 'list.txt', 'title.smdh'])
+
+    def test_wii_u_list(self):
+        folder = ('3ds', 'achievements', 'games', 'wiiu', '0005000010000000')
+        text = self.read(*folder, 'list.txt').decode()
+        self.assertEqual(text.splitlines()[1:], [
+            '@title My Game',
+            'MYGAME_FIRST_WIN First Win | Win a race. | 5',
+            'MYGAME_TOUCH_PRO Touch Pro | Win a race with the GamePad. | 10'])      # no 3DS-only one, no conditions
+        self.assertTrue(text.startswith('#'))
+        self.assertEqual(self.read('3ds', 'achievements', 'games', 'wiiu', '0005000010000100', 'version.txt').decode(),
+                         "# My Game (EUR, WUP-P-XXXP): the USA game's achievements and progress\n"
+                         'game 0005000010000000\n')
+        data = self.read(*folder, 'icons.bin')
+        ids = [struct.unpack_from('<32s', data, 8 + 40 * i)[0].rstrip(b'\0').decode()
+               for i in range(struct.unpack_from('<H', data, 6)[0])]
+        self.assertEqual(ids, ['MYGAME_FIRST_WIN', 'MYGAME_TOUCH_PRO'])
+        self.assertEqual(self.read(*folder, 'hero.bin'),
+                         self.read('3ds', 'achievements', 'games', '0004000000000000', 'hero.bin'))
+
+    def test_a_3ds_only_game_has_no_wii_u_folder(self):
+        game = repo.Game(self.path)
+        del game.info['wiiu']
+        for a in game.achievements:
+            a['platforms'] = ['3ds']
+        build.build([game], self.out)
+        self.assertNotIn('wiiu', os.listdir(os.path.join(self.out, '3ds', 'achievements', 'games')))
 
     def starpad_files(self):
         """index.txt's lines by name, after checking each file against its line."""

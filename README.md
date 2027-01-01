@@ -60,8 +60,8 @@ has to be converted on a 3DS and nobody has to run anything.
 - Never edit the `3ds` branch. The next change to `main` replaces it.
 - The branch always has a single commit, so old pictures don't make the repository bigger.
 - The app has this repository's owner and name, and the branch's name, built in. Don't change them once it is released.
-- Only games that can be earned on 3DS are sent. The others' pictures wait in `out/3ds/for_later` until the app can show
-  them.
+- Wii U games go to `achievements/games/wiiu/<TitleID>/`, without their conditions: the 3DS app shows them with what
+  StarHub says the player unlocked on a Wii U. A game on both consoles has a folder for each.
 
 ## StarPad's download
 
