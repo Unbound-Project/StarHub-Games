@@ -8,8 +8,10 @@
     out/3ds/achievements/games/<TitleID>/
                                    the 3DS app, laid out as its own repository is: definitions.txt, icons.bin,
                                    hero.bin, title.smdh, trophy.bin, and version.txt for the other regions
-    out/3ds/for_later/games/<TitleID>/
-                                   pictures of the games that can't be earned on 3DS, for when the app can show them
+    out/3ds/achievements/games/wiiu/<TitleID>/
+                                   the Wii U games, which the 3DS app shows with what StarHub says the player unlocked:
+                                   list.txt (definitions.txt without the conditions), the same pictures, and
+                                   version.txt for the other regions
     out/starhub/tiers.json         StarHub: what each achievement is worth
     out/index.json                 every file above with its size and SHA-256, for apps that download them
 """
@@ -187,11 +189,12 @@ def tiled565(image, transparent=True):
     return bytes(out)
 
 
-def icons_bin(game):
+def icons_bin(game, achievements=None):
     """The format is in the 3DS app's sysmodule/tracker/source/icons.h. Pictures used twice are stored once. A Wii U
     achievement whose ID is too long for it is left out, so the app shows that one without its picture. Each entry has
-    its picture while locked too, if the game has one (repo.Game.locked_picture); without, the app makes a grey one."""
-    entries = [a for a in game.achievements
+    its picture while locked too, if the game has one (repo.Game.locked_picture); without, the app makes a grey one.
+    achievements: the ones to give pictures (all of the game's if None)."""
+    entries = [a for a in (game.achievements if achievements is None else achievements)
                if len(a['id']) <= repo.LONGEST_3DS_ID and os.path.exists(game.picture(a, '3ds'))]
     index = bytearray(b'A3IC' + struct.pack('<HH', 1, len(entries)))
     body, places = bytearray(), {}
@@ -252,25 +255,39 @@ def definitions(game):
     return '\n'.join(lines) + '\n'
 
 
+def wiiu_list(game):
+    """The 3DS app's list.txt for a Wii U game: its definitions.txt without the conditions. The 3DS can't earn them,
+    so the app only shows them, with what StarHub says the player unlocked on a Wii U."""
+    lines = ['# %s for Wii U: earned on a Wii U, shown by the 3DS app' % game.name, '@title ' + game.name]
+    for a in game.earned_on('wiiu'):
+        lines.append('%s %s | %s | %d' % (a['id'], a['name']['en'], a['description']['en'], game.points(a)))
+    return '\n'.join(lines) + '\n'
+
+
 def build_3ds(game, out):
-    earned = bool(game.earned_on('3ds'))
-    root = os.path.join(out, 'achievements' if earned else 'for_later', 'games')
-    releases = game.releases('3ds') or game.releases('wiiu')
+    """The game's folder for the 3DS app: one for 3DS and one for Wii U, if it is earned on that console."""
+    games = os.path.join(out, 'achievements', 'games')
+    if game.earned_on('3ds'):
+        build_3ds_folder(game, games, game.releases('3ds'), 'definitions.txt', definitions(game), game.achievements)
+    if game.earned_on('wiiu') and game.releases('wiiu'):
+        build_3ds_folder(game, os.path.join(games, 'wiiu'), game.releases('wiiu'), 'list.txt', wiiu_list(game),
+                         game.earned_on('wiiu'))
+
+
+def build_3ds_folder(game, root, releases, list_name, text, achievements):
     main = releases[0]['titleId']
     folder = os.path.join(root, main)
-    if earned:
-        text = definitions(game)
-        if len(text.encode('utf-8')) > MOST_DEFINITIONS:
-            sys.exit('%s: definitions.txt is over the 3DS app\'s 64 KB' % game.folder)
-        write(os.path.join(folder, 'definitions.txt'), text)
-        for release in releases[1:]:
-            which = ', '.join(release[k] for k in ('region', 'productCode') if k in release) or 'another release'
-            shared = '%s game' % releases[0]['region'] if 'region' in releases[0] else 'main game'
-            lines = ["# %s (%s): the %s's achievements and progress" % (game.name, which, shared), 'game ' + main]
-            lines += ['shift ' + shift for shift in release.get('shifts', [])]
-            write(os.path.join(root, release['titleId'], 'version.txt'), '\n'.join(lines) + '\n')
-    if any(os.path.exists(game.picture(a, '3ds')) for a in game.achievements):
-        write(os.path.join(folder, 'icons.bin'), icons_bin(game))
+    if len(text.encode('utf-8')) > MOST_DEFINITIONS:
+        sys.exit('%s: %s is over the 3DS app\'s 64 KB' % (game.folder, list_name))
+    write(os.path.join(folder, list_name), text)
+    for release in releases[1:]:
+        which = ', '.join(release[k] for k in ('region', 'productCode') if k in release) or 'another release'
+        shared = '%s game' % releases[0]['region'] if 'region' in releases[0] else 'main game'
+        lines = ["# %s (%s): the %s's achievements and progress" % (game.name, which, shared), 'game ' + main]
+        lines += ['shift ' + shift for shift in release.get('shifts', [])]
+        write(os.path.join(root, release['titleId'], 'version.txt'), '\n'.join(lines) + '\n')
+    if any(os.path.exists(game.picture(a, '3ds')) for a in achievements):
+        write(os.path.join(folder, 'icons.bin'), icons_bin(game, achievements))
     if os.path.exists(game.banner('3ds')):
         with Image.open(game.banner('3ds')) as image:
             write(os.path.join(folder, 'hero.bin'), hero_bin(image))
