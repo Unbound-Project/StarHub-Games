@@ -1,0 +1,95 @@
+# Xenoblade Chronicles X for Wii U: earned on a Wii U, shown by the 3DS app
+@title Xenoblade Chronicles X
+XCX_005 Prologue in Progress (5/5) | Completed the Prologue. | 5
+XCX_010 Chapter 1 in Progress (5/5) | Completed Chapter 1. | 5
+XCX_014 Chapter 2 in Progress (4/4) | Completed Chapter 2. | 5
+XCX_018 Chapter 3 in Progress (4/4) | Completed Chapter 3. | 5
+XCX_022 Chapter 4 in Progress (4/4) | Completed Chapter 4. | 5
+XCX_027 Chapter 5 in Progress (5/5) | Completed Chapter 5. | 5
+XCX_031 Chapter 6 in Progress (4/4) | Completed Chapter 6. | 5
+XCX_035 Chapter 7 in Progress (4/4) | Completed Chapter 7. | 5
+XCX_038 Chapter 8 in Progress (3/3) | Completed Chapter 8. | 5
+XCX_042 Chapter 9 in Progress (4/4) | Completed Chapter 9. | 5
+XCX_045 Chapter 10 in Progress (3/3) | Completed Chapter 10. | 5
+XCX_049 Chapter 11 in Progress (4/4) | Completed Chapter 11. | 5
+XCX_054 Chapter 12 in Progress (5/5) | Completed Chapter 12. | 25
+XCX_171 The Team Leader's Heart | Reached maximum affinity with Elma. | 5
+XCX_172 The Genius Girl's Heart | Reached maximum affinity with Lin. | 5
+XCX_173 The Jolly Xeno's Heart | Reached maximum affinity with L. | 5
+XCX_174 The Hot Temper's Heart | Reached maximum affinity with Irina. | 5
+XCX_175 The Farmboy's Heart | Reached maximum affinity with Gwin. | 5
+XCX_176 The Tough Guy's Heart | Reached maximum affinity with Doug. | 5
+XCX_177 The Secretary's Heart | Reached maximum affinity with Nagi. | 5
+XCX_178 The Xeno Girl's Heart | Reached maximum affinity with Celica. | 5
+XCX_179 The Killer Ostrich's Heart | Reached maximum affinity with Frye. | 5
+XCX_180 The Quiet One's Heart | Reached maximum affinity with Phog. | 5
+XCX_181 The Deadly One's Heart | Reached maximum affinity with the Murderess. | 5
+XCX_182 The Kindly One's Heart | Reached maximum affinity with Hope. | 5
+XCX_183 The Rookie's Heart | Reached maximum affinity with Mia. | 5
+XCX_492 Expert Drifter | Reached the maximum Drifter rank. | 5
+XCX_493 Expert Striker | Reached the maximum Striker rank. | 5
+XCX_494 Expert Samurai Gunner | Reached the maximum Samurai Gunner rank. | 5
+XCX_495 Expert Duelist | Reached the maximum Duelist rank. | 5
+XCX_496 Expert Shield Trooper | Reached the maximum Shield Trooper rank. | 5
+XCX_497 Expert Bastion Warrior | Reached the maximum Bastion Warrior rank. | 5
+XCX_498 Expert Commando | Reached the maximum Commando rank. | 5
+XCX_499 Expert Winged Viper | Reached the maximum Winged Viper rank. | 5
+XCX_500 Expert Full Metal Jaguar | Reached the maximum Full Metal Jaguar rank. | 5
+XCX_501 Expert Partisan Eagle | Reached the maximum Partisan Eagle rank. | 5
+XCX_502 Expert Astral Crusader | Reached the maximum Astral Crusader rank. | 5
+XCX_503 Expert Enforcer | Reached the maximum Enforcer rank. | 5
+XCX_504 Expert Psycorruptor | Reached the maximum Psycorruptor rank. | 5
+XCX_505 Expert Mastermind | Reached the maximum Mastermind rank. | 5
+XCX_506 Expert Blast Fencer | Reached the maximum Blast Fencer rank. | 5
+XCX_507 Expert Galactic Knight | Reached the maximum Galactic Knight rank. | 5
+XCX_377 Mira Revealed | Surveyed all of planet Mira. | 25
+XCX_326 Primordia: Survey Complete | Surveyed all of Primordia. | 5
+XCX_331 Noctilum: Survey Complete | Surveyed all of Noctilum. | 5
+XCX_336 Oblivia: Survey Complete | Surveyed all of Oblivia. | 5
+XCX_341 Sylvalum: Survey Complete | Surveyed all of Sylvalum. | 5
+XCX_346 Cauldros: Survey Complete | Surveyed all of Cauldros. | 5
+XCX_405 Data Probe Install Complete | Installed 104 data probes. | 10
+XCX_408 FrontierNav Expert | Linked eight adjacent data probes in a chain. | 5
+XCX_273 Expert Pioneer | Discovered 100 areas. | 5
+XCX_279 Expert Explorer | Discovered 30 unexplored territories or scenic viewpoints. | 5
+XCX_276 Expert Traveler | Discovered 70 landmarks. | 5
+XCX_399 All Skills Complete | Maximized all field skills. | 5
+XCX_395 Treasure King | Opened 500 field treasures. | 10
+XCX_391 The Seeker | Completed the Collectopedia! | 25
+XCX_381 Expert Collector | Obtained 2,000 collectibles. | 10
+XCX_189 All Info Completed! | Gathered 1,000 pieces of info. | 10
+XCX_266 The Geek | Obtained all holofigures. | 25
+XCX_263 DIY Master | Customized the barracks 100 times. | 5
+XCX_269 So Many Figures | Displayed 5 holofigures in the barracks. | 5
+XCX_473 Lord of the Crushers | Destroyed enemy appendages 2,000 times. | 10
+XCX_461 Revenge! | Killed a golden-crown tyrant. | 5
+XCX_509 One and Done | Won a battle with single-digit HP remaining. | 5
+XCX_510 Lucky Sevens | Won a battle with 777 HP remaining. | 5
+XCX_488 Class Skills Master | Learned 16 class skills. | 5
+XCX_491 Arts Master | Learned new Arts 32 times (Arts learned together count as one). | 5
+XCX_518 Soul Voice King | Used Soul Voices successfully 1,000 times. | 10
+XCX_485 BLADE Captain | Reached character level 60. | 25
+XCX_440 BLADE Superstar | Reached BLADE level 10. | 10
+XCX_426 Skell Pilot | Boarded a Skell for the first time. | 5
+XCX_425 Skell Nut | Purchased 30 Skells. | 10
+XCX_420 Diving Freak | Fell into pits 100 times. | 5
+XCX_059 The Jack-of-All-Trades | Completed 100 basic, normal, or affinity missions. | 10
+XCX_068 The Rough Road | Completed 300 basic missions. | 10
+XCX_789 BLADE Mission Master | Completed 5 BLADE missions. | 5
+XCX_073 Affinity Bursting | Completed 40 affinity missions. | 10
+XCX_170 Reliable Partner | Reached maximum affinity with any character. | 5
+XCX_252 Affinity Chart President | Surpassed 300 characters on the Affinity Chart. | 10
+XCX_257 Relationship Master | Revealed 300 relationships between characters on the Affinity Chart. | 10
+XCX_430 Billionaire | Accumulated 10,000,000 credits. | 10
+XCX_433 Absurd Spender | Spent 5,000,000 credits. | 10
+XCX_414 Miranium King | Mined 1,000,000 miranium. | 10
+XCX_411 Virtual Tourism King | Earned 3,000,000 FrontierNav revenue. | 10
+XCX_436 Slot Machine | Added 777 augment slots. | 5
+XCX_226 Sakuraba CEO | Increased Sakuraba Industries to Level 5. | 5
+XCX_229 Grenada CEO | Increased Grenada Galactic to Level 5. | 5
+XCX_232 C&C CEO | Increased Candid & Credible to Level 5. | 5
+XCX_235 Meredith CEO | Increased Meredith & Co. to Level 5. | 5
+XCX_238 Six Stars CEO | Increased Six Stars to Level 5. | 5
+XCX_241 Orphean Tech CEO | Increased Orphean Technologies to Level 5. | 5
+XCX_244 Nopon CG CEO | Increased the Nopon Commerce Guild to Level 5. | 5
+XCX_247 Factory 1.21 CEO | Increased Factory 1.21 to Level 5. | 5

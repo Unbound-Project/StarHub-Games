@@ -1,0 +1,44 @@
+# Skylanders Imaginators for Wii U: earned on a Wii U, shown by the 3DS app
+@title Skylanders Imaginators
+SKI_01 Off and Running! | Finish Cradle of Creation on any difficulty. | 5
+SKI_02 Two Down! | Finish Mushroom River on any difficulty. | 5
+SKI_03 Road Scholar | Finish Scholarville on any difficulty. | 5
+SKI_04 Storm Stopper | Finish Shellmont Shores on any difficulty. | 5
+SKI_05 Battleship Borrower | Finish Sky Fortress on any difficulty. | 5
+SKI_06 Fizz Fixer | Finish Fizzland on any difficulty. | 5
+SKI_07 Hardcore Gamer | Finish Golden Arcade on any difficulty. | 5
+SKI_08 Brainwash Buster | Finish Dragon Temple on any difficulty. | 5
+SKI_09 Cake Maker | Finish Abandoned Amusement Park on any difficulty. | 5
+SKI_10 Foiled Again | Finish The Lair of Kaos on any difficulty. | 5
+SKI_11 No Madness For You! | Finish 3 adventures in Mausoleum of Madness or Danger Dungeon. | 10
+SKI_12 Great Gladiator | Finish 3 adventures in Battlefield Blitz, the Battleship or Operation: More War. | 10
+SKI_13 Local Liberator | Finish 3 adventures in Calamity City or Trouble Town. | 10
+SKI_14 Just Getting Started | Open your first Sensei Elemental Realm. | 5
+SKI_15 What? No Damage??? | Clear the Gong Challenge in Cradle of Creation without taking damage. | 10
+SKI_16 I'll Take the Next One | In Mushroom River, send Eruptor down the river alone on a raft. | 5
+SKI_17 Demolitionist | Blow up 15 exploding barrels and crates in Scholarville. | 5
+SKI_18 Banananas! | Eat 5 bunches of bananas in Shellmont Shores. | 5
+SKI_19 Wrecking Baller | In Sky Fortress, smash every crate on the Vulture Cargo Ship with the wrecking ball. | 5
+SKI_20 Fizzy Landscaping | Clear 9 trees with fizzy bottles in Fizzland. | 5
+SKI_21 King of Cake | Score over 4,000 in the Candy Cake Gumdrop Land game in Golden Arcade. | 5
+SKI_22 The Ultimate Tourist | Visit every island on the way down from the Dragon Temple. | 5
+SKI_23 No Hill Too Steep! | Smash 25 falling boulders in Abandoned Amusement Park. | 5
+SKI_24 Big Winner! | In The Lair of Kaos, break Kaos' gameshow scoreboard by scoring too many points. | 10
+SKI_25 Savior of Skylands VI | Finish Story Mode on any difficulty. | 25
+SKI_26 Self Reflection | Take a selfie in the Hall of Selfies. | 5
+SKI_27 Star Voyager | Earn all three star objectives in any chapter. | 5
+SKI_28 K-TROLL King | Beat 10 Troll Radio challenges. | 5
+SKI_29 Lock YES! | Solve 10 lock puzzles. | 5
+SKI_30 Clash Titan | Win 10 Creation Clash matches. | 5
+SKI_31 Gong Bonger | Clear 3 Battle Gong challenges. | 10
+SKI_32 Secret Spelunker | Go down a rabbit hole on the map. | 5
+SKI_33 No Longer a Noob! | Earn 5 objective stars. | 5
+SKI_34 Getting Serious Here | Earn 10 objective stars. | 5
+SKI_35 Whoa! That's High! | Earn 20 objective stars. | 25
+SKI_36 Black Belt | Raise any Sensei to level 20. | 10
+SKI_37 Sky-Chi for Ye | Open a Sensei Shrine. | 5
+SKI_38 Imagine All That Imaginite! | Open 50 Imaginite chests. | 10
+SKI_39 Ooh - rare! | Get a Rare weapon and give it to an Imaginator. | 5
+SKI_40 Really is Epic | Get an Epic weapon and give it to an Imaginator. | 5
+SKI_41 Not a Myth Anymore! | Get an Ultimate weapon and give it to an Imaginator. | 10
+SKI_42 Fear the Gear! | Kit out an Imaginator with every piece of Ultimate gear. | 25

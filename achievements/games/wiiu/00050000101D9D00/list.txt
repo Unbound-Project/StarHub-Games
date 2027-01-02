@@ -1,0 +1,82 @@
+# Minecraft: Wii U Edition for Wii U: earned on a Wii U, shown by the 3DS app
+@title Minecraft: Wii U Edition
+openInventory Taking Inventory | Open your inventory. | 5
+mineWood Getting Wood | Punch a tree until a block of Wood pops out. | 5
+buildWorkBench Benchmarking | Craft a workbench with four blocks of Wooden Planks. | 5
+buildPickaxe Time to Mine! | Use Planks and Sticks to make a Pickaxe. | 5
+buildFurnace Hot Topic | Construct a Furnace out of eight Cobblestone blocks. | 5
+acquireIron Acquire Hardware | Smelt an Iron Ingot. | 10
+buildHoe Time to Farm! | Make a Hoe. | 5
+makeBread Bake Bread | Turn Wheat into Bread. | 10
+bakeCake The Lie | Bake a Cake using: Wheat, Sugar, Milk and Eggs. | 10
+buildBetterPickaxe Getting an Upgrade | Construct a better Pickaxe. | 5
+cookFish Delicious Fish | Catch and cook Fish! | 10
+onARail On A Rail | Travel by Minecart to a point at least 500m in a single direction from where you started. | 25
+buildSword Time to Strike! | Use Planks and Sticks to make a Sword. | 5
+killEnemy Monster Hunter | Attack and destroy a monster. | 5
+killCow Cow Tipper | Harvest some Leather. | 5
+flyPig When Pigs Fly | Use a Saddle to ride a Pig, and then have the Pig get hurt from fall damage while riding it. | 25
+leaderOfThePack Leader of the Pack | Befriend five Wolves. | 10
+MOARTools MOAR Tools | Construct one type of each tool. | 5
+dispenseWithThis Dispense With This | Construct a Dispenser. | 10
+InToTheNether Into The Nether | Construct a Nether Portal. | 10
+eatPorkChop Pork Chop | Cook and eat a Pork Chop. | 5
+play100Days Passing the Time | Play for 100 days. | 5
+arrowKillCreeper Archer | Kill a Creeper with Arrows. | 5
+snipeSkeleton Sniper Duel | Kill a Skeleton with an Arrow from more than 50 meters. | 10
+diamonds DIAMONDS! | Acquire Diamonds with your iron tools. | 25
+ghast Return to Sender | Destroy a Ghast with a Fireball. | 25
+blazeRod Into Fire | Relieve a Blaze of its rod. | 10
+potion Local Brewery | Brew a Potion. | 10
+theEnd The End? | Enter an End Portal. | 25
+theEnd2 The End. | Kill the Enderdragon. | 25
+enchantments Enchanter | Construct an Enchantment Table. | 10
+overkill Overkill | Deal nine hearts of damage in a single hit. | 5
+bookcase Librarian | Build some Bookshelves to improve your Enchantment Table. | 5
+adventuringTime Adventuring Time | Discover 17 of the 40 different biomes. | 10
+repopulation Repopulation | Breed two Cows with Wheat. | 5
+diamondsToYou Diamonds to you! | Throw Diamonds at another player. | 5
+theHaggler The Haggler | Mine or purchase 30 Emeralds. | 10
+potPlanter Pot Planter | Craft and place a Flower Pot. | 5
+itsASign It's a Sign! | Craft and place a Sign. | 5
+ironBelly Iron Belly | Stop starvation using Rotten Flesh. | 5
+haveAShearfulDay Have a Shearful Day | Use Shears to obtain Wool from a Sheep. | 5
+rainbowCollection Rainbow Collection | Gather all 16 colors of Wool. | 10
+stayingFrosty Stayin' Frosty | Swim in Lava while having the Fire Resistance effect. | 5
+chestfulOfCobblestone Chestful of Cobblestone | Mine 1,728 Cobblestone and place it in a Chest. | 5
+renewableEnergy Renewable Energy | Smelt Wood Trunks using Charcoal to make more Charcoal. | 5
+musicToMyEars Music to my Ears | Play a Music Disc in a Jukebox. | 5
+bodyGuard Body Guard | Create an Iron Golem. | 5
+ironMan Iron Man | Wear a full suit of Iron Armor. | 5
+zombieDoctor Zombie Doctor | Cure a Zombie Villager. | 25
+lionTamer Lion Tamer | Tame an Ocelot. | 5
+spawnWither The Beginning? | Spawn the Wither. | 10
+killWither The Beginning. | Kill the Wither. | 10
+fullBeacon Beaconator | Create and fully power a Beacon. | 25
+overpowered Overpowered | Eat a Notch Apple. | 10
+theDyeOutfit Tie Dye Outfit | Dye all 4 unique pieces of Leather Armor. | 5
+trampoline Trampoline | Bounce 30 blocks upward off a Slime Block. | 5
+theEndAgain The End... Again... | Respawn the Enderdragon. | 10
+youNeedAMint You Need a Mint | Collect Dragon's Breath in a Glass Bottle. | 10
+superSonic Super Sonic | Use an Elytra to fly through a 1 by 1 gap while moving faster than 40 m/s. | 25
+drySpell Dry Spell | Dry a Sponge in a Furnace. | 5
+freeDiver Free Diver | Stay underwater for 2 minutes. | 10
+superFuel Super Fuel | Power a Furnace with Lava. | 5
+saddleUp Saddle Up | Tame a Horse. | 5
+tasteOfYourOwnMedicine Taste of Your Own Medicine | Poison a Witch with a Splash Potion. | 10
+beamMeUp Beam Me Up | Teleport over 100 meters from a single throw of an Ender Pearl. | 10
+mapRoom Map Room | Place a fully explored Map into an Item Frame. | 10
+camouflage Camouflage | Kill a Mob while wearing the same type of Mob Head. | 5
+theDeepEnd The Deep End | Defeat an Elder Guardian. | 10
+greatViewFromUpHere Great View From Up Here | Levitate up 50 blocks from the attacks of a Shulker. | 5
+changeOfSheets Change of Sheets | Dye your bed a different color. | 5
+cheatingDeath Cheating Death | Use the Totem of Undying to cheat death. | 10
+soIGotThatGoingForMe So I Got That Going For Me... | Lead a Caravan containing at least 5 Llamas. | 5
+letItGo Let It Go! | Walk across the surface of a deep ocean by freezing the water with Frost Walker boots. | 5
+feelingIll Feeling Ill | Defeat an Evoker. | 10
+_1234Pickle One Pickle, Two Pickle, Sea Pickle, Four | Place four Sea Pickles in one block. | 5
+alternativeFuel Alternative Fuel | Use a Dried Kelp block as fuel in a furnace. | 5
+moskstraumen Moskstraumen | Activate a Conduit. | 25
+castaway Castaway | Eat nothing but Kelp for 3 days. | 5
+sleepWithTheFishes Sleep with the Fishes | Stay underwater for one full day without using potions. | 10
+echolocation Echolocation | Bribe a Dolphin. | 10

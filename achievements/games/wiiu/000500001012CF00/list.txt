@@ -1,0 +1,52 @@
+# Resident Evil Revelations for Wii U: earned on a Wii U, shown by the 3DS app
+@title Resident Evil Revelations
+REREV_01 We'll Find You, Jill | Campaign: Clear Episodes 1 - 3. | 5
+REREV_02 Get Us Out of Here! | Campaign: Clear Episodes 4 - 6. | 5
+REREV_03 The Queen Zenobia | Campaign: Clear Episodes 7 - 9. | 5
+REREV_04 The Storm is Gone | Campaign: Clear Episodes 10 - 12. | 5
+REREV_05 The Dark Forest | Campaign: Clear Casual difficulty or higher. | 5
+REREV_06 The Shores of Purgatory | Campaign: Clear Normal difficulty or higher. | 5
+REREV_07 The Vestibule of Hell | Campaign: Clear Infernal difficulty. | 25
+REREV_08 Surviving Deep Darkness | Campaign: Clear the game in Normal difficulty or above without dying once. | 10
+REREV_09 First Victim | Campaign: Scan 1 hidden hand print. | 5
+REREV_10 Traces of Tragedy | Campaign: Scan 15 hidden hand prints. | 5
+REREV_11 Last Victim | Campaign: Scan 30 hidden hand prints. | 5
+REREV_12 Researcher | Campaign: Scan an enemy for the first time. | 5
+REREV_13 Research Complete | Campaign: Scan all enemy types. | 5
+REREV_14 B.O.W. Hunter | Campaign: Defeat 150 enemies. | 5
+REREV_15 Living on the Edge | Campaign: Stop an enemy bullet with your knife. | 5
+REREV_16 By the Crosshairs | Campaign: Defeat Rachael before she gets to the cafeteria. | 5
+REREV_17 Bamboozle the Oozes | Campaign: Defeat 10 Oozes with headshots. | 5
+REREV_18 Die Another Day | Campaign: Evade a Scagdead's instant-death attack. | 5
+REREV_19 Triple Play | Campaign: Defeat 3 enemies with one shock grenade. | 5
+REREV_20 A Packaged Deal | Campaign: Defeat a Scarmiglione as a whole without killing both parts of its body separately. | 5
+REREV_21 Rockets are for Losers | Campaign: Defeat a Malacoda without using a rocket launcher. | 5
+REREV_22 The Pool Is Open | Campaign: Swim in the Solarium. | 5
+REREV_23 Dodge Master | Campaign: Dodge 20 times. | 5
+REREV_24 Angry Fist | Campaign: Land 10 fully charged physical attacks. | 5
+REREV_25 First Circle Traveler | Raid Mode: Clear all stages in Raid mode on Chasm. | 5
+REREV_26 Midland Traveler | Raid Mode: Clear all stages in Raid mode on Trench. | 5
+REREV_27 Seventh Circle Traveler | Raid Mode: Clear all stages in Raid mode on Abyss. | 5
+REREV_28 First Circle Overseer | Raid Mode: Clear all stages in Raid mode on Chasm with an S rank. | 5
+REREV_29 Midland Overseer | Raid Mode: Clear all stages in Raid mode on Trench with an S rank. | 5
+REREV_30 Seventh Circle Overseer | Raid Mode: Clear all stages in Raid mode on Abyss with an S rank. | 5
+REREV_31 Beyond the Veil | Raid Mode: Clear the bonus stage, The Ghost Ship. | 10
+REREV_32 On Your Way | Raid Mode: Reach player level 5. | 5
+REREV_33 Moving on Up | Raid Mode: Reach player level 10. | 5
+REREV_34 Reaching Higher | Raid Mode: Reach player level 20. | 5
+REREV_35 Raising the Bar | Raid Mode: Reach player level 30. | 5
+REREV_36 Meteoric Rise | Raid Mode: Reach player level 40. | 5
+REREV_37 Top of My Game | Raid Mode: Reach player level 50. | 10
+REREV_38 One for Each Minnesota Lake | Raid Mode: Defeat 10,000 enemies. | 5
+REREV_39 That'll Leave a Mark | Raid Mode: Inflict 100,000 points of damage to an enemy in one hit. | 5
+REREV_40 Dynamic Duo | Raid Mode: Land a fully charged physical attack on an enemy at the same time as your partner. | 5
+REREV_41 Legendary Find | Raid Mode: Obtain a super rare weapon. | 5
+REREV_42 Legends Are Made, Not Born | Raid Mode: Obtain all super rare weapons. | 5
+REREV_43 Shop 'til Ya Drop | Raid Mode: Spend 1,000,000 <BP> in the store. | 5
+REREV_44 The Unbroken Thread | Raid Mode: Acquire No Damage Bonus for the first time. | 5
+REREV_45 Gutsy | Raid Mode: Clear a stage at 5 levels lower than the recommended level. | 5
+REREV_46 Three is the Magic Number | Raid Mode: Acquire Trinity Bonus for the first time. | 5
+REREV_47 Bonus Enthusiast | Raid Mode: Acquire 10 bonuses. | 5
+REREV_48 Bonus Ace | Raid Mode: Acquire 50 bonuses. | 5
+REREV_49 Bonus Legend | Raid Mode: Acquire 100 bonuses. | 5
+REREV_50 Bonus Demi-god | Raid Mode: Acquire 150 bonuses. | 10

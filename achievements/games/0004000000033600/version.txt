@@ -1,0 +1,3 @@
+# Ocarina of Time 3D (EUR): the USA game's achievements and progress
+game 0004000000033500
+shift 0x0871E840 0x08724753 +0x92FD0

@@ -1,0 +1,52 @@
+# Bayonetta for Wii U: earned on a Wii U, shown by the 3DS app
+@title Bayonetta
+BAYO_01 A Primer In The Magical Arts | Complete the Vestibule. | 5
+BAYO_02 Fortitudo, Bringer Of Flame | Defeat Fortitudo on any difficulty. | 5
+BAYO_03 Temperantia, Manipulator Of Wind | Defeat Temperantia on any difficulty. | 5
+BAYO_04 Iustitia, Giver Of Life | Defeat Iustitia on any difficulty. | 5
+BAYO_05 Sapientia, Controller Of Seas | Defeat Sapientia on any difficulty. | 5
+BAYO_06 Master Of The Heavens | Defeat Father Balder on any difficulty. | 5
+BAYO_07 Taste Of The Witching Hour | Complete all Chapters on any difficulty. | 5
+BAYO_08 Chapters 1-4 (Normal) | Complete Chapters 1 through 4 on Normal difficulty. | 5
+BAYO_09 Chapters 5-7 (Normal) | Complete Chapters 5 through 7 on Normal difficulty. | 5
+BAYO_10 Chapters 8-11 (Normal) | Complete Chapters 8 through 11 on Normal difficulty. | 5
+BAYO_11 Chapters 12-13 (Normal) | Complete Chapters 12 and 13 on Normal difficulty. | 5
+BAYO_12 Chapters 14-Epilogue (Normal) | Complete Chapters 14 through the Epilogue on Normal difficulty. | 5
+BAYO_13 Umbra Witch | Complete all Chapters on Normal difficulty. | 10
+BAYO_14 New Testament: Ch. 1-4 (Hard) | Complete Chapters 1 through 4 on Hard difficulty. | 5
+BAYO_15 New Testament: Ch. 5-7 (Hard) | Complete Chapters 5 through 7 on Hard difficulty. | 5
+BAYO_16 New Testament: Ch. 8-11 (Hard) | Complete Chapters 8 through 11 on Hard difficulty. | 5
+BAYO_17 New Testament: Ch. 12-13 (Hard) | Complete Chapters 12 and 13 on Hard difficulty. | 5
+BAYO_18 New Testament: Close The Book | Complete Chapters 14 through the Epilogue on Hard difficulty. | 5
+BAYO_19 Umbra Elder | Complete all Chapters on Hard difficulty. | 10
+BAYO_20 Legendary Dark Witch | Complete all Chapters on ∞ Climax difficulty. | 25
+BAYO_21 I'm A Bit... I Mean Witch. | Execute a Torture Attack. | 5
+BAYO_22 Feels Good, Doesn't It? | Execute 50 Torture Attacks. | 5
+BAYO_23 You Want To Touch Me? | Engage Witch Time successfully 10 times. | 5
+BAYO_24 Nice Try | Engage Witch Time successfully 10 times consecutively. | 10
+BAYO_25 Platinum! | Earn 10 Platinum Medals. Must be earned in 10 different battles. | 5
+BAYO_26 Double, Double, Toil And Trouble | Create 20 Concoctions. | 5
+BAYO_27 Tread Not So Softly | Kill an enemy by jumping on top of them. | 5
+BAYO_28 Nice And Relaxed | Avert 10 enemy attacks with the Moon of Mahaa-Kalaa equipped. | 5
+BAYO_29 Touch And It Will Hurt | Counter 10 enemy attacks with the Moon of Mahaa-Kalaa equipped. | 5
+BAYO_30 Touch And It Will REALLY Hurt | Counter three enemy attacks consecutively with the Moon of Mahaa-Kalaa equipped. | 10
+BAYO_31 Come Here, Little Boy | Taunt and defeat five plus angered enemies while taking no damage. Gaze of Despair may be equipped. | 5
+BAYO_32 Wicked Weaver | Execute a Wicked Weave attack while using Dodge Offset. | 5
+BAYO_33 Wicked Weave Master | Execute 20 Wicked Weave attacks while using Dodge Offset. | 10
+BAYO_34 The Deepest Cut | Kill 20 enemies using only Iai-Jutsu with Shuraba. (Iai-Jutsu performed by holding the kick button.) | 5
+BAYO_35 Higher And Higher | While never setting foot on the ground, grab enemies 10 times using Kulshedra. | 5
+BAYO_36 The Ice Witch | Freeze 20 enemies while wearing Odette. | 5
+BAYO_37 Seeker Of Magic | Purchase three new techniques. | 5
+BAYO_38 Commander Of Magic | Purchase all techniques. | 10
+BAYO_39 Record Collector | Obtain three complete Angelic Hymn Gold LPs. | 5
+BAYO_40 Record Fanatic | Obtain seven complete Angelic Hymn Gold LPs. | 10
+BAYO_41 Treasure Collector | Discover half of all the Umbra Witches' final resting places. | 5
+BAYO_42 Treasure Fanatic | Discover all of the Umbra Witches' final resting places. | 10
+BAYO_43 The Path To The Heavens | Discover all Alfheim portals. | 5
+BAYO_44 Angel May Cry | Complete half of all Alfheim portals. | 10
+BAYO_45 Angel Slayer | Complete all Alfheim portals. | 25
+BAYO_46 Truth In Its Purest Form | Collect all of Antonio's notes. | 10
+BAYO_47 Naughty Tentacles | Destroy all the tentacles that drop down together during a single sequence in Chapter 9. | 5
+BAYO_48 A Mother's Love | Defend Cereza during the out of body experience, ensuring she takes no damage. | 5
+BAYO_49 Fire The Afterburners | Earn Platinum Medals during Verse 1 and Verse 2 of Chapter 14. | 5
+BAYO_50 Just In The Nick Of Time | Dodge the runaway streetcar during Chapter 2. | 5

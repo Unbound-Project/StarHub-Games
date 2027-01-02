@@ -1,0 +1,27 @@
+# Scribblenauts Unlimited for Wii U: earned on a Wii U, shown by the 3DS app
+@title Scribblenauts Unlimited
+ACH_ALL_STARITES_IN_A_LEVEL Helping Hand | Get all the Starites in any level. | 5
+ACH_3_STARITES_TO_LILY Magical Globe for Rent | Bring 3 Starites to Lily and unlock the world map. | 5
+ACH_8_STARITES_TO_LILY Patches and his Kite | Bring 8 Starites to Lily. | 5
+ACH_12_STARITES_TO_LILY Rex the Dinosaur Hunter | Bring 12 Starites to Lily. | 5
+ACH_16_STARITES_TO_LILY Yarrr, matey! | Bring 16 Starites to Lily. | 5
+ACH_24_STARITES_TO_LILY Chillin’ with Chilly | Bring 24 Starites to Lily. | 5
+ACH_30_STARITES_TO_LILY Tony and the Outlaw | Bring 30 Starites to Lily. | 5
+ACH_40_STARITES_TO_LILY Bubbles’ Magical Aquatic Adventure | Bring 40 Starites to Lily. | 5
+ACH_50_STARITES_TO_LILY Buzzing to the Stars | Bring 50 Starites to Lily. | 5
+ACH_60_STARITES_TO_LILY Sister Savior | Bring 60 Starites to Lily. | 5
+ACH_106_STARITES Starite Get! | Get all 106 Starites! | 25
+ACH_40_MAXWELL_BROTHERS Brotherly Love | Help all 40 of Maxwell’s brothers. | 10
+ACH_ALL_SHARDS_LIVING Living Large | Get all object Shards in the Living category. | 5
+ACH_ALL_SHARDS_FOOD Food Fight | Get all object Shards in the Food category. | 5
+ACH_ALL_SHARDS_VEHICLES Cars, Trains, and Planes | Get all object Shards in the Vehicle category. | 5
+ACH_ALL_SHARDS_MUSIC Jamming Out | Get all object Shards in the Music category. | 5
+ACH_ALL_SHARDS_TECH Playing with Gadgets | Get all object Shards in the Tech category. | 5
+ACH_ALL_SHARDS_WEAPONS Fun with Weapons | Get all object Shards in the Weapon category. | 5
+ACH_ALL_SHARDS_CLOTHES Fashion Statement | Get all object Shards in the Clothes category. | 5
+ACH_ALL_SHARDS_MISC The Kitchen Sink | Get all object Shards in the Misc category. | 5
+ACH_217_OBJ_SHARDS Notepad Explorer | Get all 217 object Shards! | 25
+ACH_CHANGE_AVATAR Maxwell in Disguise | Change your Avatar. | 5
+ACH_USE_OBJECT_SUGGESTOR Try This Instead | Create an object using the Object Suggestor. | 5
+ACH_USE_OBJECT_EDITOR Make it Yours | Make a new object using the Object Editor. | 5
+ACH_DOWNLOAD_CUSTOM_OBJ Window Shopping | Download a custom object from another player. | 5

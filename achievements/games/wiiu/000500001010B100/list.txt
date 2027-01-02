@@ -1,0 +1,52 @@
+# Rayman Legends for Wii U: earned on a Wii U, shown by the 3DS app
+@title Rayman Legends
+RL_01 Barbara's Free! | Free The Barbarian princess | 5
+RL_02 Rock that castle! | Complete the "Castle Rock" painting | 5
+RL_03 Orchestrate this! | Complete the "Orchestral Chaos" painting | 5
+RL_04 Mad world! | Complete the "Mariachi Madness" painting | 5
+RL_05 Splash! | Complete the "Gloo Gloo" painting | 5
+RL_06 Dragon Rider! | Complete the "Dragon Slayer" painting | 5
+RL_07 Journey to the moon | Get rid of the five Dark Teensies | 10
+RL_08 World Tour! | Complete the "Living Dead Party" world | 25
+RL_09 Princess savior! | Rescue the 10 princesses | 10
+RL_10 Teensies' friend | Rescue 150 Teensies | 5
+RL_11 Teensies' hero | Rescue 300 Teensies | 10
+RL_12 The chosen one | Rescue all the kidnapped Teensies | 25
+RL_13 Lucky! | Scratch 10 lucky tickets | 5
+RL_14 Scratch me! | Win and scratch all the lucky tickets | 10
+RL_15 We could be heroes | Collect enough lums to unlock 10 Heroes paintings in the Heroes Gallery | 5
+RL_16 Sooo rich! | Gather 1 million lums and unlock the final Hero | 10
+RL_17 They're so cute! | Win 30 creatures | 5
+RL_18 I just love them! | Win all the creatures | 10
+RL_19 Master of the locks | Break all the locks on the worlds' and levels' paintings | 5
+RL_20 Invaders! | Save enough Teensies and get rid of the Dark Teensies to make all the Invasion paintings appear | 5
+RL_21 That was fast! | Go fast enough to save 3 Teensies in an Invasion painting | 5
+RL_22 Perfect! | Get the 3 lums cups and the 3 Teensy cups of a painting | 5
+RL_23 Swiped clean! | Save all the Teensies in one world to win a Diamond Cup | 5
+RL_24 Bronze Addict | Win all the Bronze Cups from the paintings | 5
+RL_25 Silver Addict | Win all the Silver Cups from the paintings | 5
+RL_26 Gold Addict | Win all the Gold Cups from the paintings | 5
+RL_27 Diamond Addict | Win all the Diamond Cups from the World paintings | 10
+RL_28 Nostalgia | Finish your first "Back to Origins" painting | 5
+RL_29 Old school | Finish all the "Back to Origins" paintings | 10
+RL_30 Turnip combo | Pull a turnip out of the ground with a crush attack, then hit it with a jump kick | 5
+RL_31 Strike! | Kill 5 enemies using turnips | 5
+RL_32 Gardener | Pull 100 turnips out of the ground | 5
+RL_33 This ain't a platform! | Stand on top of an enemy with a shield until he tries to attack you | 5
+RL_34 Axe skater | With Barbara or Elysia, slide on your axe for 30 meters | 5
+RL_35 Bad joke | Destroy the parachutes of 5 enemies to make them fall | 5
+RL_36 Shoot them up! | Get rid of 100 enemies with the Flying Punch | 5
+RL_37 Let him do the job | In one run of "Lucha Libre Get Away", let the Luchador kill 10 enemies for you | 5
+RL_38 Bouncing Island | Collect all the lums flying above the bouncing island in "The Mysterious Inflatable Island" | 5
+RL_39 Watch out! | Kill 10 Toads using their electric projectiles | 5
+RL_40 Splinter Ray | Go through "Mansion of the Deep" without crossing any light from a Dark Sentry or touching any laser | 5
+RL_41 Rubber Ducks | Destroy 5 Rubber Ducks sent by Sharkmen | 5
+RL_42 Just kick it! | Win one Kung Foot game | 5
+RL_43 Challenger! | Unlock all the Challenge paintings | 5
+RL_44 Everywhere! | Take part at least once in the 4 different Challenges | 5
+RL_45 First steps | Win a Bronze cup at the end of a Challenge | 5
+RL_46 On the way to the top! | Win a Silver cup at the end of a Challenge | 5
+RL_47 A true champion | Win a Gold cup at the end of a Challenge | 5
+RL_48 I'm ahead! | Beat one of your friends' scores in a Challenge | 5
+RL_49 The competitor | Beat your friends' scores in the Challenges 30 times | 10
+RL_50 Truly awesome! | Reach the final level of Awesomeness | 10

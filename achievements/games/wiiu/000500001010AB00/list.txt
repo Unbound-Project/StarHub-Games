@@ -1,0 +1,72 @@
+# Batman: Arkham City Armoured Edition for Wii U: earned on a Wii U, shown by the 3DS app
+@title Batman: Arkham City Armoured Edition
+BAC_01 I'm Batman | Put on the Batsuit in Arkham City. | 5
+BAC_02 Acid Bath | Save Catwoman from Two-Face in the courthouse. | 5
+BAC_03 Savior | Save the medical volunteers held hostage in the church. | 5
+BAC_04 Chimney Sweep | Get inside the Steel Mill. | 5
+BAC_05 One-Armed Bandit | Defeat Mr. Hammer, the Joker's lieutenant, in the Steel Mill. | 5
+BAC_06 Communication Breakdown | Shut down the TYGER communication jammers. | 5
+BAC_07 Gladiator | Win the fight in the Museum's gladiator pit. | 5
+BAC_08 Wrecking Ball | Defeat Solomon Grundy. | 10
+BAC_09 Lost And Found | Find the lost Wonder City under Arkham City. | 5
+BAC_10 Sandstorm | Defeat Ra's al Ghul. | 10
+BAC_11 Hide And Seek | Defeat Mr. Freeze. | 10
+BAC_12 Ghost Train | Survive the Joker's ambush in the Steel Mill. | 10
+BAC_13 Freefall | Reach Hugo Strange in Wonder Tower. | 5
+BAC_14 Exit Stage Right | Defeat Clayface. | 10
+BAC_15 Forensic Expert | Collect enough evidence to find Deadshot. | 5
+BAC_16 Contract Terminated | Stop Deadshot. | 10
+BAC_17 Serial Killer | Track down and stop Hush. | 10
+BAC_18 Mystery Stalker | Complete Azrael's side mission. | 5
+BAC_19 Distress Flare | Answer Bane's distress flare. | 5
+BAC_20 Broken Toys | Destroy all of the TITAN containers for Bane. | 10
+BAC_21 Ring Ring | Answer one of Zsasz's ringing phones. | 5
+BAC_22 Dial Z For Murder | Stop Victor Zsasz, the phone booth killer. | 10
+BAC_23 Stop the Clock | Defeat the Mad Hatter. | 5
+BAC_24 Bargaining Chip | Reunite Mr. Freeze with Nora. | 5
+BAC_25 AR Knight | Complete all augmented reality training exercises. | 10
+BAC_26 Fully Loaded | Collect all of Batman's gadgets and upgrades. | 5
+BAC_27 Aggravated Assault | Stop all assaults in Arkham City. | 5
+BAC_28 IQ Test | Solve the first riddle. | 5
+BAC_29 Conundrum | Rescue the first hostage from the Riddler. | 5
+BAC_30 Mastermind | Rescue the second hostage from the Riddler. | 5
+BAC_31 Puzzler | Rescue the third hostage from the Riddler. | 5
+BAC_32 Intellectual | Rescue the fourth hostage from the Riddler. | 5
+BAC_33 Brainteaser | Rescue the fifth hostage from the Riddler. | 10
+BAC_34 Genius | Rescue all of the Riddler's hostages and defeat him. | 10
+BAC_35 Bronze Revenge | Get 24 medals on the original ranked challenge maps as Batman. | 5
+BAC_36 Silver Revenge | Get 48 medals on the original ranked challenge maps as Batman. | 5
+BAC_37 Gold Revenge | Get all 72 medals on the original ranked challenge maps as Batman. | 10
+BAC_38 Campaign Bronze | Get 36 medals on the original challenge campaigns as Batman. | 5
+BAC_39 Campaign Silver | Get 72 medals on the original challenge campaigns as Batman. | 5
+BAC_40 Campaign Gold | Get all 108 medals on the original challenge campaigns as Batman. | 10
+BAC_41 Flawless Freeflow Fighter 2.0 | Complete a combat challenge without taking damage (any character). | 5
+BAC_42 Twice Nightly | Complete New Game Plus. | 10
+BAC_43 Gotham Base Jumper | Jump off the tallest building in Arkham City and glide for a minute without touching the ground. | 5
+BAC_44 Pay Your Respects | Visit the spot in Crime Alley where Bruce's parents died. | 5
+BAC_45 Storyteller | Hear all 12 of Calendar Man's stories. | 5
+BAC_46 Catch | Play remote-controlled Batarang catch. | 5
+BAC_47 50x Combo | Complete a 50-hit combo (any mode, any character). | 5
+BAC_48 Perfect Freeflow 2.0 | Perform a perfect combo using all of Batman's combat moves (any mode). | 5
+BAC_49 Gadget Attack | Use 5 different Quickfire gadgets in one fight (any mode). | 5
+BAC_50 Perfect Knight - Day 2 | Complete everything in Arkham City as Batman: story, side missions, upgrades, collectables, New Game Plus and Riddler's Revenge. | 25
+BAC_51 Sphinx' Riddle | Complete all 40 of Catwoman's Riddler items. | 5
+BAC_52 Arkham City Sirens | As Catwoman, pay Poison Ivy a visit. | 10
+BAC_53 Pick Pocket | As Catwoman, break into Hugo Strange's TYGER vault. | 10
+BAC_54 Family Jewels | As Catwoman, get back the loot Two-Face stole. | 10
+BAC_55 Feline Revenge | Get all 72 medals on the original ranked challenge maps as Catwoman. | 5
+BAC_56 Campaign Kitty | Get all 108 medals on the original challenge campaigns as Catwoman. | 5
+BAC_57 Robin Revenge | Get 78 medals on the original and Robin pack ranked challenge maps as Robin. | 5
+BAC_58 Campaign Wonder | Get 114 medals on the original and Robin pack challenge campaigns as Robin. | 5
+BAC_59 Nightwing Revenge | Get 78 medals on the original and Nightwing pack ranked challenge maps as Nightwing. | 5
+BAC_60 Campaign Nightwing | Get 114 medals on the original and Nightwing pack challenge campaigns as Nightwing. | 5
+BAC_61 Lost Property | In Harley Quinn's Revenge, recover Batman's utility belt. | 5
+BAC_62 Breaking and Entering | In Harley Quinn's Revenge, find a way into Harley's secret base. | 5
+BAC_63 How's It Hanging? | In Harley Quinn's Revenge, clear Harley's gang out of the Dry Docks. | 10
+BAC_64 The Last Laugh | Finish Harley Quinn's Revenge. | 10
+BAC_65 Frequent Flyer | Zip Kick 5 different thugs. | 5
+BAC_66 Battering Ram | Shield Bash 5 different thugs. | 5
+BAC_67 Snap To It | Snap Flash an unarmed thug, an armed thug, an object in the scenery and a Titan. | 5
+BAC_68 Bomb Squad | Defuse all of the bombs in 3 minutes or less. | 5
+BAC_69 A Few New Tricks | As Robin in Harley Quinn's Revenge, use 5 different Quickfire gadgets in one fight. | 5
+BAC_70 Party's Over | Destroy all of Harley's balloons. | 10

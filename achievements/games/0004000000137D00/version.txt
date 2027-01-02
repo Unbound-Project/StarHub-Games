@@ -1,0 +1,6 @@
+# New Super Mario Bros. 2 (JPN, CTR-P-BMAJ): the USA game's achievements and progress
+game 000400000007AE00
+shift 0x005E1E88 0x005E1E88 +0x1000
+shift 0x005E6130 0x005E6288 +0x1028
+shift 0x005E8AC8 0x005E8AC8 +0x1030
+shift 0x005EC298 0x005EE868 +0x1070

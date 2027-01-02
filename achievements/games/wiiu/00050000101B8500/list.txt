@@ -1,0 +1,42 @@
+# Skylanders SuperChargers for Wii U: earned on a Wii U, shown by the 3DS app
+@title Skylanders SuperChargers
+SSC_01 Eon's Elite | Complete Story Mode on Nightmare. | 25
+SSC_02 Jail Break | Beat The Rift to Skylands on any difficulty. | 5
+SSC_03 Sock Sniffer | Beat The Cloudbreather's Crag on any difficulty. | 5
+SSC_04 Cloud Kingdom Clearer | Beat The Cloud Kingdom on any difficulty. | 5
+SSC_05 Back Where You Belong | Beat Land of the Undead on any difficulty. | 5
+SSC_06 Brawl to the Wall | Beat Battlebrawl Island on any difficulty. | 5
+SSC_07 Knowledge Is Power | Beat The Spell Punk Library on any difficulty. | 5
+SSC_08 Yard Work | Beat Gadfly Glades on any difficulty. | 5
+SSC_09 Chicken Bites | Beat Cap'n Cluck's Chicken HQ on any difficulty. | 5
+SSC_10 Vacation Getaway | Beat Monstrous Isles on any difficulty. | 5
+SSC_11 Demolition Derby | Beat Ridepocalypse Demo Derby on any difficulty. | 5
+SSC_12 Power of Attraction | Beat Vault of the Ancients on any difficulty. | 5
+SSC_13 Raiding the Raiders | Beat The Bandit Train on any difficulty. | 5
+SSC_14 Best Driver in Skylands | Earn every Land vehicle star. | 25
+SSC_15 Light Giver | Defeat The Darkness on any difficulty. | 25
+SSC_16 Dime | Reach Portal Master Rank 10. | 5
+SSC_17 Quarter | Reach Portal Master Rank 25. | 5
+SSC_18 Quarter, Nickel, Dime | Reach Portal Master Rank 40. | 5
+SSC_19 Pair of Quarters and a Nickel | Reach Portal Master Rank 55. | 10
+SSC_20 Pair of Quarters, Pair of Dimes | Reach Portal Master Rank 70. | 10
+SSC_21 Perfect Pair | Defeat an enemy while SuperCharged. | 10
+SSC_22 Ready to Roll | Equip a vehicle Mod. | 5
+SSC_23 Check Out My Ride | Equip 3 different Mods on one vehicle. | 5
+SSC_24 Mod Master | Collect 4 vehicle Mods. | 5
+SSC_25 Grease Monkey | Fully upgrade a vehicle. | 5
+SSC_26 Horn Honker | Honk a vehicle's horn. | 5
+SSC_27 Wanna Race? | Complete a Race level. | 5
+SSC_28 Catch Me If You Can | Finish 1st in a Race level on any difficulty. | 5
+SSC_29 Pole Position | Finish 1st in a Race level on every difficulty. | 10
+SSC_30 Road Trip | Get into a vehicle in co-op. | 5
+SSC_31 The Real Collector | Collect 43 Skystones. | 5
+SSC_32 Skystones Savant | Win 15 games of Skystones: Overdrive. | 5
+SSC_33 Feng Shui | Have 5 or more Legendary Treasures active in the Academy at once. | 5
+SSC_34 Archaeologist | Collect 10 Legendary Treasures. | 5
+SSC_35 Live Wire Locksmith | Solve 15 Live Wire Lock puzzles. | 5
+SSC_36 Gold Standard | Earn 6 gold Emblems. | 5
+SSC_37 Ooh, Shiny | Earn 12 gold Emblems. | 25
+SSC_38 Hugo's Hero | Complete 10 of Hugo's quests. | 5
+SSC_39 Tessa's Traveler | Complete 10 of Tessa's quests. | 5
+SSC_40 Driver's Ed | Fully complete one of Buzz's Driver quests. | 10

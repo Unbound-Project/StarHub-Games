@@ -1,0 +1,32 @@
+# Batman: Arkham Origins Blackgate - Deluxe Edition for Wii U: earned on a Wii U, shown by the 3DS app
+@title Batman: Arkham Origins Blackgate - Deluxe Edition
+BAG_00 The Collector | Find all detective cases and have all pickups and upgrades. | 25
+BAG_01 Last Laugh | Defeat Joker. | 5
+BAG_02 Cobblepot's Plot Was All For Naught | Defeat Penguin. | 5
+BAG_03 Face Off | Defeat Black Mask. | 5
+BAG_04 Cage Match | Defeat Bronze Tiger. | 5
+BAG_05 Born on a Monday | Defeat Solomon Grundy. | 5
+BAG_06 The Man Who Sometimes Misses | Defeat Deadshot. | 5
+BAG_07 Domestic Disturbance | Catch Catwoman in Gotham City. | 5
+BAG_08 Cat Scratch Fever | Defeat Catwoman. | 25
+BAG_09 Bad Case of the Mondays | Defeat Grundy using the Shock Batarang and water. | 25
+BAG_10 CSI: Blackgate | Complete your first detective case. | 5
+BAG_11 Party Pooper | Defuse all Joker presents. | 10
+BAG_12 Flew the Coop | Rescue all Penguin hostages. | 10
+BAG_13 Circuit Breaker | Disarm all Black Mask junction boxes. | 10
+BAG_14 Now You're Getting It | Get a 12 hit combo. | 5
+BAG_15 In the Flow | Get a 25 hit combo. | 5
+BAG_16 Unnecessary Roughness | Get a 50 hit combo. | 10
+BAG_17 LEAGUE OF SHADOWS | Get a 100 hit combo. | 10
+BAG_18 Fresh Beats | Beatdown 10 thugs. | 5
+BAG_19 He's Sleeping | Perform 20 stealth takedowns. | 5
+BAG_20 Breathless | Die from inhaling gas. | 5
+BAG_21 Grave Digger | Unlock the Zombie Suit. | 25
+BAG_22 World's Greatest Detective | Complete all detective cases. | 25
+BAG_23 Oral Hygiene | Find and destroy all Joker teeth. | 10
+BAG_24 Bird on a Wire | Find and destroy all Penguin bird cages. | 10
+BAG_25 Unmasked | Find and destroy all of Black Mask's masks. | 5
+BAG_26 World's Snazziest Dresser | Obtain all Batsuits attainable through gameplay. | 25
+BAG_27 Armored Edition | Find all armor upgrades. | 5
+BAG_28 2112 | Find all RUSH upgrades. | 5
+BAG_29 Talk to the Hand | Find all gauntlet upgrades. | 5

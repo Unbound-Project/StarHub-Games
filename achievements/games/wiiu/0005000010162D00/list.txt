@@ -1,0 +1,51 @@
+# Mario Party 10 for Wii U: earned on a Wii U, shown by the 3DS app
+@title Mario Party 10
+MP10_WELCOME_TO_THE_PARTY Welcome to the Party! | Complete a Bowser Party. | 5
+MP10_SUPER_STAR Super Star! | Complete a Mario Party. | 5
+MP10_ON_THE_AMIIBO_PATH On the amiibo Path | Complete an amiibo Party. | 5
+MP10_BOWSER_CHALLENGER Bowser Challenger | Complete a Bowser Challenge. | 5
+MP10_MINIGAME_MAYHEM Minigame Mayhem | Play a Minigame Tournament. | 5
+MP10_COIN_CHALLENGER Coin Challenger | Play Coin Challenge. | 5
+MP10_BEGINNING_BADMINTON Beginning Badminton | Play Badminton Bash. | 5
+MP10_WHAT_A_GEM What a Gem! | Play Jewel Drop. | 5
+MP10_BOWSER_PARTY_PRO Bowser Party Pro | Play all boards in Bowser Party. | 5
+MP10_MARIO_PARTY_PRO Mario Party Pro | Play all boards in Mario Party. | 5
+MP10_BOWSER_BOUND Bowser Bound | Stop on 50 Bowser Spaces. | 5
+MP10_BOWSER_JR_BOUND Bowser Jr. Bound | Stop on 50 Bowser Jr. Spaces. | 5
+MP10_DICE_MANIA Dice Mania | Use 100 Special Dice Blocks in board games. | 5
+MP10_MINI_STAR_MANIA Mini Star Mania | Collect 50 or more Mini Stars in one complete game. | 10
+MP10_SUPER_SUPER_STAR Super Super Star | Win a board game with 40 or more Mini Stars. | 25
+MP10_FOURTH_TIMES_THE_CHARM Fourth Time's the Charm | All 4 players the same Normal Dice Block number in a single round in Bowser Party. | 10
+MP10_BIG_TIME_BOWSER_ROLL Big-Time Bowser Roll | As Bowser, roll a 20 or better in a Bowser Party game. | 5
+MP10_BOWSER_ROLLS_STRONG Bowser Rolls Strong! | As Bowser, roll 7 Dice Blocks at once. | 25
+MP10_DOUBLE_KO Double KO | In Bowser Party, knock out 2 players simultaneously in one Bowser Battle. | 5
+MP10_TRIPLE_KO Triple KO | In Bowser Party, knock out 3 players simultaneously in one Bowser Battle. | 10
+MP10_ANNIHILATION_KO Annihilation KO | In Bowser Party, knock out 4 players simultaneously in one Bowser Battle. | 25
+MP10_BOWSER_ROUT Bowser Rout | As Bowser, win a Bowser Party game in three rounds or fewer. | 10
+MP10_AMIIBO_BONUS_DEBUT amiibo Bonus Debut! | Use an amiibo to get an amiibo Bonus. | 5
+MP10_AMIIBO_CHAMP amiibo Champ | Collect 5 or more Stars and win an amiibo Party. | 5
+MP10_MINIGAME_PRO Minigame Pro | Play all of the free-for-all minigames. | 5
+MP10_TAKE_EM_ALL_ON Take 'Em All On! | Play all 1 vs. 2 or 3 minigames. | 5
+MP10_IT_TAKES_TWO It Takes Two | Play all 2 vs. 2 minigames. | 5
+MP10_BEAT_THE_BOSSES Beat the Bosses | Play all boss minigames. | 5
+MP10_BOWSER_BATTLER Bowser Battler | Play all Bowser Battles. | 5
+MP10_COIN_COLLECTOR Coin Collector | Win Coin Challenge with 50 or more coins. | 5
+MP10_MASTER_HEART_THIEF Master Heart Thief | Get 90 or more hearts in the Bowser Challenge. | 25
+MP10_NOT_SO_HOT Not So Hot | All 4 players survive in Magma Meltdown. | 5
+MP10_NOT_FALLING_FOR_IT Not Falling for It | All 4 players reach the goal without taking damage in Snake Block Party. | 5
+MP10_INVINCIBLE_PARTY Invincible Party | All 4 players get 30 or more points in Cheep Cheep Leap. | 5
+MP10_NO_PANICKING No Panicking | All 4 players get to the goal without taking damage in Peepa Panic. | 5
+MP10_FULL_OF_FRUIT Full of Fruit | All 4 players get 20 or more points in Fruit Scoot Scurry. | 5
+MP10_ACED_IT Aced It! | At least 1 player gets 500 points in Bob-omb Bogey. | 10
+MP10_SLIPPING_THROUGH Slipping Through | All 4 players reach the goal in Spiked Ball Scramble. | 5
+MP10_NO_FOOLIN No Foolin' | All 4 players reach the goal in Foo Me Once. | 5
+MP10_FRUIT_FOR_ALL Fruit for All | All 4 players get 20 or more points in Fruit of the Doom. | 5
+MP10_ON_POINT On Point | All 4 players get 3 or more points in Goomba Gotcha. | 5
+MP10_DEFYING_GRAVITY Defying Gravity | All 4 players survive in Cliffside Crisis. | 5
+MP10_FLYING_HIGH Flying High | All 4 players reach the goal in Fuzzy Fliers. | 5
+MP10_SPEED_RAFTER Speed Rafter | Reach the goal in 20 seconds or less in Rapid River Race. | 5
+MP10_WELL_BEEHAVED Well Beehaved | All 4 players finish Beeline Shrine without taking damage. | 10
+MP10_PIPE_SNIPER Pipe Sniper | All 4 players get 30 or more points in Pipe Sniper. | 10
+MP10_CHAIN_REACTION Chain Reaction | All 4 players get 10 or more points in Bob-omb Combo. | 10
+MP10_PERFECT_PLACEMENT Perfect Placement | All 4 players correctly place the enemies in Meanie Match. | 10
+MP10_STICK_THE_LANDINGS Stick the Landings! | Get 200 points in Soar to Score. | 10

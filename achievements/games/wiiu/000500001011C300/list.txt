@@ -1,0 +1,48 @@
+# The Amazing Spider-Man for Wii U: earned on a Wii U, shown by the 3DS app
+@title The Amazing Spider-Man
+ASM_01 Peter Parker | Finish the game on Human difficulty. | 5
+ASM_02 Vigilante | Finish the game on Hero difficulty. | 10
+ASM_03 Spider-Man | Finish the game on Super Hero difficulty. | 25
+ASM_04 On the Fly | Collect all 700 Spider-Man Comic Pages. | 5
+ASM_05 Librarian | Collect every magazine. | 5
+ASM_06 Tech Savvy | Collect every hidden Tech Piece. | 5
+ASM_07 Corporate | Collect every Oscorp Manual. | 5
+ASM_08 Journalist | Collect all the audio evidence. | 5
+ASM_09 I'm on a Roll! | Reach a 42-hit combo. | 10
+ASM_10 FYI I'm Spider-Man | Perform 25 Signature Moves. | 5
+ASM_11 Haymaker | Land a Web-Rush punch. | 5
+ASM_12 Keep It Together | Hold 6 enemies in webs at the same time. | 5
+ASM_13 Stick to the Plan | Defeat 50 enemies with Stealth Takedowns. | 5
+ASM_14 All Tied Up | Defeat 100 enemies with Stealth Takedowns. | 10
+ASM_15 Who's the Prey? | Win the first fight against the Hunter robots. | 5
+ASM_16 Beating the Odds | Win the second fight against the Hunter robots. | 5
+ASM_17 Siege Averted | Defeat the S-01. | 10
+ASM_18 Big Apple, Big Worm | Defeat the S-02. | 10
+ASM_19 Tomorrow Is Saved | Defeat the S-03. | 10
+ASM_20 Clean Victory | Defeat a Hunter without using your Web-Shooters. | 10
+ASM_21 The Sky Is the Limit | Defeat the S-01 without touching the ground. | 10
+ASM_22 Apparent Defeat | Defeat Iguana. | 5
+ASM_23 Switched Off | Rescue Alistaire Smythe. | 10
+ASM_24 Down for the Count | Defeat Rhino in the sewers. | 5
+ASM_25 Tail? You Lose | Defeat Scorpion in quarantine. | 5
+ASM_26 Jinxed | Defeat Felicia. | 5
+ASM_27 Smell You Later | Defeat Vermin. | 5
+ASM_28 Deeply Sorry | Defeat Nattie. | 5
+ASM_29 Welcome Back, Friend | Defeat Lizard. | 10
+ASM_30 Lightweight Champion | Defeat 100 enemies. | 5
+ASM_31 Middleweight Champion | Defeat 500 enemies. | 10
+ASM_32 Heavyweight Champion | Defeat 1000 enemies. | 25
+ASM_33 Ultimate Spider-Man | Buy every upgrade. | 5
+ASM_34 Amazing Spider-Man | Unlock all the concept art. | 5
+ASM_35 Sky Captain | Chain 10 Web-Rushes in the city. | 5
+ASM_36 Sanitized | Rescue every infected civilian. | 5
+ASM_37 Peace of Mind | Return every escapee to the police. | 5
+ASM_38 Car Hopper | Clear every car chase. | 5
+ASM_39 Negotiator | Resolve every police deadlock. | 5
+ASM_40 Call Interrupted | Destroy a Seeker before it can call a Hunter. | 5
+ASM_41 Friendly Neighbor | Save a hostage caught in a petty crime. | 5
+ASM_42 The Camera Loves You | Complete every XTreme Video challenge. | 5
+ASM_43 A Dash of Spider | Complete every XTreme Race challenge. | 5
+ASM_44 Gladiator | Complete every Oscorp Secret Research Lab. | 5
+ASM_45 Speed Bump Ahead | Defeat Rhino in the city. | 5
+ASM_46 Pest Control | Defeat Scorpion in the city. | 5

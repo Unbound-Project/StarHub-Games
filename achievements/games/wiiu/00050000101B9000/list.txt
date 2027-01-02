@@ -1,0 +1,38 @@
+# Just Dance 2016 for Wii U: earned on a Wii U, shown by the 3DS app
+@title Just Dance 2016
+JD16_01 Welcome to Just Dance® 2016! | Finish your first song. | 5
+JD16_02 Finding your feet | Get 3 stars on a song. | 5
+JD16_03 Just Dance Warm-up | Get 3 stars on 5 different songs. | 5
+JD16_04 NAILED it! | Get 5 stars on a song. | 5
+JD16_05 Born to Perform | Get 5 stars on 5 different songs. | 10
+JD16_06 Solid Gold Performance | Hit every Gold Move in a song. | 5
+JD16_07 You're GOLD, Gold! | Hit every Gold Move in 5 songs. | 5
+JD16_08 It's all Good! | Finish a song scoring only Good moves or better. | 10
+JD16_09 You've got a friend in me... | Finish 5 songs with 2 or more players dancing. | 5
+JD16_10 Party Animal | Finish 20 songs with 2 or more players dancing. | 10
+JD16_11 Perfect Finish! | Score a Perfect on a song's last move (Mash-Ups excluded). | 5
+JD16_12 The perfect combo | Score 10 Perfect moves in a row in any song. | 5
+JD16_13 Got those moves like Jagger | Finish a song with at least 90% Perfect moves (Mash-Ups excluded). | 10
+JD16_14 Dance Crew | Earn 4 Jewels on a song in Collaborative mode. | 5
+JD16_15 Funky Four! | Earn 10 Jewels on a song in Collaborative mode. | 5
+JD16_16 The Dynamic Duo | Get 5 stars on both dancers of a 2-dancer song. | 10
+JD16_17 Out of this world! | Get 3 stars on every song (no Alternates or Mash-Ups). | 10
+JD16_18 The ULTIMATE Just Dance fan | Get 5 stars on every song (no Alternates or Mash-Ups). | 25
+JD16_19 Low Profiling | Look at a friend's Dancer Card (needs Ubisoft's online service). | 5
+JD16_20 Come at me! | Beat a challenger's score (needs Ubisoft's online service). | 5
+JD16_21 Bring it on! | Beat 10 challengers' scores (needs Ubisoft's online service). | 5
+JD16_22 Competitive Spirit | Beat 50 challengers' scores (needs Ubisoft's online service). | 10
+JD16_23 Take all comers | Beat 100 challengers' scores (needs Ubisoft's online service). | 25
+JD16_24 Variety Act | Dance a solo, a duet, a trio and a 4-dancer song. | 5
+JD16_25 First purchase! | Spend 500 Mojo. | 5
+JD16_26 Loaded! | Spend 2,000 Mojo. | 10
+JD16_27 Make it RAIN! | Spend 5,000 Mojo. | 10
+JD16_28 I Want It ALL! | Unlock everything you can buy with Mojo (DLC not needed). | 25
+JD16_29 Forever alone | Dance a 2-dancer song on your own. | 5
+JD16_30 Gonna make you Sweat! | Finish a playlist. | 5
+JD16_31 Power Playlist | Finish a long playlist. | 10
+JD16_32 I got the power! | Create a playlist of your own. | 5
+JD16_33 First quest | Finish first on a Dance Quest (any difficulty). | 5
+JD16_34 Gold Rush | Finish first on every Dance Quest (any difficulty). | 10
+JD16_35 Complete your journey | Finish first on every Dance Quest on Hard. | 25
+JD16_36 You are a star | Play a Showtime. | 5

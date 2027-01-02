@@ -1,0 +1,4 @@
+# Paper Mario: Sticker Star (EUR, CTR-P-AG5P): the USA game's achievements and progress
+game 00040000000A5E00
+shift 0x082BCD54 0x082BEFFF +0x1938
+shift 0x08008580 0x08008580 +0x80

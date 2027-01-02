@@ -1,0 +1,19 @@
+# Need for Speed Most Wanted U for Wii U: earned on a Wii U, shown by the 3DS app
+@title Need for Speed Most Wanted U
+NFSMW_03 Got to Smash Them All | Smash every billboard. | 5
+NFSMW_04 The Gatecrasher | Break through every security gate. | 5
+NFSMW_06 Networking | Find every jack spot. | 5
+NFSMW_07 Cameraman | Trigger every speed camera. | 5
+NFSMW_16 Moving On Up | Shut down your first Most Wanted car to move up the Most Wanted list. | 5
+NFSMW_26 Alpha Dog | Shut down Most Wanted car number 10, the Alfa Romeo 4C Concept. | 5
+NFSMW_27 Charming | Shut down Most Wanted car number 9, the Shelby COBRA 427. | 5
+NFSMW_28 Blackout | Shut down Most Wanted car number 8, the Mercedes-Benz SL 65 AMG. | 5
+NFSMW_29 Lexus Ranger | Shut down Most Wanted car number 7, the Lexus LFA. | 5
+NFSMW_30 Track Weapon | Shut down Most Wanted car number 6, the McLaren MP4-12C. | 5
+NFSMW_31 Arachnophobic | Shut down Most Wanted car number 5, the Porsche 918 Spyder Concept. | 5
+NFSMW_32 Main Avent | Shut down Most Wanted car number 4, the Lamborghini Aventador. | 5
+NFSMW_33 White Gold | Shut down Most Wanted car number 3, the Bugatti Veyron Super Sport. | 5
+NFSMW_34 Mighty Wind | Shut down Most Wanted car number 2, the Pagani Huayra. | 5
+NFSMW_35 Don't Blink | Shut down Most Wanted car number 1, the Koenigsegg Agera R. | 10
+NFSMW_37 First Strike | Take down a cop. | 5
+NFSMW_49 Snake Bite | Shut down the Hennessey Venom GT Spyder from the Ultimate Speed Pack. | 5

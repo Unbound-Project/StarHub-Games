@@ -1,0 +1,40 @@
+# Just Dance 2017 for Wii U: earned on a Wii U, shown by the 3DS app
+@title Just Dance 2017
+JD17_01 Welcome to Just Dance® 2017! | Finish your first song. | 5
+JD17_02 Finding your feet | Get 3 stars on a song. | 5
+JD17_03 Just Dance Warm-up | Get 3 stars on 5 different songs. | 5
+JD17_04 NAILED it! | Get 5 stars on a song. | 5
+JD17_05 Born to Perform | Get 5 stars on 5 different songs. | 5
+JD17_06 Solid Gold Performance | Hit every Gold Move in a song. | 5
+JD17_07 You're GOLD, Gold! | Hit every Gold Move in 5 songs. | 5
+JD17_08 It's all Good! | Finish a song scoring only Good moves or better. | 10
+JD17_09 You've got a friend in me... | Finish 5 songs with 2 or more players dancing. | 5
+JD17_10 Perfect Finish! | Score a Perfect on a song's last move (Mash-Ups excluded). | 5
+JD17_11 The perfect combo | Score 10 Perfect moves in a row in any song. | 5
+JD17_12 Dance Crew | Earn 4 Jewels on a song in Collaborative mode. | 5
+JD17_13 Funky Four! | Earn 10 Jewels on a song in Collaborative mode. | 5
+JD17_14 Out of this world! | Get 3 stars on every song (no Alternates or Mash-Ups). | 5
+JD17_15 The ULTIMATE Just Dance fan | Get 5 stars on every song (no Alternates or Mash-Ups). | 10
+JD17_16 Low Profiling | Look at a friend's Dancer Card (needs Ubisoft's online service). | 5
+JD17_17 Come at me! | Beat a challenger's score (needs Ubisoft's online service). | 5
+JD17_18 Bring it on! | Beat 10 challengers' scores (needs Ubisoft's online service). | 5
+JD17_19 Competitive Spirit | Beat 50 challengers' scores (needs Ubisoft's online service). | 10
+JD17_20 Take all comers | Beat 100 challengers' scores (needs Ubisoft's online service). | 10
+JD17_21 Variety Act | Dance a solo, a duet, a trio and a 4-dancer song. | 5
+JD17_22 First purchase! | Spend 500 Mojo. | 5
+JD17_23 Loaded! | Spend 2,000 Mojo. | 5
+JD17_24 Make it RAIN! | Spend 5,000 Mojo. | 5
+JD17_25 I Want It ALL! | Unlock everything you can buy with Mojo (DLC not needed). | 10
+JD17_26 Gonna make you Sweat! | Dance a Sweat playlist to the end. | 5
+JD17_27 I got the power! | Create a playlist of your own. | 5
+JD17_28 First quest | Finish first on a Dance Quest (any difficulty). | 5
+JD17_29 Gold Rush | Finish first on every Dance Quest (any difficulty). | 10
+JD17_30 Complete your journey | Finish first on every Dance Quest on Hard. | 10
+JD17_33 A long road ahead | Reach level 5. | 5
+JD17_34 What? Already??? | Reach the highest level. | 25
+JD17_35 Like a rollercoaster! | Dance a Just Dance Machine experiment. | 5
+JD17_36 Need more energy! | Fill the Just Dance Machine ship battery to 50%. | 5
+JD17_37 To infinite and beyond! | Fill the Just Dance Machine ship battery to 100%. | 25
+JD17_38 That's a start! | Reach the Superstar rank on a song. | 5
+JD17_39 Dance Master | Reach the Superstar rank on every song. | 25
+JD17_40 Dance Quest Master!!! | Finish first on every Dance Quest on Superstar difficulty. | 25

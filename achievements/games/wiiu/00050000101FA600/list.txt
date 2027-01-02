@@ -1,0 +1,44 @@
+# Darksiders Warmastered Edition for Wii U: earned on a Wii U, shown by the 3DS app
+@title Darksiders Warmastered Edition
+DS1_01 Prison Break | Free Samael from his prison. | 5
+DS1_02 Death Dealer | Meet Vulgrim. | 5
+DS1_03 Like A Bat Outta Hell | Defeat Tiamat. | 10
+DS1_04 One Tough Cookie | Meet Ulthane. | 5
+DS1_05 Rocked Your Face Off | Defeat The Griever. | 10
+DS1_06 Ashes to Ashes | Defeat The Stygian. | 10
+DS1_07 One Mean Mother | Defeat Silitha. | 10
+DS1_08 Payback's A B**** | Defeat Straga. | 10
+DS1_09 The Final Challenger? | Defeat The Destroyer. | 10
+DS1_10 Balance Restored | Finish the game on Normal difficulty. | 25
+DS1_11 The True Horseman | Finish the game on Apocalyptic difficulty. | 25
+DS1_12 To Move A Mountain | Get the Earthcaller. | 5
+DS1_13 Who's Counting? | Defeat more angels than Ulthane. | 5
+DS1_14 Reach Out And Touch Somebody | Get the Abyssal Chain. | 5
+DS1_15 Into the Void | Get the Voidwalker. | 5
+DS1_16 Elemental Thief | Get the Crossblade. | 5
+DS1_17 Sight Beyond Sight | Get the Mask of Shadows. | 5
+DS1_18 Devastator | Kill 10 enemies with one Blade Geyser wrath attack. | 5
+DS1_19 Treasure Hunter | Open 150 caskets. | 10
+DS1_20 Tremor Bringer | Get the Tremor Gauntlet. | 5
+DS1_21 An Old Friend | Get Mercy. | 5
+DS1_22 Reaper | Get the Scythe. | 5
+DS1_23 Aerial Predator | Kill 160 enemies while riding the angelic beast. | 5
+DS1_24 Full Power | Collect every Lifestone. | 10
+DS1_25 Wrath of War | Collect every Wrath Core. | 10
+DS1_26 Ultimate Blade | Forge the Armageddon Blade. | 10
+DS1_27 Wrath Machine | Get every Wrath Power. | 5
+DS1_28 Reunited | Get Ruin back. | 5
+DS1_29 Slayer | Kill 666 demons. | 5
+DS1_30 Don't Make Me Angry | Get the Chaos Form ability. | 5
+DS1_31 Chasm Jumper | Get the Shadowflight ability. | 5
+DS1_32 World Raider | Collect all 27 Artifacts. | 10
+DS1_33 Legendary Form | Collect the whole Abyssal Armor set. | 10
+DS1_34 River of Blood | Shed 3000 gallons of demon blood. | 5
+DS1_35 Dark Rider | Ride 100 miles on horseback. | 5
+DS1_36 Horseman | Kill 150 demons on horseback. | 5
+DS1_37 Time Lapse | Get the Chronomancer ability. | 5
+DS1_38 Battle Hardened | Max out every weapon and unlock every combat move. | 10
+DS1_39 High Flier | Kill 5 Duskbats without touching the ground. | 5
+DS1_40 Improvised Kills | Kill 150 enemies with things from the surroundings. | 5
+DS1_41 You Call This Easy? | Finish the game on Easy difficulty. | 25
+DS1_42 Open Air Parking | Destroy a helicopter with a vehicle during the apocalypse. | 5

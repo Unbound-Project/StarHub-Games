@@ -1,0 +1,458 @@
+@title Paper Mario: Sticker Star
+# Paper Mario: Sticker Star (USA) - title ID 00040000000A5E00
+# Achievement definitions for 3ds-Achievements.
+#
+# The loaded save file (pm4_0/1/2.bin) is mirrored in RAM at 0x082BCD54 and kept live, so
+# RAM address = 0x082BCD54 + save file offset. Thanks to yellows8's stickerhax and Brionjv's
+# Paper Mario SS Save Editor for the save layout.
+#
+# Bit letters in rc: conditions: M = bit 0, N = bit 1, O 2, P 3, Q 4, R 5, S 6, T = bit 7.
+# Until a save is loaded the mirror is empty, so anything a save already has done unlocks on loading it.
+# No Hit: a battle starting (both in-battle flags 0 -> 1) while the boss is unbeaten arms it, any HP
+#   loss resets it, and it unlocks half a second after the boss's defeated flag turns on. Switching to another
+#   save can't unlock it: the Perfect Bonus count (0x082BDBE8) only ever goes up by 1 in one save, so any other
+#   change starts it over, also during that half second. Better Late Than Never is protected the same way.
+#
+# ============================== ADDRESS REFERENCE ==============================
+# Found by comparing saves before and after, live, or both, and checked against the names in the game's own flag table
+# (Data/kdm_switch.bin in its RomFS): the "gf_" flags are bits in that order, flag n = bit n % 8 of 0x082BE898 + n / 8.
+# The per-visit "af_" flags work the same way from 0x082BEB58.
+#
+# --- Outside the save ---
+#   0x08002054, 0x08008580  u8   in battle: 00 on the field, 01 during a battle
+#
+# --- Names, stats and counters ---
+#   0x082BCD54  u32  20120822 (0x013304F6) once a save is loaded
+#   0x082BCD9C  str  course name: upper case while you play, lower case after a save (list below)
+#   0x082BCDAC  str  current scene, live: "w4_lif_03" (0x082BCDB4 = its last digit)
+#   0x082BCE4C  str  current or last battle's name, e.g. "w3_evt_karamare"
+#   0x082BCE9C  u32  coins held (max 9999)
+#   0x082BCEA0  u32  HP
+#   0x082BCEA4  u32  max HP (20 at the start, +5 per HP-Up Heart, max 100)
+#   0x082BCED0  u16  comet pieces (38 in the game)
+#   0x082BCED4  u8   Royal Stickers: bit 0 = World 1 ... bit 5 = World 6 (Bowser, never saved)
+#   0x082BE7F0  u8x5 Wiggler's Diary, the page numbers found (0 = empty slot)
+#   0x082BE7F7  u8   Boos sealed in the Enigmansion (100)
+#   0x082BE811  u8   Traveling Toads rescued (fought or paid)
+#
+# --- Sticker album ---
+#   0x082BDA78  u8   battle pages unlocked (max 8, +1 per Royal Sticker)
+#   0x082BCFCC  u32  stickers on battle page 1 (max 15); page n is at + (n-1)*0xA0
+#
+# --- Super Flag counters (u32, the game's goal in brackets) ---
+#   0x082BDBCC  battle stickers in the museum (96)     0x082BDBE0  max HP (100)
+#   0x082BDBD0  Things in the museum (64)              0x082BDBE4  coins spent in Sticker Shops (10000)
+#   0x082BDBD4  comet pieces (38)                      0x082BDBE8  Perfect Bonus battles (500)
+#   0x082BDBD8  Secret Doors opened (35)               0x082BDBF0  Excellent attacks (1000)
+#   0x082BDBDC  Sticker Museum total (160)             0x082BDBF4  Battle Spinner jackpots (50)
+#
+# --- Course names ---
+#   Decalburg mac_1, Surfshine Harbor mac_2, Decal Channel w4_umi
+#   1-1 hei_5   1-2 hei_3   1-3 hei_2   1-4 hei_4   1-5 iwa_4   1-6 iwa_2
+#   2-1 w2_sab  2-2 w2_yos  2-3 w2_ise  2-4 w2_oas  2-5 w2_tow
+#   3-1 w3_dok  3-2 w3_cho  3-3 w3_tre  3-4 w3_thr  3-5 w3_str  3-6 w3_dor
+#   3-7 w3_sar  3-8 w3_sta  3-9 w3_paz  3-10 w3_bea 3-11 w3_for 3-12 w3_bos
+#   4-1 w4_yuk  4-2 w4_kaw  4-3 w4_yak  4-4 w4_sho  4-5 w4_lif  4-6 w4_bos
+#   5-1 w5_jun  5-2 w5_cru  5-3 w5_bak  5-4 w5_wan  5-5 w5_mag  5-6 w5_bos
+#   6-1 w6_gak  6-2 w6_sky  6-3 w6_bos
+#
+# --- Comet pieces and cleared courses (one bit each) ---
+#   0x082BE899  0 1-1 | 1 1-2 | 2 1-3 | 3 1-3 (2nd) | 4 1-4 | 5 1-5 | 6 = 1-6 cleared (no comet)
+#   0x082BE89A  0 2-1 | 1 2-2 | 2 2-3 (secret, to 2-4) | 3 2-3 (main) | 4 2-4 | 5 = 2-5 cleared (no comet) | 7 3-1
+#   0x082BE89B  0 3-5 (2nd) | 1 3-5 (Tree Stump) | 2 3-2 | 3 3-8 | 4 3-4 | 5 3-4 (bowling pins)
+#               6 3-3 (1st stump) | 7 3-3 (2nd stump)
+#   0x082BE89C  0 3-3 (3rd stump, opens 3-9) | 1 3-7 | 2 3-11 | 3 3-11 (2nd) | 4 3-9 | 5 3-10
+#               6 = 3-6 cleared (no comet) | 7 = 3-12 cleared (no comet)
+#   0x082BE89D  2 4-1 (mountaintop) | 3 4-1 (cave pipe) | 4 4-2 | 5 4-3 | 6 4-5 | 7 = 4-6 cleared (no comet)
+#   0x082BE89E  0 = 4-4 cleared (no comet) | 2 = World 5 opened | 3 5-1 | 4 5-2 | 5 5-3 | 6 5-3 (2nd) | 7 5-4
+#   0x082BE89F  0 5-5 | 1 = 5-6 cleared (no comet) | 4 6-2, the last one
+#
+# --- HP-Up Hearts (16, +5 max HP each) ---
+#   1-2 0x082BE8D2 bit 4 | 1-4 0x082BE9EC bit 2 | 2-1 0x082BE9F6 bit 1 | 2-2 0x082BE9F8 bit 6 | 2-3 0x082BE9FB bit 7
+#   3-1 0x082BEA04 bit 2 | 3-3 0x082BEA16 bit 4 | 3-8 0x082BEA07 bit 2 | 3-9 0x082BEA1C bit 7 | 3-10 0x082BEA25 bit 1
+#   Surfshine Harbor 0x082BE9E1 bit 6 | 4-2 0x082BEA2B bit 1 | 4-3 0x082BE8E9 bit 3 (tea with the Forebear)
+#   5-1 0x082BEA37 bit 4 | 5-6 0x082BEA46 bit 4 | Decalburg 0x082BE8CE bit 0 (the last postcard)
+#
+# --- Decalburg ---
+#   0x082BE8A9  bit 0 got the hammer            0x082BE8AA  bit 1 met Kersti
+#   0x082BE8AB  bit 5 Enigmansion shortcut opened (its Secret Door)
+#   0x082BE8AC  bit 0 bought the "rare" sticker in the back alley
+#   0x082BE8CC  Sticker Museum: bit 2 curator rescued, bit 3 fountain put back, bits 4-6 museum intro seen
+#   0x082BE8CE  bit 0 told the Toads' house about the 5th Traveling Toad
+#
+# --- World 1 ---
+#   0x082BE8AB  bits 3+4 Goomba Trio beaten (1st)      0x082BE8AD  bits 3+4 (2nd)      0x082BE8AE  bit 3 met, bit 4 beaten (3rd)
+#   0x082BE8AC  Bowser Jr. (1st): bit 1 cutscene, bit 2 he appears, bit 3 beaten
+#   0x082BE8AE  bit 1 Traveling Toad rescued           0x082BE915  bits 0+1 fought his Goombas
+#   0x082BE8AF  bit 6 Kamek's intro (1st), bit 7 beaten           0x082BE8B0  bit 7 Big Buzzy Beetle beaten
+#   0x082BE8B1  crying Toad: bit 1 following, bit 4 left the level with him, bit 5 home (stays on)
+#   0x082BE8B3  bits 1-3 Megasparkle Goomba beaten     0x082BE8D8  bit 0 Luigi (1-6)
+#   Flowers: 0x082BE8D3 bit 6 left, bit 7 middle, 0x082BE8D4 bit 0 right; 0x082BE8D2 bit 4 the Heart
+#
+# --- World 2 ---
+#   0x082BE8B3  bit 4 sticker door opened, bit 7 Tablet Piece 1 (2-1)
+#   0x082BE8B4  bit 2 Paratroopas beaten, bit 3 their cutscene, bit 4 Kamek beaten (2nd),
+#               bit 6 Tablet Piece 2 (2-2), bit 7 sand released (2-3)
+#   0x082BE8B5  bit 1 Tablet Piece 3 (2-4)             0x082BE918  bits 0+1 fought the Toad's Paragoombas
+#   0x082BE8B6  bit 0 stadium restored, bits 5-7 Tower Power Pokey beaten
+#   0x082BE8D8  bit 6 sandstorm cleared, bit 7 oasis revived
+#   0x082BE8DE  bit 7 Luigi (2-5)
+#
+# --- World 3 ---
+#   0x082BE8DF  bit 3 3-5's Tree Stump placed, bit 6 Wiggler woken up, bit 7 1st segment put back
+#   0x082BE8E0  bits 0-2 2nd-4th segments put back, bit 4 bowling pins down (off again if the ball is blocked)
+#   0x082BE8B7  segments: bit 1 found (3-4), 2 caught (3-5), 3 found (3-7), 4 caught (3-8), 5 found (3-9),
+#               6 freed (3-10), 7 caught (3-2)
+#   0x082BE8B8  4th segment: bit 1 beaten (3-12), bit 2 caught (Surfshine Harbor)
+#   0x082BE8B9  bit 5 a segment is following Mario
+#   0x082BE8BA  bit 1 met the Boomerang Bros, bit 2 beaten, bit 5 Bowling Ball used, bit 6 the segments' story scene
+#   0x082BE8BB  bit 2 Wiggler leaves, 30 s after he's whole
+#   0x082BE8BC  bit 5 Big Scuttlebug beaten
+#   0x082BE8BD  bits 4+5 3-11 Traveling Toad rescued, bit 6 Snifit or Whiffit won, bit 7 on the show's stage
+#   0x082BE8BE  bit 2 the show's extra game beaten, bit 3 its pipe came up
+#   0x082BE8BF  bits 1+2 rode Wiggler to the island (3-12)
+#   0x082BE93D  3-11 Toad: bit 1 talked, bit 6 offer made, bit 7 chose to fight
+#   0x082BE8E6  bit 1 Luigi (3-12)
+#   Diary pages: 3-6 = 0x082BE8E1 bit 4, 3-2 = 0x082BE8E2 bit 0, 3-8 = 0x082BE8E2 bit 5, 3-10 = 0x082BE8E3 bit 2
+#
+# --- Surfshine Harbor and Decal Channel ---
+#   0x082BE8C0  bit 0 ship's rope cut, bit 1 lighthouse lit, bits 2+5 Big Cheep Cheep appears, bit 3 beaten
+#   0x082BE8CE  bit 4 ship's wheel placed, bit 5 Lightbulb, bit 6 rope cut
+#   0x082BE8C1  bit 0 Bowser Jr. beaten (2nd)
+#
+# --- World 4 ---
+#   0x082BE8E6  bit 6 small snow cone melted, bit 7 mountain melted (4-1)
+#   0x082BE8E7  bit 0 cave pipe scrap placed (4-1), bit 3 Birdo gave the Goat
+#   0x082BE8C5  4-3: bit 0 book put on its stand, bit 1 Big Boo beaten (~40 s after the battle), bit 3 steward's scene,
+#               bits 4+5 Forebear's portrait taken, bit 6 back in the mansion later, bit 7 bookcase placed
+#   0x082BE8C6  bits 0-2 portrait placed / talk / ski lift (4-5), bits 3+4 4-6 Traveling Toad rescued
+#   0x082BE8EB  bit 0 Luigi (4-5)
+#   0x082BE944  bit 2 talked to 4-6's Toad, bit 7 talked to 5-2's Toad
+#
+# --- World 5 ---
+#   0x082BE8EC  5-1 Bridge Parts: bits 0, 1 and 2 taken (first, third, trash pile), bits 3-5 placed,
+#               bit 6 trash cleaned up (Vacuum or Goat)
+#   0x082BE945  bit 0 chose to fight the Spear Guys for 5-2's Toad
+#   0x082BE8C7  bits 0+1 5-2's Toad rescued; 5-4's Big Chain Chomp: bit 7 asleep, bit 6 launched away
+#   0x082BE8EE  5-5: bit 1 lava frozen, bit 2 Mountain Hole taken, bit 3 boulder placed, bit 4 boulder taken,
+#               bit 5 hole placed, bit 6 boulder dropped
+#   0x082BE8C9  5-6: bit 5 Petey beaten (scene after the battle), bit 6 his intro, bit 7 Royal Sticker taken
+#   0x082BE8F2  bit 3 Luigi (5-5)
+#
+# --- World 6 ---
+#   0x082BE8F2  bit 6 Wiggler has become Flutter (3-3)
+#   0x082BE8F3  bit 1 castle scrap taken, bit 2 put back (6-1)
+#   0x082BE8CA  bits 2+3 Flutter flies Mario to 6-2, bit 4 cannon tape peeled, bits 5+6 Bowser Jr. beaten (3rd,
+#               ~40 s after the battle)
+#               bit 7 entered Bowser's Sky Castle
+#   0x082BE8CB  bit 0 Kamek beaten (3rd), bit 1 he got away from the first battle
+#   Cannon scrap in 6-2: 0x082BE8F2 bit 7 taken, 0x082BE8F3 bit 0 put back
+#
+# --- Per-visit area, cleared when you leave the level (each level uses it in its own way) ---
+#   0x082BED1C  str  the first scene of this visit, e.g. "w4_kaw_00" (the next ones every 0x68 bytes)
+#   0x082BDBBC  u32  battles won this visit (running away doesn't count)
+#   4-2 frozen rivers: coins 0x082BEA59 and 0x082BEA5F (u8); status 0x082BEA5A and 0x082BEA60 (u16)
+#   5-1 trash piles: digs 0x082BEA59-61, a 3x3 grid in reading order; back to 1 once a pile has given everything
+#   5-2 river coins: one bit each, 0x082BEB7A to 0x082BEB7F bit 3 (44)
+#   5-3 raft: 0x082BEA59 one bit per lost log
+#   Blocks hit: one bit each, from 0x082BEB78 (flag 256 and up of the per-visit flags)
+#   5-6 stakes, left to right: 0x082BEB78 bits 3-7 (1st-5th), 0x082BEB79 bits 0-2 (6th-8th)
+# ===============================================================================
+#
+# id          address     size expected  name | description | points
+
+# Missable achievements (the app shows a "Missable" tag on these).
+@missable KAMEK_1_PERF BUZZY_PERF BOSS_W1_PERF KAMEK_2_PERF BOSS_W2_PERF BIG_SCUTTLE_PERF
+@missable BOSS_W3_PERF BIG_CHEEP_PERF BOWSER_JR_2_PERF BIG_BOO_PERF BOSS_W4_PERF BOSS_W5_PERF BOWSER_JR_3_PERF KAMEK_3_PERF LATE_TOAD RARE_STICKER
+@missable DIARY_FULL GUTTER_BALL TOAD_FIGHT TOAD_FIGHT_2 TOAD_FIGHT_3 TOAD_FIGHT_4 TOAD_FIGHT_5 CHOMP_THING TRASH_TREASURE TRASH_ALL REVERSE FOUNTAIN PAPER_THIN
+
+# --- Story and progression, roughly in the order you reach them ---
+MEET_KERSTI rc:0xN082be8aa=1 Sticker Fairy | Meet Kersti at the start of your adventure. | 1
+GET_HAMMER rc:0xM082be8a9=1 Your Trusty Hammer | Get your hammer in Decalburg. | 1
+BOWSER_JR_1 rc:0xP082be8ac=1 Cut Down to Size | Snip Bowser Jr. with the Scissors in Warm Fuzzy Plains. | 1
+GOOMBA_TRIO_3 rc:0xQ082be8ae=1 Third Time's the Charm | Defeat the Goomba "Trio" for the last time in Bouquet Gardens. | 3
+KAMEK_1 rc:0xT082be8af=1 The Blue Wizard | Defeat Kamek for the first time. | 5
+KAMEK_1_PERF rc:N:0xT082be8af=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xT082be8af=0_0xT082be8af=1.1._0xT082be8af=1.5. The Blue Wizard: No Hit | Defeat Kamek for the first time without taking any damage. | 10
+BUZZY_BEETLE rc:0xT082be8b0=1 Buzz Off | Defeat the Big Buzzy Beetle in Hither Thither Hill. | 5
+BUZZY_PERF rc:N:0xT082be8b0=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xT082be8b0=0_0xT082be8b0=1.1._0xT082be8b0=1.5. Buzz Off: No Hit | Defeat the Big Buzzy Beetle in Hither Thither Hill without taking any damage. | 10
+BOSS_W1 rc:0xM082bced4=1 Megasparkle Meltdown | Defeat the Megasparkle Goomba and recover the first Royal Sticker. | 10
+BOSS_W1_PERF rc:N:0xM082bced4=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xM082bced4=0_0xM082bced4=1.1._0xM082bced4=1.5. Megasparkle Meltdown: No Hit | Defeat the Megasparkle Goomba without taking any damage. | 15
+DOOR_W2 rc:0xQ082be8b3=1 Dusty Desert Door | Open the big door in Drybake Desert. | 1
+PARATROOPAS rc:0xO082be8b4=1 Grounded | Defeat the Paratroopas in Yoshi Sphinx. | 2
+KAMEK_2 rc:0xQ082be8b4=1 The Blue Wizard II | Defeat Kamek for the second time in Yoshi Sphinx. | 5
+KAMEK_2_PERF rc:N:0xQ082be8b4=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xQ082be8b4=0_0xQ082be8b4=1.1._0xQ082be8b4=1.5. The Blue Wizard II: No Hit | Defeat Kamek for the second time in Yoshi Sphinx without taking any damage. | 10
+OASIS_REVIVED rc:0xT082be8d8=1 Turn on the Tap | Bring Damp Oasis back to life. | 1
+TABLET_ALL rc:0xT082be8b3=1_0xS082be8b4=1_0xN082be8b5=1 Set in Stone | Collect all three Tablet Pieces in World 2. | 3
+STADIUM rc:0xM082be8b6=1 Raise the Roof | Restore Drybake Stadium. | 1
+BOSS_W2 rc:0xN082bced4=1 The Crowd Goes Wild! | Defeat Tower Power Pokey and recover the second Royal Sticker. | 10
+BOSS_W2_PERF rc:N:0xN082bced4=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xN082bced4=0_0xN082bced4=1.1._0xN082bced4=1.5. The Crowd Goes Wild!: No Hit | Defeat Tower Power Pokey without taking any damage. | 15
+WIGGLER_WAKE rc:0xS082be8df=1 Rise and Shine | Wake up Wiggler in Leaflitter Path. | 1
+BOOMERANG_BRO rc:0xO082be8ba=1 Boomerang Bro-down | Defeat the Boomerang Bros in Leaflitter Path. | 2
+WIGGLER_SPLIT rc:0xS082be8ba=1 Segments on the Run | Learn what happened to Wiggler's segments in Wiggler's Tree House. | 1
+SEGMENT_1 rc:0xO082be8b7=1 Thrown for a Loop | Retrieve the Wiggler segment from Loop Loop River. | 3
+BIG_SCUTTLE rc:0xR082be8bc=1 Scuttered Away | Defeat the Big Scuttlebug in Rustle Burrow. | 5
+BIG_SCUTTLE_PERF rc:N:0xR082be8bc=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xR082be8bc=0_0xR082be8bc=1.1._0xR082be8bc=1.5. Scuttered Away: No Hit | Defeat the Big Scuttlebug in Rustle Burrow without taking any damage. A certain Thing may help. | 10
+SEGMENT_2 rc:0xQ082be8b7=1 Branching Out | Retrieve the Wiggler segment from Tree Branch Trail. | 3
+SHOW_CLEAR rc:0xS082be8bd=1 Whiff of Victory | Win Snifit or Whiffit in Stump Glade. | 2
+SEGMENT_3 rc:0xT082be8b7=1 Lost and Found | Retrieve the Wiggler segment from The Bafflewood. | 3
+SEGMENT_4 rc:0xO082be8b8=1 Last Leg | Retrieve the last Wiggler segment at Surfshine Harbor. | 3
+WIGGLER_WHOLE rc:0xT082be8df=1_0xM082be8e0=1_0xN082be8e0=1_0xO082be8e0=1 Back in One Piece | Reunite all of Wiggler's segments in Wiggler's Tree House. | 5
+BOSS_W3 rc:0xO082bced4=1 Poison Control | Defeat Gooper Blooper and recover the third Royal Sticker. | 10
+BOSS_W3_PERF rc:N:0xO082bced4=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xO082bced4=0_0xO082bced4=1.1._0xO082bced4=1.5. Poison Control: No Hit | Defeat Gooper Blooper without taking any damage. | 15
+LIGHTHOUSE rc:0xR082be8ce=1 Let There Be Light | Replace a lightbulb at Surfshine Harbor. | 1
+BIG_CHEEP rc:0xP082be8c0=1 Off the Hook | Defeat the Big Cheep Cheep at Surfshine Harbor. | 5
+BIG_CHEEP_PERF rc:N:0xP082be8c0=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xP082be8c0=0_0xP082be8c0=1.1._0xP082be8c0=1.5. Off the Hook: No Hit | Defeat the Big Cheep Cheep at Surfshine Harbor without taking any damage. | 10
+BOWSER_JR_2 rc:0xM082be8c1=1 Rough Waters | Defeat Bowser Jr. in the Decal Channel. | 5
+BOWSER_JR_2_PERF rc:N:0xM082be8c1=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xM082be8c1=0_0xM082be8c1=1.1._0xM082be8c1=1.5. Rough Waters: No Hit | Defeat Bowser Jr. in the Decal Channel without taking any damage. | 10
+MOUNTAIN_MELT rc:0xT082be8e6=1 Heat Wave | Melt the mountain in Snow Rise. | 1
+BOOS_100 rc:Q:0xX082bcd54=20120822_M:0xH082be7f7>=100 Full House | Seal all 100 Boos in the Enigmansion. | 3
+BIG_BOO rc:0xN082be8c5=1 Sealed Shut | Defeat the Big Boo and seal it back in the Book of Sealing. | 5
+BIG_BOO_PERF rc:N:0xN082be8c5=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xN082be8c5=0_0xN082be8c5=1.1._0xN082be8c5=1.5. Sealed Shut: No Hit | Defeat the Big Boo without taking any damage. | 10
+BOSS_W4 rc:0xP082bced4=1 Winter's End | Defeat Mizzter Blizzard and recover the fourth Royal Sticker. | 10
+BOSS_W4_PERF rc:N:0xP082bced4=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xP082bced4=0_0xP082bced4=1.1._0xP082bced4=1.5. Winter's End: No Hit | Defeat Mizzter Blizzard without taking any damage. | 15
+BRIDGE_W5 rc:0xP082be8ec=1_0xQ082be8ec=1_0xR082be8ec=1 Mind the Gap | Put all three Bridge Parts back in Shy Guy Jungle. | 1
+COLD_SNAP rc:0xN082be8ee=1 Cold Snap | Freeze the lava in Rugged Road with a cold Thing. | 1
+BOSS_W5 rc:0xQ082bced4=1 Weed Whacker | Defeat Petey Piranha and recover the fifth Royal Sticker. | 10
+BOSS_W5_PERF rc:N:0xQ082bced4=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xQ082bced4=0_0xQ082bced4=1.1._0xQ082bced4=1.5. Weed Whacker: No Hit | Defeat Petey Piranha without taking any damage. | 15
+BOWSER_JR_3 rc:0xS082be8ca=1 Stormy Skies | Defeat Bowser Jr. on his flotilla. | 5
+BOWSER_JR_3_PERF rc:N:0xS082be8ca=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xS082be8ca=0_0xS082be8ca=1.1._0xS082be8ca=1.5. Stormy Skies: No Hit | Defeat Bowser Jr. on his flotilla without taking any damage. | 10
+KAMEK_3 rc:0xM082be8cb=1 The Blue Wizard III | Defeat Kamek for the last time in Bowser's Sky Castle. | 5
+KAMEK_3_PERF rc:N:0xM082be8cb=0_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xM082be8cb=0_0xM082be8cb=1.1._0xM082be8cb=1.5. The Blue Wizard III: No Hit | Defeat Kamek for the last time in Bowser's Sky Castle without taking any damage. | 10
+# Bowser is two battles in a row, "W6_BOS_01" and "W6_BOS_02". Only the first one arms the No Hit, so both have to be clean.
+BOSS_W6 rc:0xR082bced4=1 Dethroned | Defeat Bowser and recover the last Royal Sticker. | 10
+BOSS_W6_PERF rc:N:0xR082bced4=0_N:0xX082bce4c=1113536087_N:0xX082bce50=811553615_N:0xH082bce54=49_N:0xH08002054=1_N:d0xH08002054=0_0xH08008580=1.1._R:0xX082bcea0<d0xX082bcea0_N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:d0xR082bced4=0_0xR082bced4=1.1._0xR082bced4=1.5. Dethroned: No Hit | Defeat both of Bowser's forms without taking any damage. | 15
+# The ending's own save turns this on, right after the parade (gf_clear_parade_seen).
+FINALE rc:0xN082be94b=1 Closing the Book | Finish the story and watch the ending. | 25
+
+# --- Comet pieces ---
+COMETS_W1 @parts Comet Chaser I | Collect all 6 comet pieces in World 1. | 6
+@part COMETS_W1 W1_1 rc:0xM082be899=1 Warm Fuzzy Plains
+@part COMETS_W1 W1_2 rc:0xN082be899=1 Bouquet Gardens
+@part COMETS_W1 W1_3A rc:0xO082be899=1 Water's Edge Way
+@part COMETS_W1 W1_3B rc:0xP082be899=1 Water's Edge Way (2nd)
+@part COMETS_W1 W1_4 rc:0xQ082be899=1 Hither Thither Hill
+@part COMETS_W1 W1_5 rc:0xR082be899=1 Whammino Mountain
+COMETS_W2 @parts Comet Chaser II | Collect all 5 comet pieces in World 2. | 5
+@part COMETS_W2 W2_1 rc:0xM082be89a=1 Drybake Desert
+@part COMETS_W2 W2_2 rc:0xN082be89a=1 Yoshi Sphinx
+@part COMETS_W2 W2_3A rc:0xP082be89a=1 Sandshifter Ruins
+@part COMETS_W2 W2_3B rc:0xO082be89a=1 Sandshifter Ruins (2nd)
+@part COMETS_W2 W2_4 rc:0xQ082be89a=1 Damp Oasis
+COMETS_W3 @parts Comet Chaser III | Collect all 15 comet pieces in World 3. | 15
+@part COMETS_W3 W3_1 rc:0xT082be89a=1 Leaflitter Path
+@part COMETS_W3 W3_2 rc:0xO082be89b=1 The Bafflewood
+@part COMETS_W3 W3_3A rc:0xS082be89b=1 Wiggler's Tree House (Stump 1)
+@part COMETS_W3 W3_3B rc:0xT082be89b=1 Wiggler's Tree House (Stump 2)
+@part COMETS_W3 W3_3C rc:0xM082be89c=1 Wiggler's Tree House (Stump 3)
+@part COMETS_W3 W3_4A rc:0xQ082be89b=1 Strike Lake
+@part COMETS_W3 W3_4B rc:0xR082be89b=1 Strike Lake (2nd)
+@part COMETS_W3 W3_5A rc:0xN082be89b=1 Loop Loop River
+@part COMETS_W3 W3_5B rc:0xM082be89b=1 Loop Loop River (2nd)
+@part COMETS_W3 W3_7 rc:0xN082be89c=1 Rustle Burrow
+@part COMETS_W3 W3_8 rc:0xP082be89b=1 Tree Branch Trail
+@part COMETS_W3 W3_9 rc:0xQ082be89c=1 Gauntlet Pond
+@part COMETS_W3 W3_10 rc:0xR082be89c=1 Stump Glade
+@part COMETS_W3 W3_11A rc:0xO082be89c=1 Holey Thicket
+@part COMETS_W3 W3_11B rc:0xP082be89c=1 Holey Thicket (2nd)
+COMETS_W4 @parts Comet Chaser IV | Collect all 5 comet pieces in World 4. | 5
+@part COMETS_W4 W4_1A rc:0xO082be89d=1 Snow Rise
+@part COMETS_W4 W4_1B rc:0xP082be89d=1 Snow Rise (2nd)
+@part COMETS_W4 W4_2 rc:0xQ082be89d=1 Ice Flow
+@part COMETS_W4 W4_3 rc:0xR082be89d=1 The Enigmansion
+@part COMETS_W4 W4_5 rc:0xS082be89d=1 Whiteout Valley
+COMETS_W5 @parts Comet Chaser V | Collect all 6 comet pieces in World 5. | 6
+@part COMETS_W5 W5_1 rc:0xP082be89e=1 Shy Guy Jungle
+@part COMETS_W5 W5_2 rc:0xQ082be89e=1 Jungle Rapids
+@part COMETS_W5 W5_3A rc:0xR082be89e=1 Long Fall Falls
+@part COMETS_W5 W5_3B rc:0xS082be89e=1 Long Fall Falls (2nd)
+@part COMETS_W5 W5_4 rc:0xT082be89e=1 Chomp Ruins
+@part COMETS_W5 W5_5 rc:0xM082be89f=1 Rugged Road
+COMETS_W6 rc:0xQ082be89f=1 Comet Chaser VI | Collect the singular comet piece in World 6. | 1
+COMET_38 rc:Q:0xX082bcd54=20120822_M:0x082bced0>=38 Comet Repairman | Collect all 38 comet pieces and make the Sticker Comet whole again. | 25
+
+# --- Blocks ---
+# One part per level: every ? block, slot block, brick and hidden block hit in one visit (0x082BED1C = the level). A slot block counts
+# after its 3rd hit. Heart, save and goal blocks, and the ones made by pasting a sticker, don't count. Nothing here is missable.
+# Leaflitter Path has one brick that moves once the poison is gone (either one counts). Loop Loop River has 3 hidden blocks that never come back,
+# so those stay counted. Decalburg uses the ruined town's blocks (mac_1_34) after it's rebuilt too. The Enigmansion is left out: its blocks are gone for good once the Big Boo is beaten.
+BLOCKS_W0 @parts Local Blockbuster | Hit every block in Decalburg's streets and at Surfshine Harbor, all in one visit per town. | 5
+@part BLOCKS_W0 DECALBURG rc:0xX082bed1c=1600348525_0xH082bed20=49_A:0xH082beb7a&31_0=31_0xT082beb7b=1_A:0xH082beb7c&3_0=3 Decalburg
+@part BLOCKS_W0 HARBOR rc:0xX082bed1c=1600348525_0xH082bed20=50_A:0xH082beb78&127_0=127_A:0xH082beb79&96_0=96 Surfshine Harbor
+BLOCKS_W1 @parts Blockbuster I | Hit every block in each World 1 level, all in one visit per level. | 5
+@part BLOCKS_W1 W1_1 rc:0xX082bed1c=1600742760_0xH082bed20=53_A:0xH082beb7c&126_0=126_A:0xH082beb7e&92_0=92 Warm Fuzzy Plains
+@part BLOCKS_W1 W1_2 rc:0xX082bed1c=1600742760_0xH082bed20=51_A:0xH082beb78&191_0=191_A:0xH082beb79&1_0=1_A:0xH082beb7b&24_0=24_A:0xH082beb7d&188_0=188_A:0xH082beb7e&7_0=7 Bouquet Gardens
+@part BLOCKS_W1 W1_3 rc:0xX082bed1c=1600742760_0xH082bed20=50_0xH082beb78=255_A:0xH082beb79&187_0=187_A:0xH082beb7a&119_0=119_A:0xH082beb7b&224_0=224_A:0xH082beb7c&7_0=7 Water's Edge Way
+@part BLOCKS_W1 W1_4 rc:0xX082bed1c=1600742760_0xH082bed20=52_A:0xH082beb78&15_0=15_A:0xH082beb79&4_0=4_A:0xH082beb7a&128_0=128_A:0xH082beb7b&223_0=223_A:0xH082beb7c&1_0=1 Hither Thither Hill
+@part BLOCKS_W1 W1_5 rc:0xX082bed1c=1600223081_0xH082bed20=52_A:0xH082beb78&15_0=15_A:0xH082beb79&39_0=39_A:0xH082beb7a&252_0=252 Whammino Mountain
+@part BLOCKS_W1 W1_6 rc:0xX082bed1c=1600223081_0xH082bed20=50_A:0xH082beb78&190_0=190_0xH082beb79=255_A:0xH082beb7a&223_0=223_A:0xH082beb7b&190_0=190_A:0xH082beb7c&15_0=15 Goomba Fortress
+BLOCKS_W2 @parts Blockbuster II | Hit every block in each World 2 level, all in one visit per level. | 5
+@part BLOCKS_W2 W2_1 rc:0xX082bed1c=1935618679_0x082bed20=25185_A:0xH082beb78&247_0=247_A:0xH082beb79&243_0=243_A:0xH082beb7a&222_0=222_A:0xH082beb7b&237_0=237_A:0xH082beb7c&120_0=120_A:0xH082beb7d&127_0=127_0xP082beb7e=1 Drybake Desert
+@part BLOCKS_W2 W2_2 rc:0xX082bed1c=2036281975_0x082bed20=29551_A:0xH082beb78&193_0=193_0xH082beb79=255_A:0xH082beb7a&192_0=192_A:0xH082beb7b&49_0=49_A:0xH082beb7c&206_0=206 Yoshi Sphinx
+@part BLOCKS_W2 W2_3 rc:0xX082bed1c=1767846519_0x082bed20=25971_A:0xH082beb78&251_0=251_A:0xH082beb7a&24_0=24_0xQ082beb7b=1_A:0xH082beb7d&127_0=127_A:0xH082beb7e&192_0=192_A:0xH082beb7f&15_0=15 Sandshifter Ruins
+@part BLOCKS_W2 W2_4 rc:0xX082bed1c=1868509815_0x082bed20=29537_0xO082beb78=1 Damp Oasis
+@part BLOCKS_W2 W2_5 rc:0xX082bed1c=1952395895_0x082bed20=30575_A:0xH082beb78&31_0=31_A:0xH082beb79&236_0=236_0xH082beb7a=255 Drybake Stadium
+BLOCKS_W3 @parts Blockbuster III | Hit every block in each World 3 level, all in one visit per level. | 5
+@part BLOCKS_W3 W3_1 rc:0xX082bed1c=1683960695_0x082bed20=27503_A:0xH082beb78&15_0=15_A:0xH082beb79&7_0=7_A:0xH082beb7a&192_0=192_0xM082beb7b=1_O:0xP082beb79=1_0xO082beb7a=1 Leaflitter Path
+@part BLOCKS_W3 W3_2 rc:0xX082bed1c=1667183479_0x082bed20=28520_A:0xH082beb78&5_0=5_0xT082beb7b=1_A:0xH082beb7d&6_0=6 The Bafflewood
+@part BLOCKS_W3 W3_4 rc:0xX082bed1c=1952396151_0x082bed20=29288_0xM082beb78=1_A:0xH082beb7a&184_0=184_0xM082beb7b=1_0xN082beb7e=1 Strike Lake
+@part BLOCKS_W3 W3_5 rc:0xX082bed1c=1935618935_0x082bed20=29300_A:0xH082bea0d&7_0=7_0xN082beb78=1_A:0xH082beb79&248_0=248_A:0xH082beb7a&3_0=3 Loop Loop River
+@part BLOCKS_W3 W3_7 rc:0xX082bed1c=1935618935_0x082bed20=29281_A:0xH082beb78&254_0=254_0xH082beb79=255_A:0xH082beb7a&247_0=247_A:0xH082beb7b&251_0=251_0xM082beb7c=1_A:0xH082beb7d&38_0=38 Rustle Burrow
+@part BLOCKS_W3 W3_8 rc:0xX082bed1c=1935618935_0x082bed20=24948_A:0xH082beb78&31_0=31_A:0xH082beb79&124_0=124_A:0xH082beb7a&15_0=15 Tree Branch Trail
+@part BLOCKS_W3 W3_9 rc:0xX082bed1c=1885287287_0x082bed20=31329_A:0xH082beb78&113_0=113_A:0xH082beb7a&220_0=220_A:0xH082beb7c&12_0=12 Gauntlet Pond
+@part BLOCKS_W3 W3_11 rc:0xX082bed1c=1717515127_0x082bed20=29295_A:0xH082beb78&35_0=35_A:0xH082beb79&254_0=254_0xM082beb7a=1 Holey Thicket
+@part BLOCKS_W3 W3_12 rc:0xX082bed1c=1650406263_0x082bed20=29551_A:0xH082beb78&60_0=60 Whitecap Beach
+BLOCKS_W4 @parts Blockbuster IV | Hit every block in each World 4 level, all in one visit per level. The Enigmansion doesn't count. | 5
+@part BLOCKS_W4 W4_1 rc:0xX082bed1c=2036282487_0x082bed20=27509_A:0xH082beb78&31_0=31_A:0xH082beb79&224_0=224_0xM082beb7a=1_A:0xH082beb7b&47_0=47_A:0xH082beb7d&7_0=7 Snow Rise
+@part BLOCKS_W4 W4_2 rc:0xX082bed1c=1801401463_0x082bed20=30561_0xH082beb78=255_A:0xH082beb79&63_0=63 Ice Flow
+@part BLOCKS_W4 W4_6 rc:0xX082bed1c=1650406519_0x082bed20=29551_0xH082beb78=255_A:0xH082beb79&7_0=7 Bowser's Snow Fort
+BLOCKS_W5 @parts Blockbuster V | Hit every block in each World 5 level, all in one visit per level. | 5
+@part BLOCKS_W5 W5_1 rc:0xX082bed1c=1784624503_0x082bed20=28277_A:0xH082beb78&63_0=63_0xM082beb79=1_A:0xH082beb7a&206_0=206_A:0xH082beb7b&13_0=13_A:0xH082beb83&63_0=63 Shy Guy Jungle
+@part BLOCKS_W5 W5_2 rc:0xX082bed1c=1667183991_0x082bed20=30066_A:0xH082beb79&65_0=65 Jungle Rapids
+@part BLOCKS_W5 W5_3 rc:0xX082bed1c=1650406775_0x082bed20=27489_A:0xH082beb78&6_0=6 Long Fall Falls
+@part BLOCKS_W5 W5_4 rc:0xX082bed1c=2002728311_0x082bed20=28257_A:0xH082beb78&254_0=254_A:0xH082beb79&15_0=15_A:0xH082beb7b&240_0=240_A:0xH082beb7c&15_0=15_A:0xH082beb7d&15_0=15_A:0xH082beb7f&12_0=12 Chomp Ruins
+@part BLOCKS_W5 W5_5 rc:0xX082bed1c=1834956151_0x082bed20=26465_A:0xH082beb78&207_0=207_A:0xH082beb79&137_0=137_A:0xH082beb7a&35_0=35_A:0xH082beb7b&6_0=6 Rugged Road
+@part BLOCKS_W5 W5_6 rc:0xX082bed1c=1650406775_0x082bed20=29551_A:0xH082beb78&7_0=7_A:0xH082beb7b&240_0=240_A:0xH082beb7c&7_0=7 Rumble Volcano
+BLOCKS_W6 rc:0xX082bed1c=1935619703_0x082bed20=31083_A:0xH082beb78&31_0=31 Blockbuster VI | Hit every block in Bowser Jr.'s Flotilla in one visit. | 2
+
+# --- L Sightings (one per world) ---
+LUIGI_W1 rc:0xM082be8d8=1 L Sighting | Find a special someone in Goomba Fortress. | 1
+LUIGI_W2 rc:0xT082be8de=1 L Sighting II | Find a special someone in Drybake Stadium. | 1
+LUIGI_W3 rc:0xN082be8e6=1 L Sighting III | Find a special someone in Whitecap Beach. | 1
+LUIGI_W4 rc:0xM082be8eb=1 L Sighting IV | Find a special someone in Whiteout Valley. | 1
+LUIGI_W5 rc:0xP082be8f2=1 L Sighting V | Find a special someone in Rugged Road. | 1
+LUIGI_ALL rc:0xM082be8d8=1_0xT082be8de=1_0xN082be8e6=1_0xM082be8eb=1_0xP082be8f2=1 Player 2 | Find that special someone in every world. | 5
+
+# --- Traveling Toad ---
+# IV: paying and fighting set the same flags, so it checks that the last battle was his ("w4_evt_karamare").
+TOAD_FIGHT rc:0xX082bcd9c=1600742760_0xH082bcda0=51_0xH082bcda1=0_0xN082be8ae=1_0xM082be915=1_0xN082be915=1 Dear Bud | Fight the Goombas in Bouquet Gardens instead of paying them off. Unlocks back on the world map. | 3
+TOAD_FIGHT_2 rc:A:0xX082bcd9c&3755991007_0=1398739543_A:0xH082bcda0&223_0=65_A:0xH082bcda1&223_0=66_0xH082bcda2=0_0xH082be811>=2_0xM082be918=1_0xN082be918=1 Dear Bud II | Fight the Paragoombas in Drybake Desert instead of paying them off. | 3
+TOAD_FIGHT_3 rc:A:0xX082bcd9c&3755991007_0=1180635991_A:0xH082bcda0&223_0=79_A:0xH082bcda1&223_0=82_0xH082bcda2=0_0xH082be811>=3_0xT082be93d=1 Dear Bud III | Fight the Poison Bloopers in Holey Thicket instead of paying them off. | 3
+TOAD_FIGHT_4 rc:0xX082bce4c=1700738167_0xX082bce50=1801417846_0xH082be811>d0xH082be811 Dear Bud IV | Fight the Shy Guys in Bowser's Snow Fort instead of paying them off. | 3
+TOAD_FIGHT_5 rc:A:0xX082bcd9c&3755991007_0=1130304855_A:0xH082bcda0&223_0=82_A:0xH082bcda1&223_0=85_0xH082bcda2=0_N:0xM082be945=1_0xH08008580=1.1._0xM082be945=1_0xH082be811>d0xH082be811 Dear Bud V | Fight the Spear Guys in Jungle Rapids instead of paying them off. | 3
+TOADS_ALL rc:0xX082bcd54=20120822_0xH082be811>=5_0xM082be8ce=1S0xX082bcea4>d0xX082bcea4Sd0xX082bcd54!=20120822 Until I write again... | Rescue the Traveling Toad in all five worlds, then read his last postcard with his bud in Decalburg. | 5
+
+# --- Secret Doors ---
+DOOR_FIRST 0x082BDBD8 4 >=1 Knock, Knock | Open your first Secret Door. | 1
+DOORS_35 @parts Covert Doorman | Open all 35 Secret Doors. | 25
+@part DOORS_35 D1_1 rc:0xR082be8d0=1 Warm Fuzzy Plains
+@part DOORS_35 D1_2 rc:0xR082be8d4=1 Bouquet Gardens
+@part DOORS_35 D1_3 rc:0xS082be8d1=1 Water's Edge Way
+@part DOORS_35 D1_4 rc:0xS082be8d5=1 Hither Thither Hill
+@part DOORS_35 D1_5 rc:0xS082be8d7=1 Whammino Mountain
+@part DOORS_35 D1_6 rc:0xT082be8d7=1 Goomba Fortress
+@part DOORS_35 D2_1 rc:0xR082be8dd=1 Drybake Desert
+@part DOORS_35 D2_2 rc:0xM082be8de=1 Yoshi Sphinx
+@part DOORS_35 D2_3 rc:0xS082be8dd=1 Sandshifter Ruins
+@part DOORS_35 D2_4 rc:0xN082be8de=1 Damp Oasis
+@part DOORS_35 D2_5 rc:0xO082be8de=1 Drybake Stadium
+@part DOORS_35 D3_1 rc:0xR082be8e4=1 Leaflitter Path
+@part DOORS_35 D3_2 rc:0xT082be8e4=1 The Bafflewood
+@part DOORS_35 D3_3 rc:0xS082be8e0=1 Wiggler's Tree House
+@part DOORS_35 D3_4 rc:0xN082be8e5=1 Strike Lake
+@part DOORS_35 D3_5 rc:0xS082be8e4=1 Loop Loop River
+@part DOORS_35 D3_6 rc:0xR082be8e0=1 Outlook Point
+@part DOORS_35 D3_7 rc:0xO082be8e5=1 Rustle Burrow
+@part DOORS_35 D3_8 rc:0xM082be8e5=1 Tree Branch Trail
+@part DOORS_35 D3_9 rc:0xQ082be8e5=1 Gauntlet Pond
+@part DOORS_35 D3_10 rc:0xR082be8e5=1 Stump Glade
+@part DOORS_35 D3_11 rc:0xP082be8e5=1 Holey Thicket
+@part DOORS_35 D3_12 rc:0xS082be8e5=1 Whitecap Beach
+@part DOORS_35 D4_1 rc:0xQ082be8ea=1 Snow Rise
+@part DOORS_35 D4_2 rc:0xR082be8ea=1 Ice Flow
+@part DOORS_35 D4_3 rc:0xR082be8ab=1 The Enigmansion
+@part DOORS_35 D4_5 rc:0xS082be8ea=1 Whiteout Valley
+@part DOORS_35 D4_6 rc:0xT082be8ea=1 Bowser's Snow Fort
+@part DOORS_35 D5_1 rc:0xR082be8f1=1 Shy Guy Jungle
+@part DOORS_35 D5_2 rc:0xS082be8f1=1 Jungle Rapids
+@part DOORS_35 D5_3 rc:0xT082be8f1=1 Long Fall Falls
+@part DOORS_35 D5_4 rc:0xM082be8f2=1 Chomp Ruins
+@part DOORS_35 D5_5 rc:0xN082be8f2=1 Rugged Road
+@part DOORS_35 D5_6 rc:0xO082be8f2=1 Rumble Volcano
+@part DOORS_35 D6_2 rc:0xP082be8f3=1 Bowser Jr.'s Flotilla
+
+# --- Side quests, roughly in the order you reach them ---
+FLOWERS rc:0xS082be8d3=1_0xT082be8d3=1_0xM082be8d4=1 Green Thumb | Replant the flowers in Bouquet Gardens. | 1
+RARE_STICKER rc:0xM082be8ac=1 Sticker Dealer | Buy the "rare" sticker from the back alley Toad in Decalburg. | 1
+LATE_TOAD rc:N:0xX082bdbe8!=d0xX082bdbe8_A:d0xX082bdbe8_R:1!=0xX082bdbe8_N:0xM082bced4=1_0xR082be8b1=0.5._N:d0xR082be8b1=0_0xR082be8b1=1.1._0xR082be8b1=1.5. Better Late Than Never | Escort the crying Toad home from Hither Thither Hill after recovering World 1's Royal Sticker. | 3
+SHOW_EXTRA rc:0xO082be8be=1 Behind the Curtain | Beat the extra game after Snifit or Whiffit in Stump Glade. | 1
+GUTTER_BALL rc:0xR082be8ba=1_0xR082be8b9=1_0xQ082be8e0=0 Gutter Ball | Let a Wiggler segment block your Bowling Ball in Strike Lake. | 1
+DIARY_FULL rc:0xH082be7f0>0_0xH082be7f1>0_0xH082be7f2>0_0xH082be7f3>0_0xH082be7f4>0 Dear Book of Wiggler | Fill all five pages of Wiggler's Diary before Wiggler is reunited. | 5
+BIRDO_GOAT rc:0xP082be8e7=1 Birdo Watching | Get a gift from Birdo in Snow Rise. | 1
+# The frozen rivers unlock as a river's status turns to 0x0100 (the prize sticker reaches Mario) with its
+# counter at 100. The scene name check ("w4_kaw") keeps the same bytes in other levels from counting.
+RIVER_1UP rc:0xX082bed1c=1801401463_0x082bed20=30561_0xH082bea59>=100_0x082bea5a=256_d0x082bea5a=36351 Cold Hard Cash | Collect 100 coins on the first frozen river in Ice Flow and claim the prize. | 2
+RIVER_2UP rc:0xX082bed1c=1801401463_0x082bed20=30561_0xH082bea5f>=100_0x082bea60=256_d0x082bea60=36095 Frozen Assets | Collect 100 coins on the second frozen river in Ice Flow and claim the prize. | 2
+MANSION_DOOR rc:0xR082be8ab=1 Back Door | Open the secret shortcut from the Enigmansion to Decalburg. | 1
+LIFT_CLEAN rc:N:0xX082bcdac=1818178679_N:0xX082bcdb0=811558505_N:d0xH082bcdb4=48_0xH082bcdb4=49.1._R:0xX082bdbbc>d0xX082bdbbc_R:0xX082bcea0<d0xX082bcea0_R:0xX082bcdac!=1818178679_R:0xH082bcdb4<49_0xH082bcdb4=52_d0xH082bcdb4=51 Smooth Ride | Reach the top of the Whiteout Valley ski lift without getting into a battle or taking any damage. | 10
+FOREBEAR_TEA rc:0xP082be8e9=1 A Spot of Tea | Have tea with the Forebear in the Enigmansion. | 2
+TRASH_ALL @parts One Man's Trash | Search every trash pile in Shy Guy Jungle until you've found everything it holds. | 25
+@part TRASH_ALL S1 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea59=1_d0xH082bea59>1 Top left
+@part TRASH_ALL S2 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea5a=1_d0xH082bea5a>1 Top middle
+@part TRASH_ALL S3 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea5b=1_d0xH082bea5b>1 Top right
+@part TRASH_ALL S4 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea5c=1_d0xH082bea5c>1 Middle left
+@part TRASH_ALL S5 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea5d=1_d0xH082bea5d>1 Center
+@part TRASH_ALL S6 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea5e=1_d0xH082bea5e>1 Middle right
+@part TRASH_ALL S7 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea5f=1_d0xH082bea5f>1 Bottom left
+@part TRASH_ALL S8 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea60=1_d0xH082bea60>1 Bottom middle
+@part TRASH_ALL S9 rc:0xX082bed1c=1784624503_0x082bed20=28277_0xH082bea61=1_d0xH082bea61>1 Bottom right
+TRASH_TREASURE rc:0xS082be8ec=0_0xO082be8ec=1_d0xO082be8ec=0 Another Man's Treasure | Dig the Spear Guy with the Bridge Part out of the trash in Shy Guy Jungle without cleaning it up with a Thing. | 5
+RAPIDS_COINS rc:0xX082bed1c=1667183991_0x082bed20=30066_0xH082beb7a=255_0xH082beb7b=255_0xH082beb7c=255_0xH082beb7d=255_0xH082beb7e=255_A:0xH082beb7f&15_0=15 Rapid Returns | Collect all 44 coins on the rivers of Jungle Rapids in one ride. | 3
+SHIPSHAPE rc:0xX082bed1c=1650406775_0x082bed20=27489_0xH082bcdb3=48_0xH082bcdb4=49_d0xH082bcdb4=48_0xH082bea59=0 Shipshape | Ride out the Big Cheep Chomp in Long Fall Falls without losing a single log. | 5
+CHOMP_THING rc:0xS082be8c7=1_d0xS082be8c7=0_0xT082be8c7=0 Rude Awakening | Wake the Big Chain Chomp in Chomp Ruins with a loud Thing instead of waiting for it. | 2
+# High Stakes counts 3 wins in a row of the chain Spear Guys' battles ("KUSARI_HEIHO_...") in one visit to 5-6, with
+# stakes 2, 4 and 7 down and 1, 3, 6 and 8 still up. The 5th stays down for good, so it's left out.
+SPEAR_STAKES rc:R:0xX082bcd54!=20120822_R:0xX082bcdac!=1650406775_R:0x082bcdb0!=29551_N:d0xX082bcd54=20120822_N:0xX082bce4c=1095980363_0xX082bdbbc>d0xX082bdbbc.3._0xQ082beb78=1_0xS082beb78=1_0xN082beb79=1_0xP082beb78=0_0xR082beb78=0_0xM082beb79=0_0xO082beb79=0 High Stakes | Set off and win all three Spear Guy ambushes in Rumble Volcano before hitting any other stake. The taped stake doesn't count. | 3
+FOUNTAIN rc:0xX082bcdac=1650407031_0xX082bcdb0=811561839_0xH082bcdb4>=49_0xO082be8cc=1_0xP082be8cc=0 This Castle Could Really Use a Fountain | Bring Decalburg's fountain all the way to Bowser's Sky Castle. | 2
+
+# --- Sticker Museum ---
+CURATOR rc:0xO082be8cc=1_0xQ082be8cc=1_0xR082be8cc=1_0xS082be8cc=1 Back in Business | Rescue the Sticker Museum curator from under the Decalburg fountain and visit his reopened museum. | 1
+MUSEUM_STK rc:Q:0xX082bcd54=20120822_M:0xX082bdbcc>=96 Exhibition Opening | Donate all 96 battle stickers to the Sticker Museum. | 10
+MUSEUM_THING rc:Q:0xX082bcd54=20120822_M:0xX082bdbd0>=64 Thing Collector | Donate all 64 Things to the Sticker Museum. | 10
+MUSEUM_ALL rc:Q:0xX082bcd54=20120822_M:0xX082bdbdc>=160 Honorary Curator | Fill the Sticker Museum with all 160 stickers and Things. | 25
+
+# --- Max HP ---
+HP_UP_1 0x082BCEA4 4 >=25 Heart of Paper | Collect your first HP-Up Heart. | 2
+HP_50 rc:Q:0xX082bcd54=20120822_M:0xX082bcea4>=50 Tougher Than Cardboard | Reach 50 max HP. | 5
+HP_100 @parts Heartthrob | Collect all 16 HP-Up Hearts and reach the maximum of 100 HP. | 25
+@part HP_100 W1_2 rc:0xQ082be8d2=1 Bouquet Gardens
+@part HP_100 W1_4 rc:0xO082be9ec=1 Hither Thither Hill
+@part HP_100 W2_1 rc:0xN082be9f6=1 Drybake Desert
+@part HP_100 W2_2 rc:0xS082be9f8=1 Yoshi Sphinx
+@part HP_100 W2_3 rc:0xT082be9fb=1 Sandshifter Ruins
+@part HP_100 W3_1 rc:0xO082bea04=1 Leaflitter Path
+@part HP_100 W3_3 rc:0xQ082bea16=1 Wiggler's Tree House
+@part HP_100 W3_8 rc:0xO082bea07=1 Tree Branch Trail
+@part HP_100 W3_9 rc:0xT082bea1c=1 Gauntlet Pond
+@part HP_100 W3_10 rc:0xN082bea25=1 Stump Glade
+@part HP_100 HARBOR rc:0xS082be9e1=1 Surfshine Harbor
+@part HP_100 W4_2 rc:0xN082bea2b=1 Ice Flow
+@part HP_100 W4_3 rc:0xP082be8e9=1 The Enigmansion
+@part HP_100 W5_1 rc:0xQ082bea37=1 Shy Guy Jungle
+@part HP_100 W5_6 rc:0xQ082bea46=1 Rumble Volcano
+@part HP_100 POSTCARD rc:0xM082be8ce=1 Decalburg (the last postcard)
+
+# --- Battles ---
+PERFECT_50 rc:Q:0xX082bcd54=20120822_M:0xX082bdbe8>=50 Flawless | Earn a Perfect Bonus in 50 battles. | 5
+PERFECT_500 rc:Q:0xX082bcd54=20120822_M:0xX082bdbe8>=500 Speed Star | Earn a Perfect Bonus in 500 battles. | 25
+EXCELLENT_100 rc:Q:0xX082bcd54=20120822_M:0xX082bdbf0>=100 Nice Timing | Land 100 Excellent attacks. | 5
+EXCELLENT_1K rc:Q:0xX082bcd54=20120822_M:0xX082bdbf0>=1000 Mr. Excellent | Land 1,000 Excellent attacks. | 25
+JACKPOT_50 rc:Q:0xX082bcd54=20120822_M:0xX082bdbf4>=50 Spin Doctor | Hit the Battle Spinner jackpot 50 times. | 25
+
+# --- Coins and album ---
+TOTAL_COINS_1000 rc:Q:0xX082bcd54=20120822_A:0xX082bdbe4_M:0xX082bce9c>=1000 Pocket Change | Reach 1,000 total coins held and spent in Sticker Shops. | 2
+TOTAL_COINS_5000 rc:Q:0xX082bcd54=20120822_A:0xX082bdbe4_M:0xX082bce9c>=5000 Rich Plumber | Reach 5,000 total coins held and spent in Sticker Shops. | 5
+SPENT_10000 rc:Q:0xX082bcd54=20120822_M:0xX082bdbe4>=10000 Super Shopper | Spend 10,000 coins in Sticker Shops. | 25
+ALBUM_FULL rc:0xH082bda78>=8_0xX082bcfcc=15_0xX082bd06c=15_0xX082bd10c=15_0xX082bd1ac=15_0xX082bd24c=15_0xX082bd2ec=15_0xX082bd38c=15_0xX082bd42c=15 Sticker Hoarder | Fill all 8 album pages with 15 stickers each. | 10
+
+# --- Challenge runs ---
+PAPER_THIN rc:0xR082bced4=1_0xX082bcea4<=25 Paper Thin | Defeat Bowser with 25 max HP or less. | 25
+REVERSE @parts Backwards Compatible | Recover the Royal Stickers in reverse order, from World 5 down to World 1. | 25
+@part REVERSE W5 rc:0xX082bcd54=20120822_0xH082bced4=16 World 5 first
+@part REVERSE W4 rc:0xX082bcd54=20120822_0xH082bced4=24 World 4 second
+@part REVERSE W3 rc:0xX082bcd54=20120822_0xH082bced4=28 World 3 third
+@part REVERSE W2 rc:0xX082bcd54=20120822_0xH082bced4=30 World 2 fourth
+@part REVERSE W1 rc:0xX082bcd54=20120822_0xH082bced4=31_d0xH082bced4=30 World 1 last
+
+# --- All eight Super Flags ---
+# The last reward: all eight goals at once (comet pieces, doors, museum, HP, coins spent, Perfect Bonuses, Excellents, jackpots).
+SUPER_FLAGS rc:0xX082bcd54=20120822_0xX082bdbd4>=38_0xX082bdbd8>=35_0xX082bdbdc>=160_0xX082bdbe0>=100_0xX082bdbe4>=10000_0xX082bdbe8>=500_0xX082bdbf0>=1000_0xX082bdbf4>=50 Flying Colors | Earn all eight Super Flags in Decalburg. | 15

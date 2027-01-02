@@ -1,0 +1,25 @@
+# Captain Toad: Treasure Tracker for Wii U: earned on a Wii U, shown by the 3DS app
+@title Captain Toad: Treasure Tracker
+CTOAD_01 Episode 1 Complete | Clear Wingo's Watchtower to finish Episode 1. | 5
+CTOAD_02 Episode 2 Complete | Clear Battle Tower Blitz to finish Episode 2. | 5
+CTOAD_03 Episode 3 Complete | Clear Wingo's Whackdown to finish Episode 3. | 25
+CTOAD_04 The King of Pyropuff Peak | Defeat Draggadon in The King of Pyropuff Peak. | 5
+CTOAD_05 Draggadon's Revenge | Defeat Draggadon again in Draggadon's Revenge. | 5
+CTOAD_06 Secret of the Golden Realm | Clear Secret of the Golden Realm. | 5
+CTOAD_07 Episode 1 Gems | Collect all 54 Super Gems in Episode 1. | 5
+CTOAD_08 Episode 2 Gems | Collect all 54 Super Gems in Episode 2. | 10
+CTOAD_09 Episode 3 Gems | Collect all 84 Super Gems in Episode 3. | 10
+CTOAD_10 Episode 1 Challenges | Complete the bonus objective on all 18 Episode 1 courses. | 5
+CTOAD_11 Episode 2 Challenges | Complete the bonus objective on all 18 Episode 2 courses. | 10
+CTOAD_12 Episode 3 Challenges | Complete the bonus objective on all 28 Episode 3 courses. | 10
+CTOAD_13 Coins Galore | Clear Coins Galore, More Coins Galore and Even More Coins Galore. | 5
+CTOAD_14 Mummy-Me Maze | Clear Mummy-Me Maze. | 5
+CTOAD_15 Mummy-Me Maze Returns | Clear Mummy-Me Maze Returns. | 10
+CTOAD_16 Mummy-Me Maze Forever | Clear Mummy-Me Maze Forever in the Bonus episode. | 25
+CTOAD_17 Super Toad 3D World | Clear all four Super Mario 3D World courses in the Bonus episode. | 5
+CTOAD_18 Toad Brigade, Move Out! | Clear all four Toad Brigade courses in the Bonus episode. | 10
+CTOAD_19 Mummy-Me Everywhere | Clear all three Mummy-Me courses in the Bonus episode. | 5
+CTOAD_20 Bonus Challenges | Complete the bonus objective on all 15 Bonus episode courses. | 10
+CTOAD_21 Bonus Episode Complete | Clear every course in the Bonus episode. | 10
+CTOAD_22 Gem Collector | Collect all 192 Super Gems in Episodes 1 to 3. | 25
+CTOAD_23 Objective Complete | Complete the bonus objective on all 79 courses that have one. | 25

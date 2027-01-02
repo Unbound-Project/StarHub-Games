@@ -1,0 +1,48 @@
+# The Amazing Spider-Man 2 for Wii U: earned on a Wii U, shown by the 3DS app
+@title The Amazing Spider-Man 2
+ASM2_01 Human | Finish the game on Human difficulty. | 5
+ASM2_02 Hero | Finish the game on Hero difficulty. | 10
+ASM2_03 Super Hero | Finish the game on Super Hero difficulty. | 25
+ASM2_04 Bookworm | Collect every Spider-Man comic book. | 10
+ASM2_05 Lover | Find every part of Black Cat's journal. | 5
+ASM2_06 Special Agent | Find every part of Menken's journal. | 5
+ASM2_07 Investigator | Find every part of the Detective's journal. | 5
+ASM2_08 I'm on a Roll! | Reach a 42-hit combo. | 5
+ASM2_09 Stay Down! | Perform 15 Signature Moves. | 5
+ASM2_10 Breaker | Destroy 20 pieces of body armor. | 5
+ASM2_11 Know Your Enemies | Unlock every character bio. | 5
+ASM2_12 Reporter | Complete every photo challenge. | 5
+ASM2_13 All Tied Up | Defeat 50 enemies with Stealth Takedowns. | 10
+ASM2_14 Hunter of Killers | Photograph every Cletus Kasady symbol. | 5
+ASM2_15 Drop It! | Disarm 50 enemies. | 5
+ASM2_16 Shocking! | Defeat Shocker. | 10
+ASM2_17 The Hunter, Hunted | Defeat Kraven. | 10
+ASM2_18 Lovers' Quarrel | Defeat Black Cat. | 5
+ASM2_19 Is It Over? | Defeat Cletus Kasady. | 5
+ASM2_20 You Are Under Arrest | Defeat Kingpin. | 5
+ASM2_21 The Green Goblin | Defeat the Green Goblin. | 5
+ASM2_22 Switch Off | Defeat Electro. | 10
+ASM2_23 Now It Is Over | Defeat Carnage. | 25
+ASM2_24 Fashionista | Unlock every suit. | 5
+ASM2_25 Infiltration | Complete every hideout. | 5
+ASM2_26 Luchador! | Complete every combat challenge. | 5
+ASM2_27 Can't Hit Me | Pull off 30 multi-dodges. | 5
+ASM2_28 Timing Is Everything | Land 100 critical hits. | 5
+ASM2_29 Lightweight Champion | Defeat 100 enemies. | 5
+ASM2_30 Middleweight Champion | Defeat 300 enemies. | 5
+ASM2_31 Heavyweight Champion | Defeat 500 enemies. | 10
+ASM2_32 Hero of the People | Save 50 civilians. | 5
+ASM2_33 Ultimate Spider-Man | Bring every suit to its maximum level. | 25
+ASM2_34 State of the Art | Unlock all the concept art. | 5
+ASM2_35 True Hero | Raise your Heroism to the maximum. | 5
+ASM2_36 Enforcer | Resolve 10 police deadlocks. | 5
+ASM2_37 Fireman | Deal with 10 buildings on fire. | 5
+ASM2_38 Guardian Angel | Complete 10 rescues. | 5
+ASM2_39 Vigilante | Stop 10 petty crimes. | 5
+ASM2_40 Fast-Tracker | Complete 5 races. | 5
+ASM2_41 Master of the Web | Perform 50 Signature Moves. | 5
+ASM2_42 Friendly Fire | Hurt Carnage with fire at least 3 times before defeating him. | 5
+ASM2_43 Shotgun | Get the Seismic Blast ability. | 5
+ASM2_44 Disintegrator | Get the Ionic Web ability. | 5
+ASM2_45 Aerial Break | Destroy an armored enemy with a Web-Strike. | 5
+ASM2_46 Sneaky | Complete a hideout without being spotted. | 5
